@@ -1,0 +1,1074 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "Alexandra Havdahl",
+        "description": "<b>Alexandra Havdahl</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5037368680",
+        "x": 0.836446,
+        "y": 0.386942,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 2,
+        "label": "Annika Rosengren",
+        "description": "<b>Annika Rosengren</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
+        "url": "https://openalex.org/A5055200248",
+        "x": -0.824002,
+        "y": -0.180815,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 10,
+          "Total link strength": 10
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 3,
+        "label": "Bin Han",
+        "description": "<b>Bin Han</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
+        "url": "https://openalex.org/A5126948632",
+        "x": -0.175819,
+        "y": -0.846128,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 10,
+          "Total link strength": 10
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 4,
+        "label": "Bo Jacobsson",
+        "description": "<b>Bo Jacobsson</b><br>Co-authored works in this dataset: 3<br>Collaborators in this network: 19",
+        "url": "https://openalex.org/A5091876255",
+        "x": 0.160083,
+        "y": -0.233852,
+        "cluster": 2,
+        "weights": {
+          "Documents": 3,
+          "Links": 19,
+          "Total link strength": 27
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 5,
+        "label": "Elizabeth C. Corfield",
+        "description": "<b>Elizabeth C. Corfield</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5088553499",
+        "x": 0.541711,
+        "y": 0.044261,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 6,
+        "label": "Hedvig Sundelin",
+        "description": "<b>Hedvig Sundelin</b><br>Co-authored works in this dataset: 4<br>Collaborators in this network: 20",
+        "url": "https://openalex.org/A5118386600",
+        "x": -0.201136,
+        "y": -0.026357,
+        "cluster": 2,
+        "weights": {
+          "Documents": 4,
+          "Links": 20,
+          "Total link strength": 30
+        },
+        "scores": {
+          "Hedvig Sundelin": 1
+        }
+      },
+      {
+        "id": 7,
+        "label": "Julius Juodakis",
+        "description": "<b>Julius Juodakis</b><br>Co-authored works in this dataset: 3<br>Collaborators in this network: 19",
+        "url": "https://openalex.org/A5077104442",
+        "x": -0.005417,
+        "y": -0.209772,
+        "cluster": 2,
+        "weights": {
+          "Documents": 3,
+          "Links": 19,
+          "Total link strength": 27
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 8,
+        "label": "Karin Ytterberg",
+        "description": "<b>Karin Ytterberg</b><br>Co-authored works in this dataset: 4<br>Collaborators in this network: 20",
+        "url": "https://openalex.org/A5033063169",
+        "x": -0.023095,
+        "y": 0.037384,
+        "cluster": 2,
+        "weights": {
+          "Documents": 4,
+          "Links": 20,
+          "Total link strength": 30
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 9,
+        "label": "Marc Vaudel",
+        "description": "<b>Marc Vaudel</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5037607788",
+        "x": 0.699255,
+        "y": -0.169131,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 10,
+        "label": "Mikael Norman",
+        "description": "<b>Mikael Norman</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
+        "url": "https://openalex.org/A5014823569",
+        "x": -0.532024,
+        "y": -0.556115,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 10,
+          "Total link strength": 10
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 11,
+        "label": "Ole A. Andreassen",
+        "description": "<b>Ole A. Andreassen</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5020215901",
+        "x": 0.557905,
+        "y": 0.341895,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 12,
+        "label": "Patricia Nyeboe",
+        "description": "<b>Patricia Nyeboe</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
+        "url": "https://openalex.org/A5126908628",
+        "x": -0.458257,
+        "y": -0.901126,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 10,
+          "Total link strength": 10
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 13,
+        "label": "Per Minor Magnus",
+        "description": "<b>Per Minor Magnus</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5011847910",
+        "x": 0.279447,
+        "y": 0.440711,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 14,
+        "label": "Pol Solé-Navais",
+        "description": "<b>Pol Solé-Navais</b><br>Co-authored works in this dataset: 4<br>Collaborators in this network: 20",
+        "url": "https://openalex.org/A5017094230",
+        "x": -0.189348,
+        "y": 0.161895,
+        "cluster": 2,
+        "weights": {
+          "Documents": 4,
+          "Links": 20,
+          "Total link strength": 30
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 15,
+        "label": "Pål R. Njølstad",
+        "description": "<b>Pål R. Njølstad</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5012146929",
+        "x": 0.851162,
+        "y": 0.094566,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 16,
+        "label": "Staffan Nilsson",
+        "description": "<b>Staffan Nilsson</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5018810546",
+        "x": 0.384317,
+        "y": 0.733115,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 17,
+        "label": "Stefan Johansson",
+        "description": "<b>Stefan Johansson</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5021148250",
+        "x": 0.647252,
+        "y": 0.630418,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 18,
+        "label": "Teresia Svanvik",
+        "description": "<b>Teresia Svanvik</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
+        "url": "https://openalex.org/A5030940205",
+        "x": -0.75919,
+        "y": -0.751451,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 10,
+          "Total link strength": 10
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 19,
+        "label": "Ulf Strömberg",
+        "description": "<b>Ulf Strömberg</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
+        "url": "https://openalex.org/A5041186075",
+        "x": -0.890428,
+        "y": -0.455225,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 10,
+          "Total link strength": 10
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 20,
+        "label": "Xiaoping Wu",
+        "description": "<b>Xiaoping Wu</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "url": "https://openalex.org/A5100668594",
+        "x": 0.101139,
+        "y": 0.654112,
+        "cluster": 1,
+        "weights": {
+          "Documents": 1,
+          "Links": 13,
+          "Total link strength": 13
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      },
+      {
+        "id": 21,
+        "label": "Xiaoping Wu",
+        "description": "<b>Xiaoping Wu</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 3",
+        "url": "https://openalex.org/A5136901864",
+        "x": -1.0,
+        "y": 0.804673,
+        "cluster": 2,
+        "weights": {
+          "Documents": 1,
+          "Links": 3,
+          "Total link strength": 3
+        },
+        "scores": {
+          "Hedvig Sundelin": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 13,
+        "target_id": 15,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 14,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 16,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 14,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 16,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 14,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 16,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 8,
+        "strength": 4
+      },
+      {
+        "source_id": 14,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 7,
+        "strength": 3
+      },
+      {
+        "source_id": 14,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 4,
+        "strength": 3
+      },
+      {
+        "source_id": 14,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 6,
+        "strength": 4
+      },
+      {
+        "source_id": 14,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 21,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 7,
+        "strength": 3
+      },
+      {
+        "source_id": 8,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 4,
+        "strength": 3
+      },
+      {
+        "source_id": 8,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 6,
+        "strength": 4
+      },
+      {
+        "source_id": 8,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 21,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 4,
+        "strength": 3
+      },
+      {
+        "source_id": 7,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 6,
+        "strength": 3
+      },
+      {
+        "source_id": 7,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 6,
+        "strength": 3
+      },
+      {
+        "source_id": 4,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 20,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 21,
+        "strength": 1
+      },
+      {
+        "source_id": 12,
+        "target_id": 3,
+        "strength": 1
+      }
+    ],
+    "clusters": [
+      {
+        "cluster": 1,
+        "label": "Collaboration cluster 1"
+      },
+      {
+        "cluster": 2,
+        "label": "Collaboration cluster 2"
+      }
+    ]
+  },
+  "info": {
+    "title": "Co-authorship network of Hedvig Sundelin",
+    "description": "Based on 4 works retrieved from OpenAlex for Hedvig Sundelin (A5118386600; 2025–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-11-30T14:52:30Z."
+  }
+}
