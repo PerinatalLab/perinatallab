@@ -13,7 +13,7 @@ permissions:
   pages: write
 
 concurrency:
-  group: orcid-publications-local
+  group: local-repository-writes
   cancel-in-progress: false
 
 jobs:
