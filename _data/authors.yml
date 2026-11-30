@@ -8,7 +8,7 @@ Hedvig Sundelin:
   github      : "hedvigsun"
   linkedin    : "hedvig-sundelin-20623438"
   orcid       : "0009-0005-0457-8920"
-  openalexid  : "A5118386600"
+  openalex_id  : "A5118386600"
   profile_url : "/people/hedvig-sundelin/"
 
 Pol Sole:
@@ -19,7 +19,7 @@ Pol Sole:
   github      : "psnavais"
   linkedin    : "polsolenavais"
   orcid       : "https://orcid.org/0000-0002-3326-266X"
-  openalexid  :
+  openalex_id  :
   bio         : 
   profile_url : "/people/pol-sole/"
 
@@ -63,7 +63,7 @@ Bo Jacobsson:
   github      :
   linkedin    :
   orcid       : "https://orcid.org/0000-0001-5079-2374"
-  openalexid  : "A5091876255"
+  openalex_id  : "A5091876255"
   profile_url : "/people/bo-jacobsson/"
 
 Julius Juodakis:
