@@ -1,10 +1,9 @@
 ---
 title: "Nina Abersek"
 collection: people
-type: "grid"
-permalink: /people/nina-abersek
-venue: "University"
+layout: person
 author: "Nina Abersek"
-author_profile: true
+permalink: /people/nina-abersek/
+author_profile: false
 ---
-Information about Kristina
+<!-- AUTO-GENERATED FROM authors.yml -->

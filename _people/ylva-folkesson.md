@@ -1,11 +1,9 @@
 ---
 title: "Ylva Folkesson"
 collection: people
-type: "grid"
-permalink: /people/ylva-folkesson
-venue: "University"
+layout: person
 author: "Ylva Folkesson"
-role: "Unit Manager"
-author_profile: true
+permalink: /people/ylva-folkesson/
+author_profile: false
 ---
-Information about Ylva
+<!-- AUTO-GENERATED FROM authors.yml -->

@@ -1,10 +1,9 @@
 ---
 title: "Kristina Karlsson"
 collection: people
-type: "grid"
-permalink: /people/kristina-karlsson
-venue: "University"
+layout: person
 author: "Kristina Karlsson"
-author_profile: true
+permalink: /people/kristina-karlsson/
+author_profile: false
 ---
-Information about Kristina
+<!-- AUTO-GENERATED FROM authors.yml -->

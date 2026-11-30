@@ -1,10 +1,9 @@
 ---
 title: "Julius Juodakis"
 collection: people
-type: "grid"
-permalink: /people/julius-juodakis
-venue: "University"
+layout: person
 author: "Julius Juodakis"
-author_profile: true
+permalink: /people/julius-juodakis/
+author_profile: false
 ---
-Information about Kristina
+<!-- AUTO-GENERATED FROM authors.yml -->

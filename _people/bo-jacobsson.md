@@ -1,10 +1,9 @@
 ---
 title: "Bo Jacobsson"
 collection: people
-type: "grid"
-permalink: /people/bo-jacobsson
-venue: "University"
+layout: person
 author: "Bo Jacobsson"
-author_profile: true
+permalink: /people/bo-jacobsson/
+author_profile: false
 ---
-Information about Kristina
+<!-- AUTO-GENERATED FROM authors.yml -->

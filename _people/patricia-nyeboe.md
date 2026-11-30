@@ -1,10 +1,9 @@
 ---
 title: "Patricia Nyeboe"
 collection: people
-type: "grid"
-permalink: /people/patricia-nyeboe
-venue: "University"
+layout: person
 author: "Patricia Nyeboe"
-author_profile: true
+permalink: /people/patricia-nyeboe/
+author_profile: false
 ---
-Information about Kristina
+<!-- AUTO-GENERATED FROM authors.yml -->

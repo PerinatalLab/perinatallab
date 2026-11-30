@@ -1,10 +1,9 @@
 ---
 title: "Felix Evers"
 collection: people
-type: "grid"
-permalink: /people/felix-evers
-venue: "University"
+layout: person
 author: "Felix Evers"
-author_profile: true
+permalink: /people/felix-evers/
+author_profile: false
 ---
-Information about Kristina
+<!-- AUTO-GENERATED FROM authors.yml -->
