@@ -68,7 +68,7 @@ collection: people
 layout: person
 author: {quote_yaml(author_key)}
 permalink: {permalink}
-author_profile: false
+author_profile: true
 ---
 {GENERATED_MARKER}
 """
