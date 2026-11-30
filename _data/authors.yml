@@ -3,55 +3,75 @@
 Hedvig Sundelin:
   name        : "Hedvig Sundelin"
   role        : "PhD Student"
-  email       : "hedvig.sundelin@gu.se"
   avatar      : "hedvig-sundelin.png"
-  linkedin    : "hedvig-sundelin-20623438"
+  email       : "hedvig.sundelin@gu.se"
   github      : "hedvigsun"
+  linkedin    : "hedvig-sundelin-20623438"
   orcid       : "0009-0005-0457-8920"
 
 Pol Sole:
   name        : "Pol Solé Navais"
-  email       : "pol.sole.navais@gu.se"
-  linkedin    : "polsolenavais"
-  bio         : "I ordered what?"
+  role        : 
   avatar      : "polsole.jpg"
-  orcid       : "https://orcid.org/0000-0002-3326-266X"
+  email       : "pol.sole.navais@gu.se"
   github      : "psnavais"
+  linkedin    : "polsolenavais"
+  orcid       : "https://orcid.org/0000-0002-3326-266X"
+  bio         : 
 
 Karin Ytterberg:
   name        : "Karin Ytterberg"
-  linkedin    : "karin-ytterberg-4221701a1"
-  avatar      : "kariny.jpg"
-  github      : "ykarin97"
   role        : "PhD Student"
+  avatar      : "kariny.jpg"
+  email       :
+  github      : "ykarin97"
+  linkedin    : "karin-ytterberg-4221701a1"
   orcid       : "https://orcid.org/0000-0002-4314-1546"
 
 Ylva Folkesson:
   name        : "Ylva Folkesson"
-  linkedin    : "ylva-folkesson-4221701a1"
-  avatar      : "ylva-folkesson.jpg"
   role        : "Unit Manager"
+  avatar      : "ylva-folkesson.jpg"
+  email       :
+  github      :
+  linkedin    : "ylva-folkesson-4221701a1"
+  orcid       :
 
 Kristina Karlsson:
   name        : "Kristina Karlsson"
   role        : "Administrator"
   avatar      : "kristina-karlsson.png"
+  email       :
+  github      :
+  linkedin    :
+  orcid       :
 
 Bo Jacobsson:
   name        : "Bo Jacobsson"
   role        : "Team Leader"
   avatar      : "bo-jacobsson.jpg"
+  email       :
+  github      :
+  linkedin    :
   orcid       : "https://orcid.org/0000-0001-5079-2374"
 
 Julius Juodakis:
   name        : "Julius Juodakis"
+  role        :
   avatar      : "julius_1_orig.jpg"
+  email       :
+  github      :
+  linkedin    :
   orcid       : "https://orcid.org/0000-0001-5600-974X"
 
 Bin Han:
   name        : "Bin Han"
+  role        : "Post-doc"
+  avatar      :
+  email       :
+  github      :
+  linkedin    :
   orcid       : "https://orcid.org/0000-0001-7124-2056"
-  role        : "Post doc"
 
 Nina Abersek:
   name        : "Nina Abersek"
@@ -69,3 +89,15 @@ Xiaoping Wu:
 Felix Evers:
   name        : "Felix Evers"
   orcid       : "https://orcid.org/0009-0003-2998-4488"
+
+
+Name Namesson:
+  name        : 
+  role        :
+  avatar      :
+  email       :
+  github      :
+  linkedin    :
+  orcid       :
+  bio         :
+  
