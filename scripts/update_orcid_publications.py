@@ -14,12 +14,13 @@ import json
 import os
 from pathlib import Path
 import re
+import yaml
 import sys
 import time
 from urllib import error, parse, request
 
 ROOT = Path(__file__).resolve().parents[1]
-RESEARCHERS_PATH = ROOT / "_data" / "orcid_researchers.json"
+AUTHORS_PATH = ROOT / "_data" / "authors.yml"
 OUTPUT_PATH = ROOT / "_data" / "orcid_publications.json"
 API_ROOT = "https://pub.orcid.org/v3.0"
 TOKEN_URL = "https://orcid.org/oauth/token"
@@ -172,20 +173,48 @@ def merge_publications(items: list[dict]) -> list[dict]:
         p["title"].lower()), reverse=True)
     return merged
 
+def load_researchers() -> list[dict]:
+    with AUTHORS_PATH.open(encoding="utf-8") as file:
+        authors = yaml.safe_load(file)
+
+    if not isinstance(authors, dict):
+        raise ValueError("authors.yml must contain a mapping of authors")
+
+    researchers = []
+    seen = set()
+
+    for key, author in authors.items():
+        if not isinstance(author, dict):
+            continue
+
+        orcid = author.get("orcid")
+        if not orcid:
+            continue
+
+        name = str(author.get("name") or key).strip()
+        orcid = normalize_orcid(orcid)
+
+        if not name or orcid in seen:
+            raise ValueError(
+                f"Missing name or duplicate ORCID for {key}"
+            )
+
+        seen.add(orcid)
+        researchers.append({
+            "name": name,
+            "orcid": orcid,
+        })
+
+    if not researchers:
+        raise ValueError("No researchers with ORCID IDs found")
+
+    return researchers
 
 def main() -> None:
-    researchers = json.loads(RESEARCHERS_PATH.read_text(encoding="utf-8"))
-    if not researchers or not isinstance(researchers, list):
-        raise ValueError("_data/orcid_researchers.json needs at least one researcher")
-    seen = set()
-    for person in researchers:
-        person["name"] = str(person["name"]).strip()
-        person["orcid"] = normalize_orcid(person["orcid"])
-        if not person["name"] or person["orcid"] in seen:
-            raise ValueError("Each researcher needs a name and a unique ORCID iD")
-        seen.add(person["orcid"])
+    researchers = load_researchers()
 
     token = access_token()
+    
     headers = {"Accept": "application/vnd.orcid+json", "Authorization": f"Bearer {token}"}
     works: list[dict] = []
     for person in researchers:
