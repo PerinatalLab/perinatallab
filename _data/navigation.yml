@@ -24,7 +24,10 @@ main:
 #    url: /conferences/    
 
   - title: "People"
-    url: /people/    
+    url: /people/
+    children:
+      - title: "Pol Sole-Navais"
+        url: /people/pol-sole
             
 #  - title: "News"
 #    url: /year-archive/
