@@ -4,6 +4,6 @@ collection: people
 layout: person
 author: "Bin Han"
 permalink: /people/bin-han/
-author_profile: false
+author_profile: true
 ---
 <!-- AUTO-GENERATED FROM authors.yml -->

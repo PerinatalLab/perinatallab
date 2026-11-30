@@ -4,6 +4,6 @@ collection: people
 layout: person
 author: "Julius Juodakis"
 permalink: /people/julius-juodakis/
-author_profile: false
+author_profile: true
 ---
 <!-- AUTO-GENERATED FROM authors.yml -->
