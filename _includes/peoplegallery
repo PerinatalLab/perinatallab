@@ -6,11 +6,12 @@
   {% for author_pair in site.data.authors %}
     {% assign author_key = author_pair[0] %}
     {% assign author = author_pair[1] %}
-
+    {% assign author_slug = author.slug | default: author_key | slugify %}
+    {% assign profile_url = '/people/' | append: author_slug | append: '/' %}
     <div class="gallery-item">
 
       <div class="item-excerpt">
-        <a href="{{ author.profile_url | relative_url }}">
+        <a href="{{ profile_url | relative_url }}">
           {% if author.avatar contains "://" %}
             <img src="{{ author.avatar }}"
                  alt="{{ author.name }}">
@@ -23,7 +24,7 @@
 
       <div class="item-title">
         <i class="fa fa-fw fa-user" aria-hidden="true"></i>
-        <a href="{{ author.profile_url | relative_url }}">
+        <a href="{{ profile_url | relative_url }}">
           {{ author.name }}
         </a>
       </div>
