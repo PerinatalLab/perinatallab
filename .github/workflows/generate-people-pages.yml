@@ -1,0 +1,69 @@
+
+name: Generate People Profiles
+
+on:
+  push:
+    branches:
+      - local
+    paths:
+      - "_data/authors.yml"
+      - "scripts/generate_people_pages.py"
+      - ".github/workflows/generate-people-pages.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/local'
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: local
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Generate people pages
+        run: python scripts/generate_people_pages.py
+
+      - name: Commit generated pages
+        id: commit
+        shell: bash
+        run: |
+          git add _people/
+
+          if git diff --cached --quiet -- _people/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No profile changes."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git commit -m "Generate researcher profile pages"
+          git push origin HEAD:local
+
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST \
+            "repos/${GITHUB_REPOSITORY}/pages/builds"
