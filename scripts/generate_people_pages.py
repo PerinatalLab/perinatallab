@@ -62,6 +62,24 @@ def main():
 
         permalink = f"/people/{slug}/"
 
+        openalex_id = str(author_data.get("openalex_id") or "").strip()
+        if openalex_id and not re.fullmatch(
+            r"(?:https?://openalex\.org/)?A\d+", openalex_id, flags=re.IGNORECASE
+        ):
+            raise ValueError(
+                f"Invalid OpenAlex author ID for {author_key}: {openalex_id!r}"
+            )
+        extra_content = ""
+        if openalex_id:
+            # OpenAlex IDs are configured manually in authors.yml.
+            safe_name = json.dumps(str(name), ensure_ascii=False)
+            safe_slug = json.dumps(slug)
+            safe_openalex_id = json.dumps(openalex_id)
+            extra_content = (
+                "{% include collaboration-network.html "
+                "name=" + safe_name + " slug=" + safe_slug + " openalex_id=" + safe_openalex_id + " %}\n"
+            )
+
         content = f"""---
 title: {quote_yaml(name)}
 collection: people
@@ -71,7 +89,7 @@ permalink: {permalink}
 author_profile: true
 ---
 {GENERATED_MARKER}
-"""
+{extra_content}"""
 
         filepath.write_text(content, encoding="utf-8")
 
