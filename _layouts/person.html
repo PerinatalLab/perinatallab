@@ -1,0 +1,146 @@
+
+---
+layout: default
+---
+
+{% assign author = site.data.authors[page.author] %}
+{% assign author_orcid = author.orcid | split: '/' | last %}
+
+<div id="main" role="main">
+
+  <article class="page">
+
+    <header class="page__header">
+
+      <h1 class="page__title">{{ author.name }}</h1>
+
+      {% if author.avatar %}
+        {% if author.avatar contains "://" %}
+          <img src="{{ author.avatar }}"
+               alt="{{ author.name }}"
+               style="max-width:220px; border-radius:8px;">
+        {% else %}
+          <img src="{{ author.avatar | prepend: '/images/people/' | relative_url }}"
+               alt="{{ author.name }}"
+               style="max-width:220px; border-radius:8px;">
+        {% endif %}
+      {% endif %}
+
+      {% if author.role %}
+        <p><strong>{{ author.role }}</strong></p>
+      {% endif %}
+
+      {% if author.bio %}
+        <p>{{ author.bio }}</p>
+      {% endif %}
+
+      {% if author.email %}
+        <p><a href="mailto:{{ author.email }}">{{ author.email }}</a></p>
+      {% endif %}
+
+      {% if author.orcid %}
+        <p>
+          <a href="https://orcid.org/{{ author_orcid }}"
+             target="_blank"
+             rel="noopener noreferrer">
+            ORCID profile
+          </a>
+        </p>
+      {% endif %}
+
+      {% if author.linkedin %}
+        <p>
+          <a href="https://www.linkedin.com/in/{{ author.linkedin }}"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </p>
+      {% endif %}
+
+    </header>
+
+    <hr>
+
+    <section>
+
+      <h2>Latest publications</h2>
+
+      {% if author_orcid != '' %}
+
+        {% assign publication_count = 0 %}
+
+        {% for publication in site.data.orcid_publications %}
+
+          {% assign matched = false %}
+
+          {% for researcher in publication.researchers %}
+            {% assign researcher_orcid = researcher.orcid | split: '/' | last %}
+
+            {% if researcher_orcid == author_orcid %}
+              {% assign matched = true %}
+            {% endif %}
+          {% endfor %}
+
+          {% assign publication_type = publication.type | downcase %}
+
+          {% if matched %}
+            {% if publication_type == 'journal-article' or publication_type == 'preprint' %}
+
+              {% if publication_count < 5 %}
+
+                <div class="publication-item"
+                     style="margin-bottom:1.5em;">
+
+                  <h3>
+                    <a href="{{ publication.url | escape }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                      {{ publication.title | escape }}
+                    </a>
+                  </h3>
+
+                  <p>
+                    <small>
+                      {{ publication.year }}
+
+                      {% if publication.journal != '' %}
+                        · <em>{{ publication.journal | escape }}</em>
+                      {% endif %}
+
+                      · {{ publication.type | replace: '-', ' ' | capitalize }}
+
+                      {% if publication.doi != '' %}
+                        · <a href="https://doi.org/{{ publication.doi | escape }}">
+                          DOI
+                        </a>
+                      {% endif %}
+                    </small>
+                  </p>
+
+                </div>
+
+                {% assign publication_count = publication_count | plus: 1 %}
+
+              {% endif %}
+
+            {% endif %}
+          {% endif %}
+
+        {% endfor %}
+
+        {% if publication_count == 0 %}
+          <p>No publications were found in this researcher's ORCID record.</p>
+        {% endif %}
+
+      {% else %}
+
+        <p>This researcher does not yet have an ORCID linked to their profile.</p>
+
+      {% endif %}
+
+    </section>
+
+  </article>
+
+</div>
