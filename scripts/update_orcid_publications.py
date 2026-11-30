@@ -218,16 +218,40 @@ def main() -> None:
     headers = {"Accept": "application/vnd.orcid+json", "Authorization": f"Bearer {token}"}
     works: list[dict] = []
     for person in researchers:
-        url = f"{API_ROOT}/{person['orcid']}/works"
-        response = request_json(url, headers)
-        if not isinstance(response.get("group"), list):
-            raise RuntimeError(f"Unexpected works response for {person['orcid']}")
-        count_before = len(works)
-        for group in response["group"]:
-            for summary in group.get("work-summary") or []:
-                work = extract_work(summary, person)
-                if work:
-                    works.append(work)
+        offset = 0
+        while True:
+            url = (
+                f"{API_ROOT}/{person['orcid']}/works"
+                f"?start={offset}&rows=100"
+            )
+
+            response = request_json(url, headers)
+
+            groups = response.get("group")
+            if not isinstance(groups, list):
+                raise RuntimeError(
+                    f"Unexpected works response for {person['orcid']}"
+                )
+    
+            count_before = len(works)
+    
+            for group in groups:
+                for summary in group.get("work-summary") or []:
+                    work = extract_work(summary, person)
+                    if work:
+                        works.append(work)
+    
+            returned = len(groups)
+
+            print(
+                f"{person['name']}: retrieved {returned} ORCID work groups "
+                f"starting at {offset}"
+            )
+    
+            if returned < 100:
+                break
+    
+            offset += 100
         print(f"{person['name']}: {len(works) - count_before} public ORCID work records")
 
     final = merge_publications(works)
