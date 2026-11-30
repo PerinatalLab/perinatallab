@@ -1,52 +1,39 @@
+
 {% include base_path %}
 
-{% if include.id %}
-    {% assign gallery = page[include.id] %}
-{% else %}
-    {% assign gallery = page.gallery %}
-{% endif %}
+<figure class="third people-gallery">
 
-{% if include.layout %}
-    {% assign gallery_layout = include.layout %}
-{% else %}
-    {% if gallery.size == 2 %}
-        {% assign gallery_layout = 'half' %}
-    {% elsif gallery.size >= 3 %}
-        {% assign gallery_layout = 'third' %}
-    {% elsif gallery.size >= 4 %}
-        {% assign gallery_layout = 'fourth' %}
-    {% else %}
-        {% assign gallery_layout = 'people' %}
-    {% endif %}
-{% endif %}
+  {% for author_pair in site.data.authors %}
+    {% assign author_key = author_pair[0] %}
+    {% assign author = author_pair[1] %}
 
-<figure class="{{ gallery_layout }} {{ include.class }}">
-    {% for post in site.people %}
-        {% if post.author and site.data.authors[post.author] %}
-            {% assign author = site.data.authors[post.author] %}{% else %}{% assign author = site.author %}
-        {% endif %}
-        <div class = "gallery-item">
-            <div class = "item-excerpt">
-                <img src = 
-                    {% if author.avatar contains "://" %}
-                        "{{ author.avatar }}"
-                    {% comment %} <img src="{{ author.avatar }}" alt="{{ author.name }}"/> {% endcomment %}
-                    {% else %}
-                        "{{ author.avatar | default: 'profilbild_4_orig.jpg' | prepend: '/images/people/' | prepend: base_path }}"
-                    {% comment %} <img src="{{ author.avatar | prepend: '/images/people/' | prepend: base_path }}" alt="{{ author.name }}" /> {% endcomment %}
-                    {% endif %}
-                    alt="{{ author.name }}">
-            </div>
-            <div class = "item-title">
-                <i class="fa fa-fw fa-user" aria-hidden="true"></i>
-                <a href="{{ post.url | relative_url }}" rel = "permalink">{{ author.name | default: 'Hedvig' }}
-                </a>     
-            </div>
-            <div class = "item-caption">
-                {{ author.role| default: 'Researcher' }}
-            </div>
-        </div>
-    {% endfor %}
+    <div class="gallery-item">
+
+      <div class="item-excerpt">
+        <a href="{{ author.profile_url | relative_url }}">
+          {% if author.avatar contains "://" %}
+            <img src="{{ author.avatar }}"
+                 alt="{{ author.name }}">
+          {% else %}
+            <img src="{{ author.avatar | default: 'profilbild_4_orig.jpg' | prepend: '/images/people/' | prepend: base_path }}"
+                 alt="{{ author.name }}">
+          {% endif %}
+        </a>
+      </div>
+
+      <div class="item-title">
+        <i class="fa fa-fw fa-user" aria-hidden="true"></i>
+        <a href="{{ author.profile_url | relative_url }}">
+          {{ author.name }}
+        </a>
+      </div>
+
+      <div class="item-caption">
+        {{ author.role | default: 'Researcher' }}
+      </div>
+
+    </div>
+
+  {% endfor %}
+
 </figure>
-
-            <!-- <i class="fa fa-fw fa-user" aria-hidden="true"></i>  -->
