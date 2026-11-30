@@ -1,3 +1,4 @@
+
 ---
 layout: archive
 ---
@@ -5,112 +6,13 @@ layout: archive
 {% assign author = site.data.authors[page.author] %}
 {% assign author_orcid = author.orcid | default: "" | split: "/" | last %}
 
-{% include base_path %}
-
 {% if author %}
 
-  <div itemscope itemtype="http://schema.org/Person">
-
-    <div class="author__avatar">
-      {% if author.avatar %}
-        {% if author.avatar contains "://" %}
-          <img src="{{ author.avatar }}"
-               alt="{{ author.name }}"
-               itemprop="image">
-        {% else %}
-          <img src="{{ author.avatar | prepend: '/images/people/' | prepend: base_path }}"
-               alt="{{ author.name }}"
-               itemprop="image">
-        {% endif %}
-      {% endif %}
+  {% if author.bio %}
+    <div class="page__content">
+      {{ author.bio | markdownify }}
     </div>
-
-    <div class="author__content">
-      {% if author.role %}
-        <p class="page__subtitle">{{ author.role }}</p>
-      {% endif %}
-
-      {% if author.bio %}
-        <p class="author__bio">{{ author.bio }}</p>
-      {% endif %}
-    </div>
-
-    <div class="author__urls-wrapper">
-      <ul class="author__urls social-icons">
-
-        {% if author.email %}
-          <li>
-            <a href="mailto:{{ author.email }}">
-              <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
-              Email
-            </a>
-          </li>
-        {% endif %}
-
-        {% if author.linkedin %}
-          <li>
-            <a href="https://www.linkedin.com/in/{{ author.linkedin }}"
-               target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i>
-              LinkedIn
-            </a>
-          </li>
-        {% endif %}
-
-        {% if author.github %}
-          <li>
-            <a href="https://github.com/{{ author.github }}"
-               target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-fw fa-github" aria-hidden="true"></i>
-              GitHub
-            </a>
-          </li>
-        {% endif %}
-
-        {% if author.orcid %}
-          <li>
-            <a href="https://orcid.org/{{ author_orcid }}"
-               target="_blank" rel="noopener noreferrer">
-              <i class="ai ai-orcid ai-fw" aria-hidden="true"></i>
-              ORCID
-            </a>
-          </li>
-        {% endif %}
-
-        {% if author.googlescholar %}
-          <li>
-            <a href="{{ author.googlescholar }}"
-               target="_blank" rel="noopener noreferrer">
-              <i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i>
-              Google Scholar
-            </a>
-          </li>
-        {% endif %}
-
-        {% if author.researchgate %}
-          <li>
-            <a href="{{ author.researchgate }}"
-               target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-fw fa-researchgate" aria-hidden="true"></i>
-              ResearchGate
-            </a>
-          </li>
-        {% endif %}
-
-        {% if author.uri %}
-          <li>
-            <a href="{{ author.uri }}"
-               target="_blank" rel="noopener noreferrer">
-              <i class="fas fa-fw fa-link" aria-hidden="true"></i>
-              Website
-            </a>
-          </li>
-        {% endif %}
-
-      </ul>
-    </div>
-
-  </div>
+  {% endif %}
 
   <hr>
 
@@ -125,13 +27,11 @@ layout: archive
       {% assign matched = false %}
 
       {% for researcher in publication.researchers %}
-
         {% assign researcher_orcid = researcher.orcid | default: "" | split: "/" | last %}
 
         {% if researcher_orcid == author_orcid %}
           {% assign matched = true %}
         {% endif %}
-
       {% endfor %}
 
       {% assign publication_type = publication.type | downcase %}
