@@ -8,6 +8,7 @@ Hedvig Sundelin:
   github      : "hedvigsun"
   linkedin    : "hedvig-sundelin-20623438"
   orcid       : "0009-0005-0457-8920"
+  profile_url : "/people/hedvig-sundelin/"
 
 Pol Sole:
   name        : "Pol Solé Navais"
@@ -18,6 +19,8 @@ Pol Sole:
   linkedin    : "polsolenavais"
   orcid       : "https://orcid.org/0000-0002-3326-266X"
   bio         : 
+  profile_url : "/people/pol-sole-navais/"
+
 
 Karin Ytterberg:
   name        : "Karin Ytterberg"
@@ -27,6 +30,8 @@ Karin Ytterberg:
   github      : "ykarin97"
   linkedin    : "karin-ytterberg-4221701a1"
   orcid       : "https://orcid.org/0000-0002-4314-1546"
+  profile_url : "/people/karin-ytterberg/"
+
 
 Ylva Folkesson:
   name        : "Ylva Folkesson"
@@ -36,6 +41,7 @@ Ylva Folkesson:
   github      :
   linkedin    : "ylva-folkesson-4221701a1"
   orcid       :
+  profile_url : "/people/ylva-folkesson/"
 
 Kristina Karlsson:
   name        : "Kristina Karlsson"
@@ -45,6 +51,7 @@ Kristina Karlsson:
   github      :
   linkedin    :
   orcid       :
+  profile_url : "/people/kristina-karlsson/"
 
 Bo Jacobsson:
   name        : "Bo Jacobsson"
@@ -54,6 +61,7 @@ Bo Jacobsson:
   github      :
   linkedin    :
   orcid       : "https://orcid.org/0000-0001-5079-2374"
+  profile_url : "/people/bo-jacobsson/"
 
 Julius Juodakis:
   name        : "Julius Juodakis"
@@ -63,6 +71,7 @@ Julius Juodakis:
   github      :
   linkedin    :
   orcid       : "https://orcid.org/0000-0001-5600-974X"
+  profile_url : "/people/julius-juodakis/"
 
 Bin Han:
   name        : "Bin Han"
@@ -72,23 +81,30 @@ Bin Han:
   github      :
   linkedin    :
   orcid       : "https://orcid.org/0000-0001-7124-2056"
+  profile_url : "/people/bin-han/"
+
 
 Nina Abersek:
   name        : "Nina Abersek"
   avatar      : "nina-abersek.jpeg"
+  profile_url : "/people/nina-abersek/"
 
 Patricia Nyeboe:
   name        : "Patricia Nyeboe"
   avatar      : "patricia-johansson.jpg"
+  profile_url : "/people/patricia-nyeboe/"
+
 
 Xiaoping Wu:
   name        : "Xiaoping Wu"
   orcid       : "https://orcid.org/0000-0002-7844-1397"
   role        : "Researcher"
+  profile_url : "/people/xiaoping-wu/"
 
 Felix Evers:
   name        : "Felix Evers"
   orcid       : "https://orcid.org/0009-0003-2998-4488"
+  profile_url : "/people/felix-evers/"
 
 
 Name Namesson:
@@ -100,4 +116,6 @@ Name Namesson:
   linkedin    :
   orcid       :
   bio         :
+  profile_url : 
+
   
