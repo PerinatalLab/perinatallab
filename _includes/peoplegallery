@@ -1,7 +1,26 @@
 
 {% include base_path %}
+{% if include.id %}
+    {% assign gallery = page[include.id] %}
+{% else %}
+    {% assign gallery = page.gallery %}
+{% endif %}
 
-<figure class="third people-gallery">
+{% if include.layout %}
+    {% assign gallery_layout = include.layout %}
+{% else %}
+    {% if gallery.size == 2 %}
+        {% assign gallery_layout = 'half' %}
+    {% elsif gallery.size >= 3 %}
+        {% assign gallery_layout = 'third' %}
+    {% elsif gallery.size >= 4 %}
+        {% assign gallery_layout = 'fourth' %}
+    {% else %}
+        {% assign gallery_layout = 'people' %}
+    {% endif %}
+{% endif %}
+
+<figure class="{{ gallery_layout }} {{ include.class }}">
 
   {% for author_pair in site.data.authors %}
     {% assign author_key = author_pair[0] %}
