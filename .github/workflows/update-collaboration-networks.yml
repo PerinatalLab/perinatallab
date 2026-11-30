@@ -1,0 +1,68 @@
+name: Update researcher collaboration networks
+
+on:
+  schedule:
+    - cron: '43 5 * * 1' # Mondays at 05:43 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - local
+    paths:
+      - "_data/authors.yml"
+      - "scripts/generate_collaboration_networks.py"
+      - ".github/workflows/update-collaboration-networks.yml"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: local-repository-writes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/local'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout branch local
+        uses: actions/checkout@v4
+        with:
+          ref: local
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: pip install pyyaml==6.0.2 networkx==3.4.2
+
+      - name: Generate collaboration networks from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/generate_collaboration_networks.py
+
+      - name: Commit updated networks
+        id: commit
+        shell: bash
+        run: |
+          # Stage first so newly-created (untracked) network files are detected.
+          git add data/vosviewer/
+          if git diff --cached --quiet -- data/vosviewer/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No collaboration-network changes."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update researcher collaboration networks"
+          git push origin HEAD:local
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Request GitHub Pages rebuild
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
