@@ -1,0 +1,94 @@
+/* About us: preserve the original column proportions and spacing without
+   relying on Weebly markup or HTML layout tables. */
+.about-us {
+  padding-bottom: 70px;
+}
+
+.about-us__row {
+  display: table;
+  width: calc(100% + 30px);
+  margin: 0 -15px 1em;
+  border-collapse: collapse;
+  font-size: $type-size-6;
+  font-family: $global-font-family;
+}
+
+.about-us__column {
+  display: table-cell;
+  box-sizing: border-box;
+  padding: 0 15px;
+  vertical-align: middle;
+  border-bottom: 1px solid $border-color;
+}
+
+.about-us__row--goal > :first-child { width: 66.363636%; }
+.about-us__row--goal > :last-child { width: 33.636364%; }
+.about-us__row--leader > :first-child { width: 25%; }
+.about-us__row--leader > :last-child { width: 75%; }
+
+.about-us__goal-copy { padding-bottom: 12px; }
+.about-us__leader-copy { padding-bottom: 13px; }
+
+.about-us__goal-copy p,
+.about-us__leader-copy p {
+  margin: 0;
+}
+
+.about-us__goal-copy p + p { margin-top: 1.5em; }
+
+.about-us__image {
+  padding: 10px 0;
+}
+
+.about-us__image img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.about-us__image--goal {
+  margin-right: 10px;
+  text-align: right;
+}
+
+/* Keep the original h2 appearance with a more logical heading hierarchy. */
+.about-us__leader-copy h3 {
+  font-family: $header-font-family;
+  font-size: $type-size-2;
+  line-height: 1.3em;
+  padding: 0;
+}
+
+.about-us__leader-copy .about-us__role {
+  color: $title-color;
+  margin-bottom: 13px;
+}
+
+.about-us__section--team,
+.about-us__section--collaborators {
+  padding-top: 20px;
+}
+
+.about-us__section--collaborators > h2 { margin-bottom: 20px; }
+
+/* Match the original site's 767px stacking breakpoint. */
+@media screen and (max-width: 767px) {
+  .about-us__section { overflow: hidden; }
+
+  .about-us__row > .about-us__column {
+    display: block;
+    width: 100%;
+  }
+
+  .about-us__goal-copy p { padding-bottom: 0; }
+
+  .about-us__goal-copy p + p {
+    margin-top: 1.7em;
+    padding-bottom: 1.5em;
+  }
+
+  .about-us__leader-copy h3 {
+    font-size: 1.3em;
+    line-height: 1.5em;
+  }
+}
