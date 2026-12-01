@@ -62,8 +62,11 @@ Bo Jacobsson:
   email       :
   github      :
   linkedin    :
+  pubmed      : "https://pubmed.ncbi.nlm.nih.gov/?term=Jacobsson+B&cauthor_id=37012456"
+  googlescholar    : "https://scholar.google.no/citations?user=R7FyCn4AAAAJ&hl=no"
+  researchgate     :  "https://www.researchgate.net/lab/Bo-Jacobsson-Lab"
   orcid       : "https://orcid.org/0000-0001-5079-2374"
-  openalex_id  : "A5091876255"
+  openalex_id : "A5091876255"
   profile_url : "/people/bo-jacobsson/"
 
 Julius Juodakis:
@@ -120,6 +123,12 @@ Name Namesson:
   orcid       :
   openalex_id :
   bio         :
-  profile_url : 
+  profile_url : "/people/name-namesson/"
+  pubmed           : 
+  googlescholar    : 
+  researchgate     :  
+  uri              :
+  stackoverflow    : 
+  wikipedia        :
 
   
