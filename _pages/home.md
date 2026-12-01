@@ -29,16 +29,9 @@ feature_row:
     btn_label: "Learn more"
   - image_path: /icons/lab.png
     alt: "biomarkers"
-    title: "Biomarkers"
+    title: "Preterm Birth"
     excerpt: "Cohort Based"
-    url: "/research/biomarkers/"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"      
-  - image_path: /icons/apple.png
-    alt: "nutrition"
-    title: "Nutrition"
-    excerpt: "Cohort Based"
-    url: "/research/nutrition/"
+    url: "/research/preterm-birth/"
     btn_class: "btn--primary"
     btn_label: "Learn more"      
 ---
