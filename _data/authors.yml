@@ -28,12 +28,19 @@ Karin Ytterberg:
   name        : "Karin Ytterberg"
   role        : "PhD Student"
   avatar      : "kariny.jpg"
-  email       :
   github      : "ykarin97"
   linkedin    : "karin-ytterberg-4221701a1"
   orcid       : "https://orcid.org/0000-0002-4314-1546"
   profile_url : "/people/karin-ytterberg/"
-
+  email       : "karin.ytterberg@gu.se"
+  openalex_id :
+  bio         :
+  pubmed           : 
+  googlescholar    : 
+  researchgate     :  
+  uri              :
+  stackoverflow    : 
+  wikipedia        :
 
 Ylva Folkesson:
   name        : "Ylva Folkesson"
@@ -106,12 +113,41 @@ Xiaoping Wu:
   orcid       : "https://orcid.org/0000-0002-7844-1397"
   role        : "Researcher"
   profile_url : "/people/xiaoping-wu/"
-
+  avatar      :
+  email       : "xiaoping.wu@gu.se"
+  github      : "https://github.com/Xiaoping-Wu"
+  linkedin    : "https://www.linkedin.com/in/xiaoping-wu-5bb316b0/"
+  openalex_id :
+  bio         :
+  pubmed           : 
+  googlescholar    : 
+  researchgate     :  
+  uri              :
+  stackoverflow    : 
+  wikipedia        :
+  
 Felix Evers:
   name        : "Felix Evers"
   orcid       : "https://orcid.org/0009-0003-2998-4488"
   profile_url : "/people/felix-evers/"
 
+Kimia Hosseini:
+  name        : "Kimia Hosseini"
+  role        : "Postdoctoral Researcher"
+  avatar      : "kimia-hosseini.png"
+  email       : "kimia.hosseini@gu.se"
+  github      :
+  linkedin    : "https://www.linkedin.com/in/kimia-hosseini-phd-b38a0098/"
+  orcid       :
+  openalex_id :
+  bio         :
+  profile_url : "/people/kimia-hosseini/"
+  pubmed           : 
+  googlescholar    : 
+  researchgate     :  
+  uri              :
+  stackoverflow    : 
+  wikipedia        :
 
 Name Namesson:
   name        : 
