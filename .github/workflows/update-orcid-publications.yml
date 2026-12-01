@@ -1,4 +1,4 @@
-name: Update ORCID publications
+name: Update ORCID and OpenAlex publications
 
 on:
   schedule:
@@ -13,7 +13,7 @@ permissions:
   pages: write
 
 concurrency:
-  group: local-repository-writes
+  group: orcid-publications-local
   cancel-in-progress: false
 
 jobs:
@@ -37,10 +37,11 @@ jobs:
       - name: Check import logic
         run: python -m unittest discover -s tests -v
 
-      - name: Download public ORCID works
+      - name: Download ORCID and OpenAlex works
         env:
           ORCID_CLIENT_ID: ${{ secrets.ORCID_CLIENT_ID }}
           ORCID_CLIENT_SECRET: ${{ secrets.ORCID_CLIENT_SECRET }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/update_orcid_publications.py
 
       - name: Commit updates to local
@@ -55,7 +56,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add _data/orcid_publications.json
-          git commit -m 'Update publications from ORCID'
+          git commit -m 'Update publications from ORCID and OpenAlex'
           git push origin HEAD:local
           echo 'changed=true' >> "$GITHUB_OUTPUT"
 
