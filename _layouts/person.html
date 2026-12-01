@@ -1,4 +1,3 @@
-
 ---
 layout: archive
 ---
@@ -6,13 +5,24 @@ layout: archive
 {% assign author = site.data.authors[page.author] %}
 {% assign author_orcid = author.orcid | default: "" | split: "/" | last %}
 
+{% include base_path %}
+
 {% if author %}
 
-  {% if author.bio %}
-    <div class="page__content">
-      {{ author.bio | markdownify }}
+  <div itemscope itemtype="http://schema.org/Person">
+
+    
+    <div class="author__content">
+      {% if author.role %}
+        <p class="page__subtitle">{{ author.role }}</p>
+      {% endif %}
+
+      {% if author.bio %}
+        <p class="author__bio">{{ author.bio }}</p>
+      {% endif %}
     </div>
-  {% endif %}
+
+  </div>
 
   <hr>
 
@@ -27,11 +37,13 @@ layout: archive
       {% assign matched = false %}
 
       {% for researcher in publication.researchers %}
+
         {% assign researcher_orcid = researcher.orcid | default: "" | split: "/" | last %}
 
         {% if researcher_orcid == author_orcid %}
           {% assign matched = true %}
         {% endif %}
+
       {% endfor %}
 
       {% assign publication_type = publication.type | downcase %}
