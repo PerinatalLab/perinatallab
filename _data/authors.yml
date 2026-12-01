@@ -8,7 +8,7 @@ Hedvig Sundelin:
   github      : "hedvigsun"
   linkedin    : "hedvig-sundelin-20623438"
   orcid       : "0009-0005-0457-8920"
-  openalex_id  : "A5118386600"
+  openalex_id : "A5118386600"
   profile_url : "/people/hedvig-sundelin/"
 
 Pol Sole:
@@ -19,7 +19,7 @@ Pol Sole:
   github      : "psnavais"
   linkedin    : "polsolenavais"
   orcid       : "https://orcid.org/0000-0002-3326-266X"
-  openalex_id  :
+  openalex_id : "A5017094230"
   bio         : 
   profile_url : "/people/pol-sole/"
 
@@ -118,6 +118,7 @@ Name Namesson:
   github      :
   linkedin    :
   orcid       :
+  openalex_id :
   bio         :
   profile_url : 
 
