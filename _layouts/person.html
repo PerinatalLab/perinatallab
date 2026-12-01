@@ -27,91 +27,20 @@ layout: archive
   <hr>
 
   <h2>Latest publications</h2>
+{% if author_orcid != "" %} {% assign publication_count = 0 %} {% for publication in site.data.orcid_publications %} {% assign matched = false %} {% for researcher in publication.researchers %} {% assign researcher_orcid = researcher.orcid | default: "" | split: "/" | last %} {% if researcher_orcid == author_orcid %} {% assign matched = true %} {% endif %} {% endfor %} {% if matched %} {% if publication_count < 5 %}
+{{ publication.title | escape }}
+{% if publication.year %} {{ publication.year }} {% endif %} {% if publication.journal %} · {{ publication.journal | escape }} {% endif %} {% if publication.type == "preprint" %} · Preprint {% endif %} {% if publication.doi %} · DOI {% endif %}
 
-  {% if author_orcid != "" %}
+{% assign publication_count = publication_count | plus: 1 %} {% endif %} {% endif %} {% endfor %} {% if publication_count == 0 %}
+No publications were found for this researcher in the imported publication list.
 
-    {% assign publication_count = 0 %}
+{% endif %} {% else %}
+This researcher does not yet have an ORCID linked to their profile.
 
-    {% for publication in site.data.orcid_publications %}
-
-      {% assign matched = false %}
-
-      {% for researcher in publication.researchers %}
-
-        {% assign researcher_orcid = researcher.orcid | default: "" | split: "/" | last %}
-
-        {% if researcher_orcid == author_orcid %}
-          {% assign matched = true %}
-        {% endif %}
-
-      {% endfor %}
-
-      {% assign publication_type = publication.type | downcase %}
-
-      {% if matched %}
-        {% if publication_type == "journal-article" or publication_type == "preprint" %}
-
-          {% if publication_count < 5 %}
-
-            <div class="archive__item">
-
-              <h3 class="archive__item-title">
-                <a href="{{ publication.url }}"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                  {{ publication.title | escape }}
-                </a>
-              </h3>
-
-              <p class="page__meta">
-
-                {% if publication.year %}
-                  {{ publication.year }}
-                {% endif %}
-
-                {% if publication.journal %}
-                  · <em>{{ publication.journal | escape }}</em>
-                {% endif %}
-
-                {% if publication.type == "preprint" %}
-                  · Preprint
-                {% endif %}
-
-                {% if publication.doi %}
-                  · <a href="https://doi.org/{{ publication.doi }}"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                    DOI
-                  </a>
-                {% endif %}
-
-              </p>
-
-            </div>
-
-            {% assign publication_count = publication_count | plus: 1 %}
-
-          {% endif %}
-
-        {% endif %}
-      {% endif %}
-
-    {% endfor %}
-
-    {% if publication_count == 0 %}
-      <p>No publications were found in this researcher's ORCID record.</p>
-    {% endif %}
-
-  {% else %}
-
-    <p>This researcher does not yet have an ORCID linked to their profile.</p>
-
-  {% endif %}
-
-{% else %}
-
-  <p>Author information could not be found. Please check the author key in this profile's front matter.</p>
+{% endif %} {% else %}
+Author information could not be found. Please check the author key in this profile's front matter.
 
 {% endif %}
+
             
 {{ content }}
