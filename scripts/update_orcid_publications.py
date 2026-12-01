@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Refresh Jekyll's ORCID publications data from public ORCID works.
+"""Refresh Jekyll publications from public ORCID and OpenAlex works.
 
 Usage: python scripts/update_orcid_publications.py
-Environment: ORCID_CLIENT_ID and ORCID_CLIENT_SECRET (public API credentials)
+Environment: ORCID_CLIENT_ID, ORCID_CLIENT_SECRET, OPENALEX_API_KEY
 
-Deliberately fails before writing if even one ORCID request fails. This prevents a
+Deliberately fails before writing if even one API request fails. This prevents a
 transient API outage from silently removing people or publications from the site.
 """
 
@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
+from datetime import date
 import re
 import yaml
 import sys
@@ -54,10 +55,10 @@ def request_json(url: str, headers: dict[str, str], data: bytes | None = None) -
                 return json.load(response)
         except error.HTTPError as exc:
             if exc.code not in (429, 500, 502, 503, 504) or attempt == 3:
-                raise RuntimeError(f"ORCID API returned HTTP {exc.code} for {url}") from exc
+                raise RuntimeError(f"API returned HTTP {exc.code} for {url}") from exc
         except (error.URLError, TimeoutError) as exc:
             if attempt == 3:
-                raise RuntimeError(f"Could not reach ORCID API at {url}: {exc}") from exc
+                raise RuntimeError(f"Could not reach API at {url}: {exc}") from exc
         time.sleep(2 ** attempt)
     raise AssertionError("Unreachable retry state")
 
@@ -132,6 +133,66 @@ def extract_work(summary: dict, researcher: dict) -> dict | None:
     }
 
 
+def extract_openalex_work(work: dict, researcher: dict) -> dict | None:
+    title = str(work.get("display_name") or work.get("title") or "").strip()
+    if not title:
+        return None
+    kind = str(work.get("type") or "other")
+    # Align common type names with ORCID for title-based deduplication.
+    kind = {"article": "journal-article", "review": "journal-article",
+            "dissertation": "dissertation-thesis", "conference-paper": "conference-paper"}.get(kind, kind)
+    doi = canonical_doi(str(work.get("doi") or ""))
+    location = work.get("primary_location") or {}
+    source = location.get("source") or {}
+    year = work.get("publication_year")
+    month = day = None
+    try:
+        published = date.fromisoformat(work.get("publication_date") or "")
+        year, month, day = published.year, published.month, published.day
+    except (ValueError, TypeError):
+        pass
+    url = location.get("landing_page_url") or work.get("id") or ""
+    if not isinstance(url, str) or not url.startswith(("https://", "http://")):
+        url = f"https://orcid.org/{researcher['orcid']}"
+    return {
+        "title": title, "year": year, "month": month, "day": day,
+        "type": kind, "journal": str(source.get("display_name") or ""),
+        "doi": doi, "url": f"https://doi.org/{doi}" if doi else url,
+        "researchers": [{"name": researcher["name"], "orcid": researcher["orcid"]}],
+    }
+
+
+def fetch_openalex_works(person: dict, api_key: str) -> list[dict]:
+    # OpenAlex accepts an ORCID directly; no separate author-ID list is needed.
+    author_filter = (f"authorships.author.id:{person['openalex']}" if person.get("openalex")
+                     else f"authorships.author.orcid:{person['orcid']}")
+    headers = {"Accept": "application/json", "Authorization": f"Bearer {api_key}"}
+    cursor = "*"
+    seen_cursors = set()
+    works = []
+    while cursor:
+        if cursor in seen_cursors:
+            raise RuntimeError(f"Repeated OpenAlex cursor for {person['name']}")
+        seen_cursors.add(cursor)
+        params = parse.urlencode({
+            "filter": author_filter, "per_page": 100, "cursor": cursor,
+            "select": "id,doi,display_name,publication_year,publication_date,type,primary_location",
+        })
+        response = request_json(f"https://api.openalex.org/works?{params}", headers)
+        results = response.get("results")
+        meta = response.get("meta")
+        if not isinstance(results, list) or not isinstance(meta, dict) or "next_cursor" not in meta:
+            raise RuntimeError(f"Unexpected OpenAlex response for {person['name']}")
+        for item in results:
+            work = extract_openalex_work(item, person)
+            if work:
+                works.append(work)
+        cursor = meta["next_cursor"]
+        if not results:
+            break
+    return works
+
+
 def merge_publications(items: list[dict]) -> list[dict]:
     merged: list[dict] = []
     by_doi: dict[str, int] = {}
@@ -200,10 +261,13 @@ def load_researchers() -> list[dict]:
             )
 
         seen.add(orcid)
-        researchers.append({
-            "name": name,
-            "orcid": orcid,
-        })
+        researcher = {"name": name, "orcid": orcid}
+        if author.get("openalex"):
+            openalex = str(author["openalex"]).strip().removeprefix("https://openalex.org/")
+            if not re.fullmatch(r"A[0-9]+", openalex):
+                raise ValueError(f"Invalid OpenAlex author ID for {key}")
+            researcher["openalex"] = openalex
+        researchers.append(researcher)
 
     if not researchers:
         raise ValueError("No researchers with ORCID IDs found")
@@ -213,6 +277,9 @@ def load_researchers() -> list[dict]:
 def main() -> None:
     researchers = load_researchers()
 
+    openalex_key = os.environ.get("OPENALEX_API_KEY")
+    if not openalex_key:
+        raise RuntimeError("Set OPENALEX_API_KEY as a GitHub Actions secret")
     token = access_token()
     
     headers = {"Accept": "application/vnd.orcid+json", "Authorization": f"Bearer {token}"}
@@ -253,6 +320,12 @@ def main() -> None:
     
             offset += 100
         print(f"{person['name']}: {len(works) - count_before} public ORCID work records")
+
+    # ORCID records are added first, so their metadata takes precedence.
+    for person in researchers:
+        extra = fetch_openalex_works(person, openalex_key)
+        print(f"{person['name']}: {len(extra)} OpenAlex work records")
+        works.extend(extra)
 
     final = merge_publications(works)
     rendered = json.dumps(final, indent=2, ensure_ascii=False) + "\n"
