@@ -3,8 +3,8 @@ Place {% include orcid-publications.html %} in the Publications page template.
 Works are pre-rendered from _data/orcid_publications.json by GitHub Actions.
 {% endcomment %}
 <section class="orcid-publications">
-  <h2>Publications from our researchers' ORCID records</h2>
-  <p><small>This list is updated automatically from public ORCID profiles; metadata comes from those profiles.</small></p>
+  <h2>Publications by our researchers</h2>
+  <p><small>This list is updated automatically using public ORCID records and OpenAlex.</small></p>
   {% assign publications = site.data.orcid_publications %}
   {% if publications and publications.size > 0 %}
     {% assign last_year = '' %}
@@ -31,6 +31,6 @@ Works are pre-rendered from _data/orcid_publications.json by GitHub Actions.
       </div>
     {% endfor %}
   {% else %}
-    <p>No ORCID publications have been imported yet.</p>
+    <p>No publications have been imported yet.</p>
   {% endif %}
 </section>
