@@ -12,142 +12,149 @@ Hedvig Sundelin:
   profile_url : "/people/hedvig-sundelin/"
 
 Pol Sole:
-  name        : "Pol Solé Navais"
-  role        : 
-  avatar      : "polsole.jpg"
-  email       : "pol.sole.navais@gu.se"
-  github      : "psnavais"
-  linkedin    : "polsolenavais"
-  orcid       : "https://orcid.org/0000-0002-3326-266X"
-  openalex_id : "A5017094230"
-  bio         : 
-  profile_url : "/people/pol-sole/"
+  name              : "Pol Solé Navais"
+  role              : 
+  avatar            : "polsole.jpg"
+  email             : "pol.sole.navais@gu.se"
+  github            : "psnavais"
+  linkedin          : "polsolenavais"
+  orcid             : "https://orcid.org/0000-0002-3326-266X"
+  openalex_id       : "A5017094230"
+  bio               : 
+  profile_url       : "/people/pol-sole/"
 
 
 Karin Ytterberg:
-  name        : "Karin Ytterberg"
-  role        : "PhD Student"
-  avatar      : "kariny.jpg"
-  github      : "ykarin97"
-  linkedin    : "karin-ytterberg-4221701a1"
-  orcid       : "https://orcid.org/0000-0002-4314-1546"
-  profile_url : "/people/karin-ytterberg/"
-  email       : "karin.ytterberg@gu.se"
-  openalex_id :
-  bio         :
-  pubmed           : 
-  googlescholar    : 
-  researchgate     :  
-  uri              :
-  stackoverflow    : 
-  wikipedia        :
+  name              : "Karin Ytterberg"
+  role              : "PhD Student"
+  avatar            : "kariny.jpg"
+  github            : "ykarin97"
+  linkedin          : "karin-ytterberg-4221701a1"
+  orcid             : "https://orcid.org/0000-0002-4314-1546"
+  profile_url       : "/people/karin-ytterberg/"
+  email             : "karin.ytterberg@gu.se"
+  openalex_id       :
+  bio               :
+  pubmed            : 
+  googlescholar     : 
+  researchgate      :  
+  uri               :
+  stackoverflow     : 
+  wikipedia         :
 
 Ylva Folkesson:
-  name        : "Ylva Folkesson"
-  role        : "Unit Manager"
-  avatar      : "ylva-folkesson.jpg"
-  email       :
-  github      :
-  linkedin    : "ylva-folkesson-4221701a1"
-  orcid       :
-  profile_url : "/people/ylva-folkesson/"
+  name              : "Ylva Folkesson"
+  role              : "Unit Manager"
+  avatar            : "ylva-folkesson.jpg"
+  email             :
+  github            :
+  linkedin          : "ylva-folkesson-4221701a1"
+  orcid             :
+  profile_url       : "/people/ylva-folkesson/"
 
 Kristina Karlsson:
-  name        : "Kristina Karlsson"
-  role        : "Administrator"
-  avatar      : "kristina-karlsson.png"
-  email       :
-  github      :
-  linkedin    :
-  orcid       :
-  profile_url : "/people/kristina-karlsson/"
+  name              : "Kristina Karlsson"
+  role              : "Administrator"
+  avatar            : "kristina-karlsson.png"
+  email             :
+  github            :
+  linkedin          :
+  orcid             :
+  profile_url       : "/people/kristina-karlsson/"
 
 Bo Jacobsson:
-  name        : "Bo Jacobsson"
-  role        : "Team Leader"
-  avatar      : "bo-jacobsson.jpg"
-  email       :
-  github      :
-  linkedin    :
-  pubmed      : "https://pubmed.ncbi.nlm.nih.gov/?term=Jacobsson+B&cauthor_id=37012456"
-  googlescholar    : "https://scholar.google.no/citations?user=R7FyCn4AAAAJ&hl=no"
-  researchgate     :  "https://www.researchgate.net/lab/Bo-Jacobsson-Lab"
-  orcid       : "https://orcid.org/0000-0001-5079-2374"
-  openalex_id : "A5091876255"
-  profile_url : "/people/bo-jacobsson/"
+  name              : "Bo Jacobsson"
+  role              : "Team Leader"
+  avatar            : "bo-jacobsson.jpg"
+  email             :
+  github            :
+  linkedin          :
+  pubmed            : "https://pubmed.ncbi.nlm.nih.gov/?term=Jacobsson+B&cauthor_id=37012456"
+  googlescholar     : "https://scholar.google.no/citations?user=R7FyCn4AAAAJ&hl=no"
+  researchgate      :  "https://www.researchgate.net/lab/Bo-Jacobsson-Lab"
+  orcid             : "https://orcid.org/0000-0001-5079-2374"
+  openalex_id       : "A5091876255"
+  profile_url       : "/people/bo-jacobsson/"
 
 Julius Juodakis:
-  name        : "Julius Juodakis"
-  role        :
-  avatar      : "julius_1_orig.jpg"
-  email       :
-  github      :
-  linkedin    :
-  orcid       : "https://orcid.org/0000-0001-5600-974X"
-  profile_url : "/people/julius-juodakis/"
+  name              : "Julius Juodakis"
+  role              :
+  avatar            : "julius_1_orig.jpg"
+  email             :
+  github            :
+  linkedin          :
+  orcid             : "https://orcid.org/0000-0001-5600-974X"
+  profile_url       : "/people/julius-juodakis/"
 
 Bin Han:
-  name        : "Bin Han"
-  role        : "Post-doc"
-  avatar      :
-  email       :
-  github      :
-  linkedin    :
-  orcid       : "https://orcid.org/0000-0001-7124-2056"
-  profile_url : "/people/bin-han/"
-
+  name              : "Bin Han"
+  orcid             : "https://orcid.org/0000-0001-7124-2056"
+  profile_url       : "/people/bin-han/"
+  role              : "Postdoctoral Researcher"
+  avatar            : "bin-han.jpg"
+  email             : "bin.han@gu.se"
+  github            : "https://github.com/Bin1512"
+  linkedin          : "https://www.linkedin.com/in/binhan89/"
+  openalex_id       :
+  bio               :
+  pubmed            : 
+  googlescholar     : "https://scholar.google.com/citations?user=zJ3jsuMAAAAJ&hl=en"
+  researchgate      : "https://www.researchgate.net/profile/Bin-Han-12" 
+  uri               :
+  stackoverflow     : 
+  wikipedia         :
 
 Nina Abersek:
-  name        : "Nina Abersek"
-  avatar      : "nina-abersek.jpeg"
-  profile_url : "/people/nina-abersek/"
+  name              : "Nina Abersek"
+  avatar            : "nina-abersek.jpeg"
+  profile_url       : "/people/nina-abersek/"
 
 Patricia Nyeboe:
-  name        : "Patricia Nyeboe"
-  avatar      : "patricia-johansson.jpg"
-  profile_url : "/people/patricia-nyeboe/"
+  name              : "Patricia Nyeboe"
+  avatar            : "patricia-johansson.jpg"
+  profile_url       : "/people/patricia-nyeboe/"
 
 
 Xiaoping Wu:
-  name        : "Xiaoping Wu"
-  orcid       : "https://orcid.org/0000-0002-7844-1397"
-  role        : "Researcher"
-  profile_url : "/people/xiaoping-wu/"
-  avatar      :
-  email       : "xiaoping.wu@gu.se"
-  github      : "https://github.com/Xiaoping-Wu"
-  linkedin    : "https://www.linkedin.com/in/xiaoping-wu-5bb316b0/"
-  openalex_id :
-  bio         :
-  pubmed           : 
-  googlescholar    : 
-  researchgate     :  
-  uri              :
-  stackoverflow    : 
-  wikipedia        :
+  name              : "Xiaoping Wu"
+  orcid             : "https://orcid.org/0000-0002-7844-1397"
+  role              : "Researcher"
+  profile_url       : "/people/xiaoping-wu/"
+  avatar            :
+  email             : "xiaoping.wu@gu.se"
+  github            : "https://github.com/Xiaoping-Wu"
+  linkedin          : "https://www.linkedin.com/in/xiaoping-wu-5bb316b0/"
+  openalex_id       :
+  bio               :
+  pubmed            : 
+  googlescholar     : 
+  researchgate      :  
+  uri               :
+  stackoverflow     : 
+  wikipedia         :
   
 Felix Evers:
-  name        : "Felix Evers"
-  orcid       : "https://orcid.org/0009-0003-2998-4488"
-  profile_url : "/people/felix-evers/"
+  name              : "Felix Evers"
+  orcid             : "https://orcid.org/0009-0003-2998-4488"
+  profile_url       : "/people/felix-evers/"
 
 Kimia Hosseini:
-  name        : "Kimia Hosseini"
-  role        : "Postdoctoral Researcher"
-  avatar      : "kimia-hosseini.png"
-  email       : "kimia.hosseini@gu.se"
-  github      :
-  linkedin    : "https://www.linkedin.com/in/kimia-hosseini-phd-b38a0098/"
-  orcid       :
-  openalex_id :
-  bio         :
-  profile_url : "/people/kimia-hosseini/"
-  pubmed           : 
-  googlescholar    : 
-  researchgate     :  
-  uri              :
-  stackoverflow    : 
-  wikipedia        :
+  name              : "Kimia Hosseini"
+  role              : "Postdoctoral Researcher"
+  avatar            : "kimia-hosseini.png"
+  email             : "kimia.hosseini@gu.se"
+  github            :
+  linkedin          : "https://www.linkedin.com/in/kimia-hosseini-phd-b38a0098/"
+  orcid             :
+  openalex_id       :
+  bio               :
+  profile_url       : "/people/kimia-hosseini/"
+  pubmed            : 
+  googlescholar     : 
+  researchgate      :  
+  uri               :
+  stackoverflow     : 
+  wikipedia         :
 
 Name Namesson:
   name        : 
