@@ -1,0 +1,112 @@
+{% assign network_path = '/data/vosviewer/' | append: include.slug | append: '.json' %}
+{% assign network_url = network_path | absolute_url %}
+{% assign vosviewer_url = 'https://app.vosviewer.com/?json=' | append: network_url | uri_escape | append: '&simple_ui=true' %}
+
+<section class="collaboration-network" aria-label="{{ include.name | escape }} collaboration network">
+  <details class="collaboration-network__details">
+    <summary class="collaboration-network__summary">
+      <span class="collaboration-network__heading">Collaboration network</span>
+      <span class="collaboration-network__hint">Explore interactive co-authorship map</span>
+    </summary>
+
+    <div class="collaboration-network__content">
+      <p>
+        Explore the co-authorship network based on publications associated with
+        <a href="https://openalex.org/authors/{{ include.openalex_id | split: '/' | last | escape }}"
+           target="_blank" rel="noopener noreferrer">{{ include.name | escape }}'s OpenAlex record</a>.
+        Each node represents an author; links represent shared publications.
+      </p>
+
+      <div class="collaboration-network__frame">
+        <iframe
+          title="{{ include.name | escape }} co-authorship network"
+          src="{{ vosviewer_url }}"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+
+      <p class="collaboration-network__note">
+        <small>Network data are refreshed automatically from OpenAlex.</small>
+        <a href="{{ vosviewer_url }}" target="_blank" rel="noopener noreferrer">Open map in VOSviewer</a>
+      </p>
+    </div>
+  </details>
+</section>
+
+<style>
+  .collaboration-network {
+    margin: 2rem 0;
+    clear: both;
+  }
+  .collaboration-network__details {
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .collaboration-network__summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .35rem 1rem;
+    padding: 1rem 0;
+    cursor: pointer;
+    list-style: none;
+  }
+  .collaboration-network__summary::-webkit-details-marker {
+    display: none;
+  }
+  .collaboration-network__summary::before {
+    content: "+";
+    display: inline-block;
+    width: 1.2rem;
+    font-weight: 700;
+  }
+  .collaboration-network__details[open] > .collaboration-network__summary::before {
+    content: "−";
+  }
+  .collaboration-network__heading {
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+  .collaboration-network__hint {
+    color: #6b7280;
+    font-size: .9rem;
+  }
+  .collaboration-network__content {
+    padding: 0 0 1rem 1.7rem;
+  }
+  .collaboration-network__frame {
+    width: 100%;
+    height: 620px;
+    max-height: 75vh;
+    min-height: 420px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .collaboration-network__frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .collaboration-network__note {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .25rem 1rem;
+    margin: .5rem 0 0;
+  }
+  @media (max-width: 600px) {
+    .collaboration-network__content {
+      padding-left: 0;
+    }
+    .collaboration-network__frame {
+      height: 520px;
+      max-height: none;
+      min-height: 380px;
+    }
+  }
+</style>
