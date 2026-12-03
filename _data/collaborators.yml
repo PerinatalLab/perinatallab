@@ -1,19 +1,66 @@
-# Research collaborators displayed on the About us page.
-# Entries appear in the order listed below.
-# Local image_path values are relative to /images/.
 
-- image_path: /people/bo-jacobsson.jpg
-  alt: "Bo Jacobsson"
-  title: "Bo Jacobsson"
-  excerpt: "Professor"
-  url: "/people/bo-jacobsson/"
-- image_path: /people/kristina-karlsson.png
-  alt: "Kristina Karlsson"
-  title: "Kristina Karlsson"
-  excerpt: "Administrator"
-  url: "/people/kristina-karlsson/"
-- image_path: /people/ylva-folkesson.jpg
-  alt: "Ylva Folkesson"
-  title: "Ylva Folkesson"
-  excerpt: "Unit Manager"
-  url: "/people/ylva-folkesson/"
+# External and cross-group research collaborators.
+- image_path: /people/polsole.jpg
+  alt: "Pol Solé-Navais"
+  title: "Pol Solé-Navais"
+  excerpt: "Researcher and Principal Investigator, University of Gothenburg, Sweden"
+  url: "https://www.gu.se/en/about/find-staff/polsolenavais"
+  role: "Researcher and Principal Investigator"
+  institution: "University of Gothenburg"
+  country: "Sweden"
+  orcid: "https://orcid.org/0000-0002-3326-266X"
+  openalex_id: "A5017094230"
+  role_source: "https://mosaic-wlab.github.io/team/"
+
+- image_path: /people/bio-photo.jpg
+  alt: "Profile photo pending"
+  title: "Louis J. Muglia"
+  excerpt: "President and CEO, Burroughs Wellcome Fund, USA"
+  url: "https://www.bwfund.org/about/dr-louis-j-muglia-md-phd/"
+  role: "President and CEO"
+  institution: "Burroughs Wellcome Fund"
+  country: "USA"
+  orcid: "https://orcid.org/0000-0002-0301-8770"
+  openalex_id: "A5080833691"
+  photo_source: "https://www.bwfund.org/about/staff/"
+
+- image_path: /people/bio-photo.jpg
+  alt: "Profile photo pending"
+  title: "Rachel M. Freathy"
+  excerpt: "Professor of Human Genetics, University of Exeter, UK"
+  url: "https://sites.exeter.ac.uk/fetalgenomics/about-us/"
+  role: "Professor of Human Genetics"
+  institution: "University of Exeter"
+  country: "UK"
+  orcid: "https://orcid.org/0000-0003-4152-2238"
+  openalex_id: "A5033339031"
+  photo_source: "https://cbmr.ku.dk/events/metabolism-day-2023/"
+
+- image_path: /people/bio-photo.jpg
+  alt: "Profile photo pending"
+  title: "Ge Zhang"
+  excerpt: "Principal Investigator, Human Genetics, Cincinnati Children's Hospital Medical Center, USA"
+  url: "https://www.cincinnatichildrens.org/bio/z/ge-zhang"
+  role: "Principal Investigator, Human Genetics"
+  institution: "Cincinnati Children's Hospital Medical Center"
+  country: "USA"
+  orcid: "https://orcid.org/0000-0002-0543-2254"
+  openalex_id: "A5100326060"
+  photo_source: "https://www.cincinnatichildrens.org/research/divisions/h/genetics/labs/zhang/contact"
+  # Hospital profile says Associate Professor; lab team page says Professor.
+  role_source: "https://hpg.research.cchmc.org/team.html"
+
+- image_path: /people/bio-photo.jpg
+  alt: "Profile photo pending"
+  title: "George Birchenough"
+  excerpt: "Senior Lecturer, University of Gothenburg, Sweden"
+  url: "https://www.gu.se/en/about/find-staff/georgebirchenough"
+  role: "Senior Lecturer"
+  institution: "University of Gothenburg"
+  department: "Department of Medical Biochemistry and Cell Biology"
+  country: "Sweden"
+  orcid: "https://orcid.org/0000-0003-2283-2353"
+  # OpenAlex ID not verified.
+  openalex_id: null
+  photo_source: "https://www.gu.se/en/news/george-birchenough-receives-junior-investigator-award"
+  orcid_source: "https://doi.org/10.1084/jem.20241591"
