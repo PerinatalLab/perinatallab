@@ -13,27 +13,27 @@ redirect_from:
 banner: "Our Main"
 banner_excerpt: "Fields of Research"
 feature_row:
-  - image_path: /icons/dna.png
-    alt: "genetics"
-    title: "Genetics"
-    excerpt: "Cohort Based"
-    url: "/research/genetic-studies/"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"
   - image_path: /icons/stat.png
-    alt: "epidemiology"
+    alt: "Epidemiology"
     title: "Epidemiology"
-    excerpt: "Register Based"
+    excerpt: "Register and cohort based"
     url: "/research/epidemiology/"
     btn_class: "btn--primary"
     btn_label: "Learn more"
-  - image_path: /icons/lab.png
-    alt: "biomarkers"
+  - image_path: /icons/preterm_birth.png
+    alt: "Preterm Birth"
     title: "Preterm Birth"
-    excerpt: "Cohort Based"
+    excerpt: "Mechanisms and outcomes"
     url: "/research/preterm-birth/"
     btn_class: "btn--primary"
-    btn_label: "Learn more"      
+    btn_label: "Learn more"
+  - image_path: /icons/dna.png
+    alt: "Genetics"
+    title: "Genetics"
+    excerpt: "Reproductive and perinatal traits"
+    url: "/research/genetic-studies/"
+    btn_class: "btn--primary"
+    btn_label: "Learn more"
 ---
 {% include base_path %}
 
