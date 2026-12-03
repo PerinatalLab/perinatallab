@@ -1,46 +1,17 @@
 # Authors
-
-Hedvig Sundelin:
-  name        : "Hedvig Sundelin"
-  role        : "PhD Student"
-  avatar      : "hedvig-sundelin.png"
-  email       : "hedvig.sundelin@gu.se"
-  github      : "hedvigsun"
-  linkedin    : "hedvig-sundelin-20623438"
-  orcid       : "0009-0005-0457-8920"
-  openalex_id : "A5118386600"
-  profile_url : "/people/hedvig-sundelin/"
-
-Pol Sole:
-  name              : "Pol Solé Navais"
-  role              : 
-  avatar            : "polsole.jpg"
-  email             : "pol.sole.navais@gu.se"
-  github            : "psnavais"
-  linkedin          : "polsolenavais"
-  orcid             : "https://orcid.org/0000-0002-3326-266X"
-  openalex_id       : "A5017094230"
-  bio               : 
-  profile_url       : "/people/pol-sole/"
-
-
-Karin Ytterberg:
-  name              : "Karin Ytterberg"
-  role              : "PhD Student"
-  avatar            : "kariny.jpg"
-  github            : "ykarin97"
-  linkedin          : "karin-ytterberg-4221701a1"
-  orcid             : "https://orcid.org/0000-0002-4314-1546"
-  profile_url       : "/people/karin-ytterberg/"
-  email             : "karin.ytterberg@gu.se"
-  openalex_id       :
-  bio               :
-  pubmed            : 
-  googlescholar     : 
-  researchgate      :  
-  uri               :
-  stackoverflow     : 
-  wikipedia         :
+Bo Jacobsson:
+  name              : "Bo Jacobsson"
+  role              : "Team Leader"
+  avatar            : "bo-jacobsson.jpg"
+  email             :
+  github            :
+  linkedin          :
+  pubmed            : "https://pubmed.ncbi.nlm.nih.gov/?term=Jacobsson+B&cauthor_id=37012456"
+  googlescholar     : "https://scholar.google.no/citations?user=R7FyCn4AAAAJ&hl=no"
+  researchgate      :  "https://www.researchgate.net/lab/Bo-Jacobsson-Lab"
+  orcid             : "https://orcid.org/0000-0001-5079-2374"
+  openalex_id       : "A5091876255"
+  profile_url       : "/people/bo-jacobsson/"
 
 Ylva Folkesson:
   name              : "Ylva Folkesson"
@@ -62,19 +33,46 @@ Kristina Karlsson:
   orcid             :
   profile_url       : "/people/kristina-karlsson/"
 
-Bo Jacobsson:
-  name              : "Bo Jacobsson"
-  role              : "Team Leader"
-  avatar            : "bo-jacobsson.jpg"
-  email             :
-  github            :
-  linkedin          :
-  pubmed            : "https://pubmed.ncbi.nlm.nih.gov/?term=Jacobsson+B&cauthor_id=37012456"
-  googlescholar     : "https://scholar.google.no/citations?user=R7FyCn4AAAAJ&hl=no"
-  researchgate      :  "https://www.researchgate.net/lab/Bo-Jacobsson-Lab"
-  orcid             : "https://orcid.org/0000-0001-5079-2374"
-  openalex_id       : "A5091876255"
-  profile_url       : "/people/bo-jacobsson/"
+Pol Sole:
+  name              : "Pol Solé Navais"
+  role              : 
+  avatar            : "polsole.jpg"
+  email             : "pol.sole.navais@gu.se"
+  github            : "psnavais"
+  linkedin          : "polsolenavais"
+  orcid             : "https://orcid.org/0000-0002-3326-266X"
+  openalex_id       : "A5017094230"
+  bio               : 
+  profile_url       : "/people/pol-sole/"
+
+Hedvig Sundelin:
+  name        : "Hedvig Sundelin"
+  role        : "PhD Student"
+  avatar      : "hedvig-sundelin.png"
+  email       : "hedvig.sundelin@gu.se"
+  github      : "hedvigsun"
+  linkedin    : "hedvig-sundelin-20623438"
+  orcid       : "0009-0005-0457-8920"
+  openalex_id : "A5118386600"
+  profile_url : "/people/hedvig-sundelin/"
+
+Karin Ytterberg:
+  name              : "Karin Ytterberg"
+  role              : "PhD Student"
+  avatar            : "kariny.jpg"
+  github            : "ykarin97"
+  linkedin          : "karin-ytterberg-4221701a1"
+  orcid             : "https://orcid.org/0000-0002-4314-1546"
+  profile_url       : "/people/karin-ytterberg/"
+  email             : "karin.ytterberg@gu.se"
+  openalex_id       :
+  bio               :
+  pubmed            : 
+  googlescholar     : 
+  researchgate      :  
+  uri               :
+  stackoverflow     : 
+  wikipedia         :
 
 Julius Juodakis:
   name              : "Julius Juodakis"
