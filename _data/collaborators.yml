@@ -1,0 +1,19 @@
+# Research collaborators displayed on the About us page.
+# Entries appear in the order listed below.
+# Local image_path values are relative to /images/.
+
+- image_path: /people/bo-jacobsson.jpg
+  alt: "Bo Jacobsson"
+  title: "Bo Jacobsson"
+  excerpt: "Professor"
+  url: "/people/bo-jacobsson/"
+- image_path: /people/kristina-karlsson.png
+  alt: "Kristina Karlsson"
+  title: "Kristina Karlsson"
+  excerpt: "Administrator"
+  url: "/people/kristina-karlsson/"
+- image_path: /people/ylva-folkesson.jpg
+  alt: "Ylva Folkesson"
+  title: "Ylva Folkesson"
+  excerpt: "Unit Manager"
+  url: "/people/ylva-folkesson/"
