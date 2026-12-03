@@ -8,6 +8,13 @@ redirect_from:
 ---
 
 {% assign research_areas = site.research | where_exp: "item", "item.research_order != nil" | sort: "research_order" %}
-{% for post in research_areas %}
-  {% include archive-single.html %}
+{% for area in research_areas %}
+  <div class="list__item">
+    <article class="archive__item">
+      <h2 class="archive__item-title">
+        <a href="{{ area.url | relative_url }}" rel="permalink">{{ area.title | escape }}</a>
+      </h2>
+      {% include research-area.html area=area %}
+    </article>
+  </div>
 {% endfor %}
