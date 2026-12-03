@@ -1,6 +1,8 @@
 {% include base_path %}
 
-{% if include.id %}
+{% if include.items %}
+  {% assign feature_row = include.items %}
+{% elsif include.id %}
   {% assign feature_row = page.[include.id] %}
 {% else %}
   {% assign feature_row = page.feature_row %}
