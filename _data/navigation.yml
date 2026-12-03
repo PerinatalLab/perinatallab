@@ -7,7 +7,7 @@ main:
     url: /about-us/
     children:
       - title: "Contact"
-        url: /about-us/contact/
+        url: /contact/
 
   - title: "Research"
     url: /research/
