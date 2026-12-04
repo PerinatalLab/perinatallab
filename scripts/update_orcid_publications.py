@@ -10,6 +10,7 @@ transient API outage from silently removing people or publications from the site
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 from pathlib import Path
@@ -20,11 +21,18 @@ import sys
 import time
 from urllib import error, parse, request
 
+if __package__:
+    from .publication_topics import classify, load_rules
+else:
+    from publication_topics import classify, load_rules
+
 ROOT = Path(__file__).resolve().parents[1]
 AUTHORS_PATH = ROOT / "_data" / "authors.yml"
 OUTPUT_PATH = ROOT / "_data" / "orcid_publications.json"
 API_ROOT = "https://pub.orcid.org/v3.0"
 TOKEN_URL = "https://orcid.org/oauth/token"
+OPENALEX_FIELDS = "id,doi,display_name,publication_year,publication_date,type,primary_location,primary_topic,topics,keywords"
+CLASSIFICATION_FIELDS = ("openalex_id", "primary_topic", "topics", "keywords")
 ORCID_PATTERN = re.compile(r"^\d{4}-\d{4}-\d{4}-[\dX]{4}$")
 
 
@@ -133,6 +141,48 @@ def extract_work(summary: dict, researcher: dict) -> dict | None:
     }
 
 
+def extract_classification(work: dict) -> dict:
+    def label(item):
+        if not isinstance(item, dict) or not item.get("display_name"):
+            return None
+        return {key: item[key] for key in ("id", "display_name", "score") if key in item}
+
+    return {
+        "openalex_id": str(work.get("id") or ""),
+        "primary_topic": label(work.get("primary_topic")),
+        "topics": [value for item in (work.get("topics") or []) if (value := label(item))],
+        "keywords": [value for item in (work.get("keywords") or []) if (value := label(item))],
+    }
+
+
+def merge_classification(existing: dict, incoming: dict) -> None:
+    # Preserve ORCID bibliographic priority while retaining OpenAlex metadata.
+    for field in CLASSIFICATION_FIELDS:
+        if not existing.get(field) and incoming.get(field):
+            existing[field] = incoming[field]
+
+
+def enrich_missing_by_doi(publications: list[dict], api_key: str) -> None:
+    """Only enrich existing works, never create works or change group membership."""
+    pending = {p["doi"]: p for p in publications if p["doi"] and not p.get("openalex_id")}
+    # A small batch avoids excessive URL lengths. Unusual DOI filter delimiters
+    # are skipped rather than risk a malformed API request.
+    dois = sorted(doi for doi in pending if not any(c in doi for c in ',|"+'))
+    headers = {"Accept": "application/json", "Authorization": f"Bearer {api_key}"}
+    for start in range(0, len(dois), 25):
+        batch = dois[start:start + 25]
+        params = parse.urlencode({"filter": "doi:" + "|".join("https://doi.org/" + d for d in batch),
+                                  "per_page": 100, "select": OPENALEX_FIELDS})
+        response = request_json(f"https://api.openalex.org/works?{params}", headers)
+        results = response.get("results")
+        if not isinstance(results, list):
+            raise RuntimeError("Unexpected OpenAlex DOI lookup response")
+        for work in results:
+            doi = canonical_doi(str(work.get("doi") or ""))
+            if doi in batch:
+                merge_classification(pending[doi], extract_classification(work))
+
+
 def extract_openalex_work(work: dict, researcher: dict) -> dict | None:
     title = str(work.get("display_name") or work.get("title") or "").strip()
     if not title:
@@ -159,6 +209,7 @@ def extract_openalex_work(work: dict, researcher: dict) -> dict | None:
         "type": kind, "journal": str(source.get("display_name") or ""),
         "doi": doi, "url": f"https://doi.org/{doi}" if doi else url,
         "researchers": [{"name": researcher["name"], "orcid": researcher["orcid"]}],
+        **extract_classification(work),
     }
 
 
@@ -176,7 +227,7 @@ def fetch_openalex_works(person: dict, api_key: str) -> list[dict]:
         seen_cursors.add(cursor)
         params = parse.urlencode({
             "filter": author_filter, "per_page": 100, "cursor": cursor,
-            "select": "id,doi,display_name,publication_year,publication_date,type,primary_location",
+            "select": OPENALEX_FIELDS,
         })
         response = request_json(f"https://api.openalex.org/works?{params}", headers)
         results = response.get("results")
@@ -216,6 +267,7 @@ def merge_publications(items: list[dict]) -> list[dict]:
             by_title.setdefault(title_key, []).append(idx)
         else:
             existing = merged[idx]
+            merge_classification(existing, item)
             for person in item["researchers"]:
                 if person["orcid"] not in {p["orcid"] for p in existing["researchers"]}:
                     existing["researchers"].append(person)
@@ -274,7 +326,35 @@ def load_researchers() -> list[dict]:
 
     return researchers
 
+def classify_publications(publications: list[dict]) -> None:
+    topics, overrides = load_rules()
+    for item in publications:
+        for field in CLASSIFICATION_FIELDS:
+            item.setdefault(field, [] if field in ("topics", "keywords") else None if field == "primary_topic" else "")
+        item["research_topics"] = classify(item, topics, overrides)
+
+
+def write_publications(final: list[dict]) -> None:
+    rendered = json.dumps(final, indent=2, ensure_ascii=False) + "\n"
+    if OUTPUT_PATH.exists() and OUTPUT_PATH.read_text(encoding="utf-8") == rendered:
+        print(f"No publication changes ({len(final)} unique works)")
+        return
+    temporary = OUTPUT_PATH.with_suffix(".json.tmp")
+    temporary.write_text(rendered, encoding="utf-8")
+    temporary.replace(OUTPUT_PATH)
+    print(f"Updated {OUTPUT_PATH.relative_to(ROOT)}: {len(final)} unique works; "
+          f"{sum(bool(p['research_topics']) for p in final)} with lab topics")
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--classify-existing", action="store_true", help="Reapply local rules to existing JSON without API calls")
+    args = parser.parse_args()
+    if args.classify_existing:
+        final = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+        classify_publications(final)
+        write_publications(final)
+        return
     researchers = load_researchers()
 
     openalex_key = os.environ.get("OPENALEX_API_KEY")
@@ -328,12 +408,9 @@ def main() -> None:
         works.extend(extra)
 
     final = merge_publications(works)
-    rendered = json.dumps(final, indent=2, ensure_ascii=False) + "\n"
-    if OUTPUT_PATH.exists() and OUTPUT_PATH.read_text(encoding="utf-8") == rendered:
-        print(f"No publication changes ({len(final)} unique works)")
-        return
-    OUTPUT_PATH.write_text(rendered, encoding="utf-8")
-    print(f"Updated {OUTPUT_PATH.relative_to(ROOT)}: {len(final)} unique works")
+    enrich_missing_by_doi(final, openalex_key)
+    classify_publications(final)
+    write_publications(final)
 
 
 if __name__ == "__main__":
