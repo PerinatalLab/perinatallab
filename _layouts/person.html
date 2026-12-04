@@ -40,13 +40,13 @@ layout: archive
     {% if matched %}
       {% if publication_count < 5 %}
           <div class="archive__item">
-            <h3 class="archive__item-title">
+            <h4 class="archive__item-title">
               <a href="{{ publication.url }}"
                 target="_blank"
                 rel="noopener noreferrer">
                 {{ publication.title | escape }}
               </a>
-            </h3>
+            </h4>
             <p class="page__meta">
               {% if publication.year %} {{ publication.year }}
               {% endif %}
