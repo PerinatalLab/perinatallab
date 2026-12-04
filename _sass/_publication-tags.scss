@@ -1,0 +1,12 @@
+/* Keep the pre-rendered publication list usable independently of JavaScript. */
+#publication-list [hidden] { display: none !important; }
+#publication-filters { padding: 1em; margin: 1em 0; border: 1px solid $border-color; border-radius: 4px; }
+.publication-filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75em; }
+#publication-filters label { display: block; font-size: .85em; font-weight: bold; }
+#publication-filters select, #publication-filters input { width: 100%; }
+.orcid-work { margin-bottom: 1.4em; overflow-wrap: anywhere; }
+.publication-tags { display: flex; flex-wrap: wrap; gap: .3em; margin: .35em 0; font-size: .8em; }
+.publication-tags .page__taxonomy-item { display: inline-block; padding: .15em .45em; border: 1px solid $border-color; border-radius: 4px; text-decoration: none; }
+.publication-tags .page__taxonomy-item:hover, .publication-tags .page__taxonomy-item:focus { text-decoration: underline; }
+.publication-metadata { font-size: .8em; margin-top: .3em; }
+.publication-metadata summary { cursor: pointer; }
