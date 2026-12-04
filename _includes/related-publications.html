@@ -1,0 +1,28 @@
+{% comment %}Opt in from a research page with publication_topics: [topic-id, ...].{% endcomment %}
+{% if page.publication_topics.size > 0 %}
+<section class="related-publications">
+  <h2>Related publications</h2>
+  <p><small>Automatically selected by research area (up to five recent matches).</small></p>
+  <div class="publication-tags">
+    {% for topic_id in page.publication_topics %}
+      {% assign topic_info = site.data.research_topics[topic_id] %}
+      {% if topic_info %}<a class="page__taxonomy-item" href="{{ '/publications/' | relative_url }}?topic={{ topic_id | url_encode }}">All: {{ topic_info.name | escape }}</a>{% endif %}
+    {% endfor %}
+  </div>
+  {% assign related_count = 0 %}
+  <ul>
+  {% for work in site.data.orcid_publications %}
+    {% assign is_related = false %}
+    {% for topic_id in page.publication_topics %}
+      {% if work.research_topics contains topic_id %}{% assign is_related = true %}{% break %}{% endif %}
+    {% endfor %}
+    {% if is_related %}
+      <li><a href="{{ work.url | escape }}">{{ work.title | escape }}</a>{% if work.year %} ({{ work.year }}){% endif %}{% include publication-tags.html publication=work %}</li>
+      {% assign related_count = related_count | plus: 1 %}
+      {% if related_count >= 5 %}{% break %}{% endif %}
+    {% endif %}
+  {% endfor %}
+  </ul>
+  {% if related_count == 0 %}<p>No matching publications have been classified yet.</p>{% endif %}
+</section>
+{% endif %}

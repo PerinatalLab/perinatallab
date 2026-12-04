@@ -1,36 +1,57 @@
-{% comment %}
-Place {% include orcid-publications.html %} in the Publications page template.
-Works are pre-rendered from _data/orcid_publications.json by GitHub Actions.
-{% endcomment %}
-<section class="orcid-publications">
+{% comment %}Pre-render every work; the optional JS enhances the list with filters.{% endcomment %}
+<section class="orcid-publications" id="publication-list">
   <h2>Publications by our researchers</h2>
-  <p><small>This list is updated automatically using public ORCID records and OpenAlex.</small></p>
+  <p><small>This list is updated automatically using public ORCID records and OpenAlex. Research-area tags are automatically assigned and may be incomplete.</small></p>
   {% assign publications = site.data.orcid_publications %}
   {% if publications and publications.size > 0 %}
+    <p><a href="{{ '/tags/' | relative_url }}">Browse research topics</a></p>
+    <div id="publication-filters" hidden>
+      <label for="pub-search">Search titles, authors, topics and keywords</label>
+      <input type="search" id="pub-search" placeholder="e.g. preterm birth, GWAS">
+      <div class="publication-filter-grid">
+        <div><label for="pub-topic">Research area</label>
+          <select id="pub-topic"><option value="">All research areas</option>
+            {% for topic in site.data.research_topics %}<option value="{{ topic[0] | escape }}">{{ topic[1].name | escape }}</option>{% endfor %}
+            <option value="unclassified">Unclassified</option>
+          </select></div>
+        <div><label for="pub-year">Year</label><select id="pub-year"><option value="">All years</option></select></div>
+        <div><label for="pub-type">Publication type</label><select id="pub-type"><option value="">All types</option></select></div>
+        <div><label for="pub-person">Group member</label><select id="pub-person"><option value="">All group members</option></select></div>
+      </div>
+      <button type="button" class="btn" id="pub-reset">Clear filters</button>
+      <p id="pub-count" role="status" aria-live="polite"></p>
+    </div>
+    <noscript><p>Enable JavaScript for filters. All publications are listed below.</p></noscript>
     {% assign last_year = '' %}
     {% for publication in publications %}
       {% assign year_label = publication.year | default: 'Year not listed' %}
       {% if year_label != last_year %}
-        <h3>{{ year_label }}</h3>
+        <h3 class="publication-year" data-year="{{ year_label | escape }}">{{ year_label }}</h3>
         {% assign last_year = year_label %}
       {% endif %}
-      <div class="orcid-work" style="margin-bottom:1.4em;">
+      <div class="orcid-work" data-year="{{ year_label | escape }}" data-type="{{ publication.type | escape }}" data-topics="{{ publication.research_topics | join: ' ' | escape }}">
         <strong><a href="{{ publication.url | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a></strong>
-        <div>
-          <small>
-            {{ publication.type | replace: '-', ' ' | capitalize }}
-            {% if publication.journal != '' %} · <em>{{ publication.journal | escape }}</em>{% endif %}
-            {% if publication.doi != '' %} · DOI: <a href="https://doi.org/{{ publication.doi | escape }}">{{ publication.doi | escape }}</a>{% endif %}
-          </small>
-        </div>
+        <div><small>
+          {{ publication.type | replace: '-', ' ' | capitalize }}
+          {% if publication.journal != '' %} · <em>{{ publication.journal | escape }}</em>{% endif %}
+          {% if publication.doi != '' %} · DOI: <a href="https://doi.org/{{ publication.doi | escape }}">{{ publication.doi | escape }}</a>{% endif %}
+        </small></div>
         <div><small>Group members:
           {% for person in publication.researchers %}
-            <a href="https://orcid.org/{{ person.orcid | escape }}">{{ person.name | escape }}</a>{% unless forloop.last %}, {% endunless %}
+            <a class="publication-researcher" data-orcid="{{ person.orcid | escape }}" href="https://orcid.org/{{ person.orcid | escape }}">{{ person.name | escape }}</a>{% unless forloop.last %}, {% endunless %}
           {% endfor %}
         </small></div>
+        {% include publication-tags.html publication=publication %}
+        {% if publication.keywords.size > 0 or publication.topics.size > 0 %}
+          <details class="publication-metadata"><summary>OpenAlex topics and keywords</summary>
+            {% if publication.topics.size > 0 %}<div><strong>Topics:</strong> {% for term in publication.topics %}{{ term.display_name | escape }}{% unless forloop.last %}; {% endunless %}{% endfor %}</div>{% endif %}
+            {% if publication.keywords.size > 0 %}<div><strong>Keywords:</strong> {% for term in publication.keywords %}{{ term.display_name | escape }}{% unless forloop.last %}; {% endunless %}{% endfor %}</div>{% endif %}
+          </details>
+        {% endif %}
       </div>
     {% endfor %}
   {% else %}
     <p>No publications have been imported yet.</p>
   {% endif %}
 </section>
+<script src="{{ '/assets/js/publication-filter.js' | relative_url }}" defer></script>

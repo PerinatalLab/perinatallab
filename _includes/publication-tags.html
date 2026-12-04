@@ -1,0 +1,9 @@
+{% comment %}Reusable publication tags; caller passes publication=...{% endcomment %}
+{% if include.publication.research_topics.size > 0 %}
+  <div class="publication-tags">
+    {% for topic_id in include.publication.research_topics %}
+      {% assign topic_info = site.data.research_topics[topic_id] %}
+      {% if topic_info %}<a class="page__taxonomy-item" href="{{ '/publications/' | relative_url }}?topic={{ topic_id | url_encode }}">{{ topic_info.name | escape }}</a>{% endif %}
+    {% endfor %}
+  </div>
+{% endif %}
