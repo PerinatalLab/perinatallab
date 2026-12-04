@@ -21,10 +21,18 @@
     "month": 12,
     "day": 1,
     "type": "preprint",
-    "journal": "",
+    "journal": "medRxiv",
     "doi": "10.64898/2026.11.30.26369125",
     "url": "https://doi.org/10.64898/2026.11.30.26369125",
     "researchers": [
+      {
+        "name": "Julius Juodakis",
+        "orcid": "0000-0001-5600-974X"
+      },
+      {
+        "name": "Karin Ytterberg",
+        "orcid": "0000-0002-4314-1546"
+      },
       {
         "name": "Pol Solé Navais",
         "orcid": "0000-0002-3326-266X"
@@ -608,7 +616,7 @@
     "year": 2026,
     "month": 2,
     "day": 26,
-    "type": "other",
+    "type": "preprint",
     "journal": "medRxiv",
     "doi": "10.64898/2026.02.24.26346962",
     "url": "https://doi.org/10.64898/2026.02.24.26346962",
