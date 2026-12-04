@@ -1,0 +1,10 @@
+# Optional manual corrections. Use a DOI (preferred) or OpenAlex work ID.
+# replace sets the complete list; add and remove then adjust that list.
+# Example (uncomment and substitute a real DOI):
+# "10.1234/example":
+#   add: [preterm-birth, genetics]
+#   remove: [nutrition]
+# Another example:
+# W123456789:
+#   replace: [gestational-duration]
+{}

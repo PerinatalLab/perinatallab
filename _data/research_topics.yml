@@ -1,0 +1,47 @@
+# Stable IDs are used in links and overrides. Edit the phrases, not the IDs.
+# Phrases are matched as whole words against titles and OpenAlex labels.
+preterm-birth:
+  name: Preterm birth
+  keywords: [preterm birth, preterm delivery, preterm labor, preterm labour, premature birth, premature delivery, prematurity, preterm infant, preterm infants]
+gestational-duration:
+  name: Gestational duration
+  keywords: [gestational duration, gestational age, length of gestation, timing of birth, birth timing, postterm birth, post term birth, parturition]
+genetics:
+  name: Genetics and genomics
+  keywords: [genetics, genetic, genomic, genomics, genome wide association, gwas, polygenic, genetic variation, genetic association, gene environment, heritability, epigenetics, epigenetic, transcriptomics]
+epidemiology:
+  name: Epidemiology
+  keywords: [epidemiology, epidemiological, cohort study, cohort studies, population based, case control, register based, registry based, incidence, prevalence, risk factors]
+maternal-health:
+  name: Maternal health
+  keywords: [maternal health, maternal morbidity, maternal mortality, maternal mental health, antenatal care, prenatal care, postpartum, maternal outcomes]
+fetal-growth:
+  name: Fetal growth
+  keywords: [fetal growth, foetal growth, fetal growth restriction, birth weight, birthweight, small for gestational age, large for gestational age, intrauterine growth, fetal development]
+neonatal-outcomes:
+  name: Neonatal outcomes
+  keywords: [neonatal outcomes, neonatal mortality, neonatal morbidity, newborn, neonate, neonatal intensive care, infant mortality, child outcomes, neurodevelopment, bronchopulmonary dysplasia]
+pregnancy-complications:
+  name: Pregnancy complications
+  keywords: [pregnancy complications, preeclampsia, pre eclampsia, gestational diabetes, gestational hypertension, stillbirth, miscarriage, pregnancy loss, placental abruption, premature rupture of membranes]
+placental-biology:
+  name: Placental biology
+  keywords: [placenta, placental, trophoblast, trophoblasts, placentation]
+biomarkers:
+  name: Biomarkers
+  keywords: [biomarker, biomarkers, proteomics, metabolomics, molecular markers, predictive markers]
+infection-inflammation:
+  name: Infection and inflammation
+  keywords: [infection, infections, inflammation, inflammatory, microbiome, microbiota, chorioamnionitis, sepsis, immune response]
+global-health:
+  name: Global health
+  keywords: [global health, low income countries, middle income countries, low and middle income, lmic, health disparities, health equity]
+nutrition:
+  name: Nutrition
+  keywords: [nutrition, nutritional, dietary, diet, micronutrients, folate, folic acid, vitamin, vitamins, supplementation, probiotics]
+clinical-interventions:
+  name: Clinical interventions
+  keywords: [clinical trial, randomized trial, randomised trial, randomized controlled trial, randomised controlled trial, intervention, interventions, cerclage, progesterone, screening, treatment]
+bioinformatics:
+  name: Bioinformatics
+  keywords: [bioinformatics, computational biology, machine learning, artificial intelligence, statistical genetics, computational genomics]
