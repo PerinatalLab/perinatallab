@@ -5,7 +5,8 @@
       {{ area.research_description | markdownify }}
     </div>
     <div style="text-align:left; margin:10px 0;">
-      <a href="{{ '/publications/' | relative_url }}" class="btn btn--large">Publications</a>
+      {% assign area_topic = area.publication_topics | first %}
+      <a href="{{ '/publications/' | relative_url }}{% if area_topic %}?topic={{ area_topic | url_encode }}{% endif %}" class="btn btn--large">Publications</a>
     </div>
   </div>
 </div>
