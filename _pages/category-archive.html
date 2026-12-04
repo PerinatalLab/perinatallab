@@ -1,12 +1,13 @@
 ---
 layout: archive
 permalink: /categories/
-title: "Posts by Category"
+title: "Research pages by category"
 author_profile: true
 ---
 
 {% include base_path %}
-{% include group-by-array collection=site.posts field="categories" %}
+{% assign categorized_content = site.research | concat: site.posts %}
+{% include group-by-array collection=categorized_content field="categories" %}
 
 {% for category in group_names %}
   {% assign posts = group_items[forloop.index0] %}

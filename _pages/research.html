@@ -1,20 +1,14 @@
 ---
-layout: archive
+layout: new_archive
 title: "Research areas"
 permalink: /research/
 author_profile: true
-redirect_from:
-  - /research/research-areas/
 ---
 
-{% assign research_areas = site.research | where_exp: "item", "item.research_order != nil" | sort: "research_order" %}
-{% for area in research_areas %}
-  <div class="list__item">
-    <article class="archive__item">
-      <h2 class="archive__item-title">
-        <a href="{{ area.url | relative_url }}" rel="permalink">{{ area.title | escape }}</a>
-      </h2>
-      {% include research-area.html area=area %}
-    </article>
-  </div>
+
+<p><a href="{{ '/tags/' | relative_url }}">Browse publications by research topic</a></p>
+
+{% for post in site.research %}
+  {% include archive-single.html %}
 {% endfor %}
+

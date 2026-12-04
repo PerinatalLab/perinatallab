@@ -1,17 +1,35 @@
 ---
 layout: archive
 permalink: /tags/
-title: "Posts by Tags"
+title: "Research topics and tags"
 author_profile: true
 ---
 
-{% include base_path %}
-{% include group-by-array collection=site.posts field="tags" %}
-
-{% for tag in group_names %}
-  {% assign posts = group_items[forloop.index0] %}
-  <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag }}</h2>
-  {% for post in posts %}
-    {% include archive-single.html %}
+<h2>Publication research topics</h2>
+<p>Browse automatically classified publications by research area. Counts may overlap because a publication can have several tags.</p>
+<ul>
+{% for topic in site.data.research_topics %}
+  {% assign topic_count = 0 %}
+  {% for work in site.data.orcid_publications %}
+    {% if work.research_topics contains topic[0] %}{% assign topic_count = topic_count | plus: 1 %}{% endif %}
   {% endfor %}
+  <li id="topic-{{ topic[0] | escape }}"><a href="{{ '/publications/' | relative_url }}?topic={{ topic[0] | url_encode }}">{{ topic[1].name | escape }}</a> ({{ topic_count }})</li>
 {% endfor %}
+{% assign unclassified_count = 0 %}
+{% for work in site.data.orcid_publications %}
+  {% unless work.research_topics.size > 0 %}{% assign unclassified_count = unclassified_count | plus: 1 %}{% endunless %}
+{% endfor %}
+<li><a href="{{ '/publications/' | relative_url }}?topic=unclassified">Unclassified</a> ({{ unclassified_count }})</li>
+</ul>
+
+{% comment %}Retain legacy page tags and their existing anchors.{% endcomment %}
+{% assign tagged_content = site.research | concat: site.posts %}
+{% include group-by-array collection=tagged_content field="tags" %}
+{% if group_names.size > 0 %}
+  <h2>Research page tags</h2>
+  {% for tag in group_names %}
+    {% assign tagged_items = group_items[forloop.index0] %}
+    <h3 id="{{ tag | slugify }}">{{ tag | escape }}</h3>
+    <ul>{% for item in tagged_items %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% endfor %}</ul>
+  {% endfor %}
+{% endif %}
