@@ -61,12 +61,17 @@ layout: archive
               </a>
               {% endif %}
             </p>
+            {% include publication-tags.html publication=publication %}
           </div>
           {% assign publication_count = publication_count | plus: 1 %}
       {% endif %}
     {% endif %}
 
     {% endfor %}
+
+    {% if publication_count > 0 %}
+      <p><a href="{{ '/publications/' | relative_url }}?person={{ author_orcid | url_encode }}">View all publications by this researcher</a></p>
+    {% endif %}
 
     {% if publication_count == 0 %}
       <p>No publications were found in this researcher's ORCID record.</p>

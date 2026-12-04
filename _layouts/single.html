@@ -54,6 +54,7 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {{ content }}
+        {% include related-publications.html %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn" target="_blank">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 
@@ -69,6 +70,9 @@ layout: default
       {% include post_pagination.html %}
     </div>
 
+    {% if site.comments.provider and page.comments %}
+      {% include comments.html %}
+    {% endif %}
   </article>
 
   {% comment %}<!-- only show related on a post page when not disabled -->{% endcomment %}
