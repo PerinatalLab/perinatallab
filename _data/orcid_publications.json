@@ -91,27 +91,79 @@
     "primary_topic": {
       "id": "https://openalex.org/T10269",
       "display_name": "Epigenetics and DNA Methylation",
-      "score": 0.8960000276565552
+      "score": 0.8920999765396118
     },
     "topics": [
       {
         "id": "https://openalex.org/T10269",
         "display_name": "Epigenetics and DNA Methylation",
-        "score": 0.8960000276565552
+        "score": 0.8920999765396118
       },
       {
         "id": "https://openalex.org/T11629",
         "display_name": "Birth, Development, and Health",
-        "score": 0.03779999911785126
+        "score": 0.03709999844431877
       },
       {
         "id": "https://openalex.org/T10261",
         "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.031099999323487282
+        "score": 0.03229999914765358
       }
     ],
-    "keywords": [],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/gestation-length",
+        "display_name": "gestation length",
+        "score": 0.9779999852180481
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-birth",
+        "display_name": "preterm birth",
+        "score": 0.9200000166893005
+      },
+      {
+        "id": "https://openalex.org/keywords/dna-methylation",
+        "display_name": "DNA methylation",
+        "score": 0.8600000143051147
+      },
+      {
+        "id": "https://openalex.org/keywords/epigenome-wide-association-study",
+        "display_name": "epigenome-wide association study",
+        "score": 0.8259999752044678
+      },
+      {
+        "id": "https://openalex.org/keywords/dna-methylation-quantitative-trait-loci",
+        "display_name": "DNA methylation quantitative trait loci",
+        "score": 0.871999979019165
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-blood",
+        "display_name": "maternal blood",
+        "score": 0.8970000147819519
+      },
+      {
+        "id": "https://openalex.org/keywords/cpg-islands",
+        "display_name": "CpG islands",
+        "score": 0.9330000281333923
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-genetic-risk",
+        "display_name": "maternal genetic risk",
+        "score": 0.328000009059906
+      },
+      {
+        "id": "https://openalex.org/keywords/second-trimester",
+        "display_name": "second trimester",
+        "score": 0.621999979019165
+      },
+      {
+        "id": "https://openalex.org/keywords/norwegian-mother-father-and-child-cohort-study",
+        "display_name": "Norwegian Mother and Child Cohort Study",
+        "score": 0.8399999737739563
+      }
+    ],
     "research_topics": [
+      "preterm-birth",
       "gestational-duration",
       "genetics",
       "epidemiology"
@@ -35199,7 +35251,7 @@
     "month": 2,
     "day": 15,
     "type": "journal-article",
-    "journal": "Newcastle University ePrints (Newcastle Univesity)",
+    "journal": "Newcastle University research repository",
     "doi": "10.25405/ncl.34348800",
     "url": "https://doi.org/10.25405/ncl.34348800",
     "researchers": [
@@ -51432,7 +51484,7 @@
     "month": 9,
     "day": 5,
     "type": "journal-article",
-    "journal": "Newcastle University ePrints (Newcastle Univesity)",
+    "journal": "Newcastle University research repository",
     "doi": "10.25405/ncl.34195491",
     "url": "https://doi.org/10.25405/ncl.34195491",
     "researchers": [
@@ -60329,23 +60381,23 @@
     "primary_topic": {
       "id": "https://openalex.org/T11290",
       "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.7490000128746033
+      "score": 0.7329000234603882
     },
     "topics": [
       {
         "id": "https://openalex.org/T11290",
         "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.7490000128746033
-      },
-      {
-        "id": "https://openalex.org/T11060",
-        "display_name": "Infant Development and Preterm Care",
-        "score": 0.12620000541210175
+        "score": 0.7329000234603882
       },
       {
         "id": "https://openalex.org/T10453",
         "display_name": "Maternal and Perinatal Health Interventions",
-        "score": 0.0778999999165535
+        "score": 0.13089999556541443
+      },
+      {
+        "id": "https://openalex.org/T11060",
+        "display_name": "Infant Development and Preterm Care",
+        "score": 0.09440000355243683
       }
     ],
     "keywords": [
@@ -61624,8 +61676,8 @@
     "day": 1,
     "type": "journal-article",
     "journal": "Acta Obstetricia Et Gynecologica Scandinavica",
-    "doi": "10.1080/j.0001-6349.2005.00765.x",
-    "url": "https://doi.org/10.1080/j.0001-6349.2005.00765.x",
+    "doi": "10.1111/j.0001-6349.2005.00765.x",
+    "url": "https://doi.org/10.1111/j.0001-6349.2005.00765.x",
     "researchers": [
       {
         "name": "Bo Jacobsson",
@@ -61716,8 +61768,8 @@
     "day": 1,
     "type": "journal-article",
     "journal": "Acta Obstetricia Et Gynecologica Scandinavica",
-    "doi": "10.1080/j.0001-6349.2005.00830.x",
-    "url": "https://doi.org/10.1080/j.0001-6349.2005.00830.x",
+    "doi": "10.1111/j.0001-6349.2005.00830.x",
+    "url": "https://doi.org/10.1111/j.0001-6349.2005.00830.x",
     "researchers": [
       {
         "name": "Bo Jacobsson",
@@ -61801,8 +61853,8 @@
     "day": 1,
     "type": "journal-article",
     "journal": "Acta Obstetricia Et Gynecologica Scandinavica",
-    "doi": "10.1080/j.0001-6349.2005.00708.x",
-    "url": "https://doi.org/10.1080/j.0001-6349.2005.00708.x",
+    "doi": "10.1111/j.0001-6349.2005.00708.x",
+    "url": "https://doi.org/10.1111/j.0001-6349.2005.00708.x",
     "researchers": [
       {
         "name": "Bo Jacobsson",
@@ -63440,8 +63492,8 @@
     "day": 1,
     "type": "journal-article",
     "journal": "Acta Obstetricia Et Gynecologica Scandinavica",
-    "doi": "10.1080/j.1600-0412.2003.00157.x",
-    "url": "https://doi.org/10.1080/j.1600-0412.2003.00157.x",
+    "doi": "10.1034/j.1600-0412.2003.00157.x",
+    "url": "https://doi.org/10.1034/j.1600-0412.2003.00157.x",
     "researchers": [
       {
         "name": "Bo Jacobsson",
@@ -63526,8 +63578,8 @@
     "day": 1,
     "type": "journal-article",
     "journal": "Acta Obstetricia Et Gynecologica Scandinavica",
-    "doi": "10.1080/j.1600-0412.2003.00047.x",
-    "url": "https://doi.org/10.1080/j.1600-0412.2003.00047.x",
+    "doi": "10.1034/j.1600-0412.2003.00047.x",
+    "url": "https://doi.org/10.1034/j.1600-0412.2003.00047.x",
     "researchers": [
       {
         "name": "Bo Jacobsson",
@@ -63729,8 +63781,8 @@
     "day": 1,
     "type": "journal-article",
     "journal": "Acta Obstetricia Et Gynecologica Scandinavica",
-    "doi": "10.1080/j.1600-0412.2002.811103.x",
-    "url": "https://doi.org/10.1080/j.1600-0412.2002.811103.x",
+    "doi": "10.1034/j.1600-0412.2002.811103.x",
+    "url": "https://doi.org/10.1034/j.1600-0412.2002.811103.x",
     "researchers": [
       {
         "name": "Bo Jacobsson",
