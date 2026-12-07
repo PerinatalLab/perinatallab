@@ -114,52 +114,52 @@
       {
         "id": "https://openalex.org/keywords/gestation-length",
         "display_name": "gestation length",
-        "score": 0.9779999852180481
+        "score": 0.9769999980926514
       },
       {
         "id": "https://openalex.org/keywords/preterm-birth",
         "display_name": "preterm birth",
-        "score": 0.9200000166893005
+        "score": 0.9039999842643738
       },
       {
         "id": "https://openalex.org/keywords/dna-methylation",
         "display_name": "DNA methylation",
-        "score": 0.8600000143051147
-      },
-      {
-        "id": "https://openalex.org/keywords/epigenome-wide-association-study",
-        "display_name": "epigenome-wide association study",
-        "score": 0.8259999752044678
+        "score": 0.8389999866485596
       },
       {
         "id": "https://openalex.org/keywords/dna-methylation-quantitative-trait-loci",
         "display_name": "DNA methylation quantitative trait loci",
-        "score": 0.871999979019165
+        "score": 0.8510000109672546
+      },
+      {
+        "id": "https://openalex.org/keywords/epigenome-wide-association-study",
+        "display_name": "epigenome-wide association study",
+        "score": 0.8920000195503235
       },
       {
         "id": "https://openalex.org/keywords/maternal-blood",
         "display_name": "maternal blood",
-        "score": 0.8970000147819519
+        "score": 0.8849999904632568
       },
       {
         "id": "https://openalex.org/keywords/cpg-islands",
         "display_name": "CpG islands",
-        "score": 0.9330000281333923
+        "score": 0.9359999895095825
       },
       {
         "id": "https://openalex.org/keywords/maternal-genetic-risk",
         "display_name": "maternal genetic risk",
-        "score": 0.328000009059906
+        "score": 0.3440000116825104
       },
       {
         "id": "https://openalex.org/keywords/second-trimester",
         "display_name": "second trimester",
-        "score": 0.621999979019165
+        "score": 0.5830000042915344
       },
       {
         "id": "https://openalex.org/keywords/norwegian-mother-father-and-child-cohort-study",
         "display_name": "Norwegian Mother and Child Cohort Study",
-        "score": 0.8399999737739563
+        "score": 0.8169999718666077
       }
     ],
     "research_topics": [
@@ -55487,6 +55487,88 @@
     ]
   },
   {
+    "title": "Intake of probiotic food and risk of spontaneous preterm delivery",
+    "year": 2010,
+    "month": 10,
+    "day": 28,
+    "type": "journal-article",
+    "journal": "American Journal of Clinical Nutrition",
+    "doi": "10.3945/ajcn.110.004085",
+    "url": "https://doi.org/10.3945/ajcn.110.004085",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W2160130122",
+    "primary_topic": {
+      "id": "https://openalex.org/T10141",
+      "display_name": "Probiotics and Fermented Foods",
+      "score": 0.9442999958992004
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "score": 0.9442999958992004
+      },
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.039799999445676804
+      },
+      {
+        "id": "https://openalex.org/T11294",
+        "display_name": "Infant Nutrition and Health",
+        "score": 0.009100000374019146
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/probiotics",
+        "display_name": "probiotics",
+        "score": 0.906000018119812
+      },
+      {
+        "id": "https://openalex.org/keywords/probiotic-dairy-products",
+        "display_name": "probiotic dairy products",
+        "score": 0.7680000066757202
+      },
+      {
+        "id": "https://openalex.org/keywords/spontaneous-preterm-birth",
+        "display_name": "spontaneous preterm birth",
+        "score": 0.8349999785423279
+      },
+      {
+        "id": "https://openalex.org/keywords/lactobacillus",
+        "display_name": "Lactobacillus",
+        "score": 0.7850000262260437
+      },
+      {
+        "id": "https://openalex.org/keywords/pregnancy-complications",
+        "display_name": "pregnancy complications",
+        "score": 0.6940000057220459
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-diet",
+        "display_name": "maternal diet",
+        "score": 0.7039999961853027
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-birth-risk",
+        "display_name": "preterm birth risk",
+        "score": 0.6430000066757202
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "pregnancy-complications",
+      "infection-inflammation",
+      "nutrition"
+    ]
+  },
+  {
     "title": "Antimicrobial resistance in colonizing group B Streptococci before the implementation of a Swedish intrapartum antibiotic prophylaxis program",
     "year": 2010,
     "month": 8,
@@ -60322,37 +60404,31 @@
       {
         "id": "https://openalex.org/keywords/preterm-birth",
         "display_name": "preterm birth",
-        "score": 0.9959999918937683
-      },
-      {
-        "id": "https://openalex.org/keywords/terminology",
-        "display_name": "terminology",
-        "score": 0.6930000185966492
+        "score": 0.8880000114440918
       },
       {
         "id": "https://openalex.org/keywords/primiparous-women",
         "display_name": "primiparous women",
-        "score": 0.9079999923706055
+        "score": 0.9739999771118164
       },
       {
         "id": "https://openalex.org/keywords/low-risk-pregnancy",
         "display_name": "low-risk pregnancy",
-        "score": 0.9179999828338623
+        "score": 0.9539999961853027
       },
       {
-        "id": "https://openalex.org/keywords/singleton-pregnancy",
-        "display_name": "singleton pregnancy",
-        "score": 0.7960000038146973
+        "id": "https://openalex.org/keywords/terminology",
+        "display_name": "terminology",
+        "score": 0.8679999709129333
       },
       {
-        "id": "https://openalex.org/keywords/gestational-age",
-        "display_name": "gestational age",
-        "score": 0.8080000281333923
+        "id": "https://openalex.org/keywords/obstetric-terminology",
+        "display_name": "obstetric terminology",
+        "score": 0.4650000035762787
       }
     ],
     "research_topics": [
       "preterm-birth",
-      "gestational-duration",
       "infection-inflammation",
       "clinical-interventions"
     ]
