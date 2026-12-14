@@ -3182,6 +3182,23 @@
       },
       {
         "id": 188,
+        "label": "John A. Capra",
+        "description": "<b>John A. Capra</b><br>Co-authored works in this dataset: 2<br>Collaborators in this network: 87",
+        "url": "https://openalex.org/A5017645655",
+        "x": 0.123548,
+        "y": -0.022804,
+        "cluster": 2,
+        "weights": {
+          "Documents": 2,
+          "Links": 87,
+          "Total link strength": 168
+        },
+        "scores": {
+          "Pol Solé Navais": 0
+        }
+      },
+      {
+        "id": 189,
         "label": "John A. Curtin",
         "description": "<b>John A. Curtin</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 131",
         "url": "https://openalex.org/A5038384580",
@@ -3192,23 +3209,6 @@
           "Documents": 1,
           "Links": 131,
           "Total link strength": 131
-        },
-        "scores": {
-          "Pol Solé Navais": 0
-        }
-      },
-      {
-        "id": 189,
-        "label": "John Anthony Capra",
-        "description": "<b>John Anthony Capra</b><br>Co-authored works in this dataset: 2<br>Collaborators in this network: 87",
-        "url": "https://openalex.org/A5017645655",
-        "x": 0.123548,
-        "y": -0.022804,
-        "cluster": 2,
-        "weights": {
-          "Documents": 2,
-          "Links": 87,
-          "Total link strength": 168
         },
         "scores": {
           "Pol Solé Navais": 0
@@ -4185,8 +4185,8 @@
       },
       {
         "id": 247,
-        "label": "Lukas Roth",
-        "description": "<b>Lukas Roth</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 67",
+        "label": "Lukas W.A. Roth",
+        "description": "<b>Lukas W.A. Roth</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 67",
         "url": "https://openalex.org/A5101774226",
         "x": -0.566981,
         "y": 0.151453,
@@ -8155,7 +8155,7 @@
       },
       {
         "source_id": 29,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -8805,7 +8805,7 @@
       },
       {
         "source_id": 326,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -9725,7 +9725,7 @@
       },
       {
         "source_id": 249,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -10500,7 +10500,7 @@
       },
       {
         "source_id": 250,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -11135,7 +11135,7 @@
       },
       {
         "source_id": 124,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -11690,7 +11690,7 @@
       },
       {
         "source_id": 424,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -12585,7 +12585,7 @@
       },
       {
         "source_id": 382,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -13920,7 +13920,7 @@
       },
       {
         "source_id": 74,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -14550,7 +14550,7 @@
       },
       {
         "source_id": 373,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -14985,7 +14985,7 @@
       },
       {
         "source_id": 356,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -15620,7 +15620,7 @@
       },
       {
         "source_id": 220,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -16240,7 +16240,7 @@
       },
       {
         "source_id": 77,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -17990,7 +17990,7 @@
       },
       {
         "source_id": 103,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -18600,7 +18600,7 @@
       },
       {
         "source_id": 28,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -19205,7 +19205,7 @@
       },
       {
         "source_id": 268,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -20410,7 +20410,7 @@
       },
       {
         "source_id": 408,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -21005,7 +21005,7 @@
       },
       {
         "source_id": 402,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -21985,7 +21985,7 @@
       },
       {
         "source_id": 144,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -22675,7 +22675,7 @@
       },
       {
         "source_id": 241,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -24000,7 +24000,7 @@
       },
       {
         "source_id": 201,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -24585,7 +24585,7 @@
       },
       {
         "source_id": 377,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -25025,7 +25025,7 @@
       },
       {
         "source_id": 322,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -26500,7 +26500,7 @@
       },
       {
         "source_id": 200,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -27235,7 +27235,7 @@
       },
       {
         "source_id": 330,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -27520,7 +27520,7 @@
       },
       {
         "source_id": 330,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -28630,7 +28630,7 @@
       },
       {
         "source_id": 141,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -30555,7 +30555,7 @@
       },
       {
         "source_id": 239,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -31115,7 +31115,7 @@
       },
       {
         "source_id": 257,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -32290,7 +32290,7 @@
       },
       {
         "source_id": 56,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -32865,7 +32865,7 @@
       },
       {
         "source_id": 34,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -33270,7 +33270,7 @@
       },
       {
         "source_id": 31,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -33660,7 +33660,7 @@
       },
       {
         "source_id": 290,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 1
       },
       {
@@ -34375,7 +34375,7 @@
       },
       {
         "source_id": 197,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -35090,7 +35090,7 @@
       },
       {
         "source_id": 44,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -35510,7 +35510,7 @@
       },
       {
         "source_id": 66,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -35750,7 +35750,7 @@
       },
       {
         "source_id": 66,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -36600,7 +36600,7 @@
       },
       {
         "source_id": 99,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -37395,7 +37395,7 @@
       },
       {
         "source_id": 149,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -37920,7 +37920,7 @@
       },
       {
         "source_id": 169,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -38725,7 +38725,7 @@
       },
       {
         "source_id": 42,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -39545,7 +39545,7 @@
       },
       {
         "source_id": 328,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -40205,7 +40205,7 @@
       },
       {
         "source_id": 157,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -40850,7 +40850,7 @@
       },
       {
         "source_id": 329,
-        "target_id": 189,
+        "target_id": 188,
         "strength": 2
       },
       {
@@ -41245,7 +41245,7 @@
       },
       {
         "source_id": 329,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -42700,7 +42700,7 @@
       },
       {
         "source_id": 317,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -43079,367 +43079,367 @@
         "strength": 1
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 53,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 121,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 227,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 311,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 367,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 395,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 145,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 102,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 104,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 309,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 110,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 40,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 359,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 91,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 332,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 223,
         "strength": 1
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 115,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 253,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 401,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 93,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 69,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 425,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 38,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 404,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 286,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 259,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 334,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 312,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 266,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 248,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 84,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 363,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 26,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 132,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 155,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 277,
         "strength": 1
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 283,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 342,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 337,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 276,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 405,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 371,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 50,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 80,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 1,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 159,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 246,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 89,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 340,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 203,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 118,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 244,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 47,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 111,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 412,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 146,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 269,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 240,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 2,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 224,
         "strength": 1
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 20,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 134,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 58,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 181,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 174,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 208,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 191,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 83,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 137,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 194,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 70,
         "strength": 2
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 291,
         "strength": 1
       },
       {
-        "source_id": 189,
+        "source_id": 188,
         "target_id": 278,
         "strength": 1
       },
@@ -43690,7 +43690,7 @@
       },
       {
         "source_id": 53,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -46850,7 +46850,7 @@
       },
       {
         "source_id": 311,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -47995,7 +47995,7 @@
       },
       {
         "source_id": 367,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -49050,7 +49050,7 @@
       },
       {
         "source_id": 348,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -49530,7 +49530,7 @@
       },
       {
         "source_id": 150,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -51290,7 +51290,7 @@
       },
       {
         "source_id": 319,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -52015,7 +52015,7 @@
       },
       {
         "source_id": 384,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -53185,7 +53185,7 @@
       },
       {
         "source_id": 98,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -53645,7 +53645,7 @@
       },
       {
         "source_id": 109,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -55815,7 +55815,7 @@
       },
       {
         "source_id": 303,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -57895,7 +57895,7 @@
       },
       {
         "source_id": 199,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -58565,7 +58565,7 @@
       },
       {
         "source_id": 284,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -59690,7 +59690,7 @@
       },
       {
         "source_id": 217,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -60125,7 +60125,7 @@
       },
       {
         "source_id": 172,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -61155,7 +61155,7 @@
       },
       {
         "source_id": 414,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -61615,7 +61615,7 @@
       },
       {
         "source_id": 180,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -62920,7 +62920,7 @@
       },
       {
         "source_id": 223,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -63905,7 +63905,7 @@
       },
       {
         "source_id": 339,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -64820,7 +64820,7 @@
       },
       {
         "source_id": 236,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -65225,7 +65225,7 @@
       },
       {
         "source_id": 112,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -65740,7 +65740,7 @@
       },
       {
         "source_id": 281,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -66135,7 +66135,7 @@
       },
       {
         "source_id": 5,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -66525,7 +66525,7 @@
       },
       {
         "source_id": 383,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -67405,7 +67405,7 @@
       },
       {
         "source_id": 101,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -67785,7 +67785,7 @@
       },
       {
         "source_id": 179,
-        "target_id": 188,
+        "target_id": 189,
         "strength": 1
       },
       {
@@ -68789,377 +68789,377 @@
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 205,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 39,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 10,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 17,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 393,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 119,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 324,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 235,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 190,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 120,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 35,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 390,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 68,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 346,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 41,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 270,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 261,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 18,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 48,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 14,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 374,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 67,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 76,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 46,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 353,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 398,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 79,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 307,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 84,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 61,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 13,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 230,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 165,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 86,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 114,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 358,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 212,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 305,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 337,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 276,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 233,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 357,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 215,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 300,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 263,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 89,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 8,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 105,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 139,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 25,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 123,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 47,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 354,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 22,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 232,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 6,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 299,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 351,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 301,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 410,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 375,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 256,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 369,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 146,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 228,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 178,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 160,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 280,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 58,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 158,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 399,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 419,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 262,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 24,
         "strength": 1
       },
       {
-        "source_id": 188,
+        "source_id": 189,
         "target_id": 318,
         "strength": 1
       },
@@ -103619,6 +103619,6 @@
   },
   "info": {
     "title": "Co-authorship network of Pol Solé Navais",
-    "description": "Based on 45 works retrieved from OpenAlex for Pol Solé Navais (A5017094230; 2015–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-08T10:49:49Z."
+    "description": "Based on 45 works retrieved from OpenAlex for Pol Solé Navais (A5017094230; 2015–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-14T23:32:29Z."
   }
 }
