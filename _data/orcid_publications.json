@@ -24725,73 +24725,6 @@
     ]
   },
   {
-    "title": "Equidistributions of mesh patterns of length two",
-    "year": 2021,
-    "month": 3,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "Seminaire Lotharingien de Combinatoire",
-    "doi": "",
-    "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85161449812&partnerID=MN8TOARS",
-    "researchers": [
-      {
-        "name": "Bin Han",
-        "orcid": "0000-0001-7124-2056"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4404168319",
-    "primary_topic": {
-      "id": "https://openalex.org/T10948",
-      "display_name": "Advanced Combinatorial Mathematics",
-      "score": 1.0
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10948",
-        "display_name": "Advanced Combinatorial Mathematics",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/T13500",
-        "display_name": "Probability and Statistical Research",
-        "score": 0.0
-      },
-      {
-        "id": "https://openalex.org/T11567",
-        "display_name": "semigroups and automata theory",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/mesh-patterns",
-        "display_name": "mesh patterns",
-        "score": 0.9819999933242798
-      },
-      {
-        "id": "https://openalex.org/keywords/equidistribution",
-        "display_name": "equidistribution",
-        "score": 0.7480000257492065
-      },
-      {
-        "id": "https://openalex.org/keywords/pattern-avoidance",
-        "display_name": "pattern avoidance",
-        "score": 0.7080000042915344
-      },
-      {
-        "id": "https://openalex.org/keywords/permutations",
-        "display_name": "permutations",
-        "score": 0.7300000190734863
-      },
-      {
-        "id": "https://openalex.org/keywords/involutions",
-        "display_name": "involutions",
-        "score": 0.9900000095367432
-      }
-    ],
-    "research_topics": []
-  },
-  {
     "title": "Activated low-density granulocytes in peripheral and intervillous blood and neutrophil inflammation in placentas from SLE pregnancies",
     "year": 2021,
     "month": 3,
@@ -25567,6 +25500,73 @@
       "preterm-birth",
       "infection-inflammation"
     ]
+  },
+  {
+    "title": "Equidistributions of mesh patterns of length two",
+    "year": 2021,
+    "month": 1,
+    "day": 1,
+    "type": "journal-article",
+    "journal": "Seminaire Lotharingien de Combinatoire",
+    "doi": "",
+    "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85161449812&partnerID=MN8TOARS",
+    "researchers": [
+      {
+        "name": "Bin Han",
+        "orcid": "0000-0001-7124-2056"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4404168319",
+    "primary_topic": {
+      "id": "https://openalex.org/T10948",
+      "display_name": "Advanced Combinatorial Mathematics",
+      "score": 1.0
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10948",
+        "display_name": "Advanced Combinatorial Mathematics",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/T13500",
+        "display_name": "Probability and Statistical Research",
+        "score": 0.0
+      },
+      {
+        "id": "https://openalex.org/T11567",
+        "display_name": "semigroups and automata theory",
+        "score": 0.0
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/mesh-patterns",
+        "display_name": "mesh patterns",
+        "score": 0.9819999933242798
+      },
+      {
+        "id": "https://openalex.org/keywords/equidistribution",
+        "display_name": "equidistribution",
+        "score": 0.7480000257492065
+      },
+      {
+        "id": "https://openalex.org/keywords/pattern-avoidance",
+        "display_name": "pattern avoidance",
+        "score": 0.7080000042915344
+      },
+      {
+        "id": "https://openalex.org/keywords/permutations",
+        "display_name": "permutations",
+        "score": 0.7300000190734863
+      },
+      {
+        "id": "https://openalex.org/keywords/involutions",
+        "display_name": "involutions",
+        "score": 0.9900000095367432
+      }
+    ],
+    "research_topics": []
   },
   {
     "title": "EQUIDISTRIBUTIONS AROUND SPECIAL KINDS OF DESCENTS AND EXCEDANCES",
@@ -29293,68 +29293,6 @@
     ]
   },
   {
-    "title": "Eulerian polynomials and excedance statistics via continued fractions",
-    "year": 2020,
-    "month": 2,
-    "day": 20,
-    "type": "journal-article",
-    "journal": "HAL",
-    "doi": "",
-    "url": "https://hal.science/hal-04770465",
-    "researchers": [
-      {
-        "name": "Bin Han",
-        "orcid": "0000-0001-7124-2056"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4404168357",
-    "primary_topic": {
-      "id": "https://openalex.org/T10948",
-      "display_name": "Advanced Combinatorial Mathematics",
-      "score": 1.0
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10948",
-        "display_name": "Advanced Combinatorial Mathematics",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/T11428",
-        "display_name": "Advanced Mathematical Identities",
-        "score": 0.0
-      },
-      {
-        "id": "https://openalex.org/T11191",
-        "display_name": "Mathematical functions and polynomials",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/eulerian-polynomials",
-        "display_name": "Eulerian polynomials",
-        "score": 0.9950000047683716
-      },
-      {
-        "id": "https://openalex.org/keywords/continued-fractions",
-        "display_name": "continued fractions",
-        "score": 0.7490000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/quadratic-transformation",
-        "display_name": "quadratic transformation",
-        "score": 0.8130000233650208
-      },
-      {
-        "id": "https://openalex.org/keywords/permutation-enumeration",
-        "display_name": "permutation enumeration",
-        "score": 0.6010000109672546
-      }
-    ],
-    "research_topics": []
-  },
-  {
     "title": "Preterm birth and risk for language delays before school entry: A sibling-control study",
     "year": 2020,
     "month": 1,
@@ -29607,6 +29545,68 @@
       "biomarkers",
       "infection-inflammation"
     ]
+  },
+  {
+    "title": "Eulerian polynomials and excedance statistics via continued fractions",
+    "year": 2020,
+    "month": 1,
+    "day": 1,
+    "type": "journal-article",
+    "journal": "HAL",
+    "doi": "",
+    "url": "https://hal.science/hal-04770465",
+    "researchers": [
+      {
+        "name": "Bin Han",
+        "orcid": "0000-0001-7124-2056"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4404168357",
+    "primary_topic": {
+      "id": "https://openalex.org/T10948",
+      "display_name": "Advanced Combinatorial Mathematics",
+      "score": 1.0
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10948",
+        "display_name": "Advanced Combinatorial Mathematics",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/T11428",
+        "display_name": "Advanced Mathematical Identities",
+        "score": 0.0
+      },
+      {
+        "id": "https://openalex.org/T11191",
+        "display_name": "Mathematical functions and polynomials",
+        "score": 0.0
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/eulerian-polynomials",
+        "display_name": "Eulerian polynomials",
+        "score": 0.9950000047683716
+      },
+      {
+        "id": "https://openalex.org/keywords/continued-fractions",
+        "display_name": "continued fractions",
+        "score": 0.7490000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/quadratic-transformation",
+        "display_name": "quadratic transformation",
+        "score": 0.8130000233650208
+      },
+      {
+        "id": "https://openalex.org/keywords/permutation-enumeration",
+        "display_name": "permutation enumeration",
+        "score": 0.6010000109672546
+      }
+    ],
+    "research_topics": []
   },
   {
     "title": "Advances in Endocrine Pathology",
