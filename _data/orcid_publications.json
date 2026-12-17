@@ -8177,7 +8177,7 @@
     "month": 2,
     "day": 19,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.18101",
     "url": "https://doi.org/10.1111/1471-0528.18101",
     "researchers": [
@@ -8804,7 +8804,7 @@
     "month": 12,
     "day": 7,
     "type": "journal-article",
-    "journal": "Comparative Biochemistry and Physiology Part D Genomics and Proteomics",
+    "journal": "Comparative Biochemistry and Physiology Part D: Genomics and Proteomics",
     "doi": "10.1016/j.cbd.2024.101379",
     "url": "https://doi.org/10.1016/j.cbd.2024.101379",
     "researchers": [
@@ -8923,7 +8923,7 @@
     "month": 12,
     "day": 5,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.18039",
     "url": "https://doi.org/10.1111/1471-0528.18039",
     "researchers": [
@@ -15153,7 +15153,7 @@
     "month": 2,
     "day": 27,
     "type": "journal-article",
-    "journal": "Cambridge Prisms Precision Medicine",
+    "journal": "Cambridge Prisms: Precision Medicine",
     "doi": "10.1017/pcm.2023.3",
     "url": "https://doi.org/10.1017/pcm.2023.3",
     "researchers": [
@@ -23328,7 +23328,7 @@
     "month": 6,
     "day": 10,
     "type": "letter",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.16763",
     "url": "https://doi.org/10.1111/1471-0528.16763",
     "researchers": [
@@ -24640,7 +24640,7 @@
     "month": 3,
     "day": 9,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.16663",
     "url": "https://doi.org/10.1111/1471-0528.16663",
     "researchers": [
@@ -26204,7 +26204,7 @@
     "month": 10,
     "day": 19,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.16519",
     "url": "https://doi.org/10.1111/1471-0528.16519",
     "researchers": [
@@ -43122,7 +43122,7 @@
     "month": 12,
     "day": 8,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.13727",
     "url": "https://doi.org/10.1111/1471-0528.13727",
     "researchers": [
@@ -46299,7 +46299,7 @@
     "month": 8,
     "day": 7,
     "type": "journal-article",
-    "journal": "Sensors and Actuators B Chemical",
+    "journal": "Sensors and Actuators B: Chemical",
     "doi": "10.1016/j.snb.2014.07.125",
     "url": "https://doi.org/10.1016/j.snb.2014.07.125",
     "researchers": [
@@ -50171,7 +50171,7 @@
     "month": 2,
     "day": 19,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/1471-0528.12164",
     "url": "https://doi.org/10.1111/1471-0528.12164",
     "researchers": [
@@ -50473,13 +50473,13 @@
     "openalex_id": "https://openalex.org/W2317684001",
     "primary_topic": {
       "id": "https://openalex.org/T11584",
-      "display_name": "Biochemical Analysis and Sensing Techniques",
+      "display_name": "Taste Perception, Taste Receptors and Sweeteners",
       "score": 0.6377000212669373
     },
     "topics": [
       {
         "id": "https://openalex.org/T11584",
-        "display_name": "Biochemical Analysis and Sensing Techniques",
+        "display_name": "Taste Perception, Taste Receptors and Sweeteners",
         "score": 0.6377000212669373
       },
       {
@@ -50927,7 +50927,7 @@
     "month": 10,
     "day": 11,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2012.03490.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2012.03490.x",
     "researchers": [
@@ -51602,13 +51602,13 @@
     "openalex_id": "https://openalex.org/W2000319168",
     "primary_topic": {
       "id": "https://openalex.org/T11584",
-      "display_name": "Biochemical Analysis and Sensing Techniques",
+      "display_name": "Taste Perception, Taste Receptors and Sweeteners",
       "score": 0.48019999265670776
     },
     "topics": [
       {
         "id": "https://openalex.org/T11584",
-        "display_name": "Biochemical Analysis and Sensing Techniques",
+        "display_name": "Taste Perception, Taste Receptors and Sweeteners",
         "score": 0.48019999265670776
       },
       {
@@ -52363,7 +52363,7 @@
     "month": 4,
     "day": 24,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2012.03328.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2012.03328.x",
     "researchers": [
@@ -54998,7 +54998,7 @@
     "month": 11,
     "day": 4,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2010.02765.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2010.02765.x",
     "researchers": [
@@ -56208,7 +56208,7 @@
     "month": 3,
     "day": 11,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2008.02080.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2008.02080.x",
     "researchers": [
@@ -57096,7 +57096,7 @@
     "month": 10,
     "day": 13,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2008.01896.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2008.01896.x",
     "researchers": [
@@ -57379,7 +57379,7 @@
     "month": 8,
     "day": 11,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2008.01827.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2008.01827.x",
     "researchers": [
@@ -60854,7 +60854,7 @@
     "month": 4,
     "day": 20,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2005.00536.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2005.00536.x",
     "researchers": [
@@ -61140,7 +61140,7 @@
     "month": 2,
     "day": 16,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1111/j.1471-0528.2005.00578.x",
     "url": "https://doi.org/10.1111/j.1471-0528.2005.00578.x",
     "researchers": [
@@ -62912,7 +62912,7 @@
     "month": 6,
     "day": 1,
     "type": "journal-article",
-    "journal": "BJOG An International Journal of Obstetrics & Gynaecology",
+    "journal": "BJOG: An International Journal of Obstetrics & Gynaecology",
     "doi": "10.1046/j.1471-0528.2003.02445.x",
     "url": "https://doi.org/10.1046/j.1471-0528.2003.02445.x",
     "researchers": [
