@@ -2096,23 +2096,23 @@
     "primary_topic": {
       "id": "https://openalex.org/T10209",
       "display_name": "Global Maternal and Child Health",
-      "score": 0.9965999722480774
+      "score": 0.9940999746322632
     },
     "topics": [
       {
         "id": "https://openalex.org/T10209",
         "display_name": "Global Maternal and Child Health",
-        "score": 0.9965999722480774
-      },
-      {
-        "id": "https://openalex.org/T11389",
-        "display_name": "Maternal and fetal healthcare",
-        "score": 0.0012000000569969416
+        "score": 0.9940999746322632
       },
       {
         "id": "https://openalex.org/T12741",
         "display_name": "Maternal and Neonatal Healthcare",
-        "score": 0.0010000000474974513
+        "score": 0.003000000026077032
+      },
+      {
+        "id": "https://openalex.org/T13035",
+        "display_name": "Human Rights and Development",
+        "score": 0.0006000000284984708
       }
     ],
     "keywords": [
@@ -38603,23 +38603,23 @@
     "primary_topic": {
       "id": "https://openalex.org/T10387",
       "display_name": "Fatty Acid Research and Health",
-      "score": 0.9990000128746033
+      "score": 0.9976000189781189
     },
     "topics": [
       {
         "id": "https://openalex.org/T10387",
         "display_name": "Fatty Acid Research and Health",
-        "score": 0.9990000128746033
+        "score": 0.9976000189781189
       },
       {
         "id": "https://openalex.org/T11629",
         "display_name": "Birth, Development, and Health",
-        "score": 0.00019999999494757503
+        "score": 0.0005000000237487257
       },
       {
-        "id": "https://openalex.org/T10866",
-        "display_name": "Nutritional Studies and Diet",
-        "score": 0.00019999999494757503
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.00039999998989515007
       }
     ],
     "keywords": [
@@ -38656,6 +38656,7 @@
     ],
     "research_topics": [
       "preterm-birth",
+      "infection-inflammation",
       "nutrition"
     ]
   },
@@ -50472,25 +50473,25 @@
     ],
     "openalex_id": "https://openalex.org/W2317684001",
     "primary_topic": {
-      "id": "https://openalex.org/T11584",
-      "display_name": "Taste Perception, Taste Receptors and Sweeteners",
-      "score": 0.6377000212669373
+      "id": "https://openalex.org/T13112",
+      "display_name": "Nutrition and Health Studies",
+      "score": 0.33180001378059387
     },
     "topics": [
       {
-        "id": "https://openalex.org/T11584",
-        "display_name": "Taste Perception, Taste Receptors and Sweeteners",
-        "score": 0.6377000212669373
+        "id": "https://openalex.org/T13112",
+        "display_name": "Nutrition and Health Studies",
+        "score": 0.33180001378059387
       },
       {
-        "id": "https://openalex.org/T12741",
-        "display_name": "Maternal and Neonatal Healthcare",
-        "score": 0.06509999930858612
+        "id": "https://openalex.org/T14242",
+        "display_name": "Nutrition, Health, and Society Studies",
+        "score": 0.23690000176429749
       },
       {
-        "id": "https://openalex.org/T11964",
-        "display_name": "Pregnancy and Medication Impact",
-        "score": 0.03610000014305115
+        "id": "https://openalex.org/T10858",
+        "display_name": "Clinical Nutrition and Gastroenterology",
+        "score": 0.05959999933838844
       }
     ],
     "keywords": [
@@ -55114,28 +55115,8 @@
       }
     ],
     "openalex_id": "https://openalex.org/W4253932911",
-    "primary_topic": {
-      "id": "https://openalex.org/T11060",
-      "display_name": "Infant Development and Preterm Care",
-      "score": 0.8817999958992004
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11060",
-        "display_name": "Infant Development and Preterm Care",
-        "score": 0.8817999958992004
-      },
-      {
-        "id": "https://openalex.org/T11184",
-        "display_name": "Neonatal and fetal brain pathology",
-        "score": 0.04899999871850014
-      },
-      {
-        "id": "https://openalex.org/T12741",
-        "display_name": "Maternal and Neonatal Healthcare",
-        "score": 0.017899999395012856
-      }
-    ],
+    "primary_topic": null,
+    "topics": [],
     "keywords": [
       {
         "id": "https://openalex.org/keywords/severe-disabilities",
