@@ -1,5 +1,135 @@
 [
   {
+    "title": "Geographical and sociodemographic differences in the prevalence of cardiovascular disease in pregnancy: A Swedish registry-based study covering 2012–2019",
+    "year": 2026,
+    "month": 12,
+    "day": 18,
+    "type": "journal-article",
+    "journal": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0364745",
+    "url": "https://doi.org/10.1371/journal.pone.0364745",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7252892708",
+    "primary_topic": {
+      "id": "https://openalex.org/T12230",
+      "display_name": "Cardiovascular Issues in Pregnancy",
+      "score": 0.8525000214576721
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T12230",
+        "display_name": "Cardiovascular Issues in Pregnancy",
+        "score": 0.8525000214576721
+      },
+      {
+        "id": "https://openalex.org/T12741",
+        "display_name": "Maternal and Neonatal Healthcare",
+        "score": 0.05849999934434891
+      },
+      {
+        "id": "https://openalex.org/T13522",
+        "display_name": "Cardiovascular Health and Risk Factors",
+        "score": 0.018300000578165054
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/cardiovascular-disease-in-pregnancy",
+        "display_name": "cardiovascular disease in pregnancy",
+        "score": 0.9549999833106995
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-cardiovascular-disease",
+        "display_name": "maternal cardiovascular disease",
+        "score": 0.722000002861023
+      },
+      {
+        "id": "https://openalex.org/keywords/congenital-heart-disease",
+        "display_name": "congenital heart disease",
+        "score": 0.9739999771118164
+      },
+      {
+        "id": "https://openalex.org/keywords/acquired-cardiovascular-disease",
+        "display_name": "acquired cardiovascular disease",
+        "score": 0.9419999718666077
+      },
+      {
+        "id": "https://openalex.org/keywords/sociodemographic-disparities",
+        "display_name": "sociodemographic disparities",
+        "score": 0.7329999804496765
+      },
+      {
+        "id": "https://openalex.org/keywords/geographic-clustering",
+        "display_name": "geographic clustering",
+        "score": 0.8230000138282776
+      },
+      {
+        "id": "https://openalex.org/keywords/neighborhood-socioeconomic-characteristics",
+        "display_name": "neighborhood socioeconomic characteristics",
+        "score": 0.4230000078678131
+      },
+      {
+        "id": "https://openalex.org/keywords/rural-residence",
+        "display_name": "rural residence",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/household-income",
+        "display_name": "household income",
+        "score": 0.7409999966621399
+      },
+      {
+        "id": "https://openalex.org/keywords/region-of-birth",
+        "display_name": "region of birth",
+        "score": 0.6949999928474426
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-health",
+        "display_name": "maternal health",
+        "score": 0.36899998784065247
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-morbidity",
+        "display_name": "maternal morbidity",
+        "score": 0.6380000114440918
+      },
+      {
+        "id": "https://openalex.org/keywords/sweden",
+        "display_name": "Sweden",
+        "score": 0.503000020980835
+      },
+      {
+        "id": "https://openalex.org/keywords/bayesian-spatial-modeling",
+        "display_name": "Bayesian spatial models",
+        "score": 0.765999972820282
+      },
+      {
+        "id": "https://openalex.org/keywords/national-patient-register",
+        "display_name": "National Patient Register",
+        "score": 0.890999972820282
+      },
+      {
+        "id": "https://openalex.org/keywords/skane",
+        "display_name": "Skåne",
+        "score": 0.9959999918937683
+      },
+      {
+        "id": "https://openalex.org/keywords/ostergotland",
+        "display_name": "Östergötland",
+        "score": 0.9660000205039978
+      }
+    ],
+    "research_topics": [
+      "epidemiology",
+      "maternal-health"
+    ]
+  },
+  {
     "title": "Spatio-temporal modelling of COVID-19 in Sweden",
     "year": 2026,
     "month": 12,
@@ -2117,49 +2247,34 @@
     ],
     "keywords": [
       {
-        "id": "https://openalex.org/keywords/maternal-health",
-        "display_name": "maternal health",
-        "score": 0.7950000166893005
-      },
-      {
-        "id": "https://openalex.org/keywords/neonatal-health",
-        "display_name": "newborn health",
-        "score": 0.9879999756813049
+        "id": "https://openalex.org/keywords/maternal-and-newborn-health",
+        "display_name": "maternal and newborn health",
+        "score": 0.9079999923706055
       },
       {
         "id": "https://openalex.org/keywords/sustainable-development-goals",
         "display_name": "Sustainable Development Goals",
-        "score": 0.8939999938011169
+        "score": 0.8809999823570251
+      },
+      {
+        "id": "https://openalex.org/keywords/global-health-agenda",
+        "display_name": "global health agenda",
+        "score": 0.6949999928474426
       },
       {
         "id": "https://openalex.org/keywords/maternal-mortality",
         "display_name": "maternal mortality",
-        "score": 0.8569999933242798
+        "score": 0.5960000157356262
       },
       {
-        "id": "https://openalex.org/keywords/neonatal-mortality",
-        "display_name": "neonatal mortality",
-        "score": 0.9210000038146973
-      },
-      {
-        "id": "https://openalex.org/keywords/sdg-3",
-        "display_name": "Sustainable Development Goal 3",
-        "score": 0.5879999995231628
-      },
-      {
-        "id": "https://openalex.org/keywords/global-health-priorities",
-        "display_name": "global health priorities",
+        "id": "https://openalex.org/keywords/neonatal-health",
+        "display_name": "newborn health",
         "score": 0.6140000224113464
       },
       {
-        "id": "https://openalex.org/keywords/preventable-mortality",
-        "display_name": "preventable deaths",
-        "score": 0.6240000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/global-health-policy",
-        "display_name": "global health policy",
-        "score": 0.6380000114440918
+        "id": "https://openalex.org/keywords/health-policy",
+        "display_name": "health policy",
+        "score": 0.5370000004768372
       }
     ],
     "research_topics": [
@@ -38626,32 +38741,22 @@
       {
         "id": "https://openalex.org/keywords/long-chain-n-3-polyunsaturated-fatty-acids",
         "display_name": "n-3 long-chain polyunsaturated fatty acids",
-        "score": 0.9330000281333923
+        "score": 0.9340000152587891
       },
       {
         "id": "https://openalex.org/keywords/preterm-birth",
         "display_name": "preterm birth",
-        "score": 0.9049999713897705
+        "score": 0.7689999938011169
       },
       {
-        "id": "https://openalex.org/keywords/lean-fish",
-        "display_name": "lean fish",
-        "score": 0.7089999914169312
-      },
-      {
-        "id": "https://openalex.org/keywords/fatty-fish",
-        "display_name": "fatty fish",
-        "score": 0.9860000014305115
-      },
-      {
-        "id": "https://openalex.org/keywords/dietary-supplementation",
-        "display_name": "dietary supplementation",
-        "score": 0.49399998784065247
+        "id": "https://openalex.org/keywords/maternal-nutrition",
+        "display_name": "maternal nutrition",
+        "score": 0.4320000112056732
       },
       {
         "id": "https://openalex.org/keywords/pregnancy",
         "display_name": "pregnancy",
-        "score": 0.6840000152587891
+        "score": 0.42399999499320984
       }
     ],
     "research_topics": [
@@ -50494,50 +50599,8 @@
         "score": 0.05959999933838844
       }
     ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/artificially-sweetened-beverages",
-        "display_name": "artificially sweetened beverages",
-        "score": 0.9700000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-birth",
-        "display_name": "preterm birth",
-        "score": 0.9850000143051147
-      },
-      {
-        "id": "https://openalex.org/keywords/late-preterm-birth",
-        "display_name": "late preterm birth",
-        "score": 0.8230000138282776
-      },
-      {
-        "id": "https://openalex.org/keywords/sugar-sweetened-beverages",
-        "display_name": "sugar-sweetened beverages",
-        "score": 0.7929999828338623
-      },
-      {
-        "id": "https://openalex.org/keywords/confounding",
-        "display_name": "confounding",
-        "score": 0.5830000042915344
-      },
-      {
-        "id": "https://openalex.org/keywords/confidence-intervals",
-        "display_name": "confidence intervals",
-        "score": 0.5490000247955322
-      },
-      {
-        "id": "https://openalex.org/keywords/biological-plausibility",
-        "display_name": "biological plausibility",
-        "score": 0.6909999847412109
-      },
-      {
-        "id": "https://openalex.org/keywords/maternal-diet",
-        "display_name": "maternal diet",
-        "score": 0.37599998712539673
-      }
-    ],
+    "keywords": [],
     "research_topics": [
-      "preterm-birth",
       "nutrition"
     ]
   },
@@ -55117,63 +55180,8 @@
     "openalex_id": "https://openalex.org/W4253932911",
     "primary_topic": null,
     "topics": [],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/severe-disabilities",
-        "display_name": "severe disabilities",
-        "score": 0.5989999771118164
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-infants",
-        "display_name": "preterm infants",
-        "score": 0.7369999885559082
-      },
-      {
-        "id": "https://openalex.org/keywords/cystic-periventricular-leukomalacia",
-        "display_name": "cystic periventricular leukomalacia",
-        "score": 0.9330000281333923
-      },
-      {
-        "id": "https://openalex.org/keywords/intraventricular-hemorrhage",
-        "display_name": "intraventricular hemorrhage",
-        "score": 0.8970000147819519
-      },
-      {
-        "id": "https://openalex.org/keywords/retinopathy-of-prematurity",
-        "display_name": "retinopathy of prematurity",
-        "score": 0.9959999918937683
-      },
-      {
-        "id": "https://openalex.org/keywords/oxygen-exposure",
-        "display_name": "oxygen exposure",
-        "score": 0.4749999940395355
-      },
-      {
-        "id": "https://openalex.org/keywords/birth-weight",
-        "display_name": "birth weight",
-        "score": 0.9169999957084656
-      },
-      {
-        "id": "https://openalex.org/keywords/congenital-malformations",
-        "display_name": "congenital malformations",
-        "score": 0.7360000014305115
-      },
-      {
-        "id": "https://openalex.org/keywords/risk-factors",
-        "display_name": "risk factors",
-        "score": 0.5040000081062317
-      },
-      {
-        "id": "https://openalex.org/keywords/apgar-score",
-        "display_name": "Apgar score",
-        "score": 0.6019999980926514
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "epidemiology",
-      "fetal-growth"
-    ]
+    "keywords": [],
+    "research_topics": []
   },
   {
     "title": "Intake of probiotic food and risk of spontaneous preterm delivery",
