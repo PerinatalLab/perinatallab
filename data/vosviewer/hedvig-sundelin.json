@@ -6,8 +6,8 @@
         "label": "Alexandra Havdahl",
         "description": "<b>Alexandra Havdahl</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5037368680",
-        "x": 0.836446,
-        "y": 0.386942,
+        "x": 0.389417,
+        "y": 0.670849,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -23,8 +23,8 @@
         "label": "Annika Rosengren",
         "description": "<b>Annika Rosengren</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
         "url": "https://openalex.org/A5055200248",
-        "x": -0.824002,
-        "y": -0.180815,
+        "x": -0.732669,
+        "y": -0.515961,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -39,9 +39,9 @@
         "id": 3,
         "label": "Bin Han",
         "description": "<b>Bin Han</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
-        "url": "https://openalex.org/A5126948632",
-        "x": -0.175819,
-        "y": -0.846128,
+        "url": "https://openalex.org/A5072394907",
+        "x": -0.288793,
+        "y": -0.841772,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -57,8 +57,8 @@
         "label": "Bo Jacobsson",
         "description": "<b>Bo Jacobsson</b><br>Co-authored works in this dataset: 3<br>Collaborators in this network: 19",
         "url": "https://openalex.org/A5091876255",
-        "x": 0.160083,
-        "y": -0.233852,
+        "x": 0.095474,
+        "y": -0.090078,
         "cluster": 2,
         "weights": {
           "Documents": 3,
@@ -74,8 +74,8 @@
         "label": "Elizabeth C. Corfield",
         "description": "<b>Elizabeth C. Corfield</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5088553499",
-        "x": 0.541711,
-        "y": 0.044261,
+        "x": 0.31249,
+        "y": 0.400333,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -91,8 +91,8 @@
         "label": "Hedvig Sundelin",
         "description": "<b>Hedvig Sundelin</b><br>Co-authored works in this dataset: 4<br>Collaborators in this network: 20",
         "url": "https://openalex.org/A5118386600",
-        "x": -0.201136,
-        "y": -0.026357,
+        "x": -0.219752,
+        "y": 0.079523,
         "cluster": 2,
         "weights": {
           "Documents": 4,
@@ -108,8 +108,8 @@
         "label": "Julius Juodakis",
         "description": "<b>Julius Juodakis</b><br>Co-authored works in this dataset: 3<br>Collaborators in this network: 19",
         "url": "https://openalex.org/A5077104442",
-        "x": -0.005417,
-        "y": -0.209772,
+        "x": 0.124079,
+        "y": -0.239577,
         "cluster": 2,
         "weights": {
           "Documents": 3,
@@ -125,8 +125,8 @@
         "label": "Karin Ytterberg",
         "description": "<b>Karin Ytterberg</b><br>Co-authored works in this dataset: 4<br>Collaborators in this network: 20",
         "url": "https://openalex.org/A5033063169",
-        "x": -0.023095,
-        "y": 0.037384,
+        "x": -0.123171,
+        "y": -0.088451,
         "cluster": 2,
         "weights": {
           "Documents": 4,
@@ -142,8 +142,8 @@
         "label": "Marc Vaudel",
         "description": "<b>Marc Vaudel</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5037607788",
-        "x": 0.699255,
-        "y": -0.169131,
+        "x": 0.581883,
+        "y": -0.074839,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -159,8 +159,8 @@
         "label": "Mikael Norman",
         "description": "<b>Mikael Norman</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
         "url": "https://openalex.org/A5014823569",
-        "x": -0.532024,
-        "y": -0.556115,
+        "x": -0.563158,
+        "y": -0.763206,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -173,11 +173,11 @@
       },
       {
         "id": 11,
-        "label": "Ole A. Andreassen",
-        "description": "<b>Ole A. Andreassen</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "label": "Ole Andreas Andreassen",
+        "description": "<b>Ole Andreas Andreassen</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5020215901",
-        "x": 0.557905,
-        "y": 0.341895,
+        "x": 0.020006,
+        "y": 0.50544,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -193,8 +193,8 @@
         "label": "Patricia Nyeboe",
         "description": "<b>Patricia Nyeboe</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
         "url": "https://openalex.org/A5126908628",
-        "x": -0.458257,
-        "y": -0.901126,
+        "x": -0.052852,
+        "y": -0.764318,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -210,8 +210,8 @@
         "label": "Per Minor Magnus",
         "description": "<b>Per Minor Magnus</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5011847910",
-        "x": 0.279447,
-        "y": 0.440711,
+        "x": 0.151367,
+        "y": 0.682577,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -227,8 +227,8 @@
         "label": "Pol Solé-Navais",
         "description": "<b>Pol Solé-Navais</b><br>Co-authored works in this dataset: 4<br>Collaborators in this network: 20",
         "url": "https://openalex.org/A5017094230",
-        "x": -0.189348,
-        "y": 0.161895,
+        "x": -0.06428,
+        "y": 0.079047,
         "cluster": 2,
         "weights": {
           "Documents": 4,
@@ -241,11 +241,11 @@
       },
       {
         "id": 15,
-        "label": "Pål R. Njølstad",
-        "description": "<b>Pål R. Njølstad</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "label": "Pål Rasmus Njølstad",
+        "description": "<b>Pål Rasmus Njølstad</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5012146929",
-        "x": 0.851162,
-        "y": 0.094566,
+        "x": 0.466043,
+        "y": 0.178613,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -261,8 +261,8 @@
         "label": "Staffan Nilsson",
         "description": "<b>Staffan Nilsson</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5018810546",
-        "x": 0.384317,
-        "y": 0.733115,
+        "x": 0.706243,
+        "y": 0.355176,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -278,8 +278,8 @@
         "label": "Stefan Johansson",
         "description": "<b>Stefan Johansson</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5021148250",
-        "x": 0.647252,
-        "y": 0.630418,
+        "x": 0.73565,
+        "y": 0.115551,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -295,8 +295,8 @@
         "label": "Teresia Svanvik",
         "description": "<b>Teresia Svanvik</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
         "url": "https://openalex.org/A5030940205",
-        "x": -0.75919,
-        "y": -0.751451,
+        "x": -0.42109,
+        "y": -0.536708,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -312,8 +312,8 @@
         "label": "Ulf Strömberg",
         "description": "<b>Ulf Strömberg</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 10",
         "url": "https://openalex.org/A5041186075",
-        "x": -0.890428,
-        "y": -0.455225,
+        "x": -0.706572,
+        "y": -0.25933,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -329,8 +329,8 @@
         "label": "Xiaoping Wu",
         "description": "<b>Xiaoping Wu</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5100668594",
-        "x": 0.101139,
-        "y": 0.654112,
+        "x": 0.589684,
+        "y": 0.549838,
         "cluster": 1,
         "weights": {
           "Documents": 1,
@@ -347,7 +347,7 @@
         "description": "<b>Xiaoping Wu</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 3",
         "url": "https://openalex.org/A5136901864",
         "x": -1.0,
-        "y": 0.804673,
+        "y": 0.557291,
         "cluster": 2,
         "weights": {
           "Documents": 1,
@@ -512,6 +512,11 @@
       },
       {
         "source_id": 10,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
         "target_id": 7,
         "strength": 1
       },
@@ -528,11 +533,6 @@
       {
         "source_id": 10,
         "target_id": 12,
-        "strength": 1
-      },
-      {
-        "source_id": 10,
-        "target_id": 3,
         "strength": 1
       },
       {
@@ -582,6 +582,11 @@
       },
       {
         "source_id": 14,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
         "target_id": 7,
         "strength": 3
       },
@@ -608,11 +613,6 @@
       {
         "source_id": 14,
         "target_id": 12,
-        "strength": 1
-      },
-      {
-        "source_id": 14,
-        "target_id": 3,
         "strength": 1
       },
       {
@@ -772,6 +772,11 @@
       },
       {
         "source_id": 18,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 18,
         "target_id": 7,
         "strength": 1
       },
@@ -788,11 +793,6 @@
       {
         "source_id": 18,
         "target_id": 12,
-        "strength": 1
-      },
-      {
-        "source_id": 18,
-        "target_id": 3,
         "strength": 1
       },
       {
@@ -813,6 +813,11 @@
       {
         "source_id": 8,
         "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 3,
         "strength": 1
       },
       {
@@ -847,11 +852,6 @@
       },
       {
         "source_id": 8,
-        "target_id": 3,
-        "strength": 1
-      },
-      {
-        "source_id": 8,
         "target_id": 21,
         "strength": 1
       },
@@ -917,6 +917,11 @@
       },
       {
         "source_id": 19,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
         "target_id": 7,
         "strength": 1
       },
@@ -936,7 +941,7 @@
         "strength": 1
       },
       {
-        "source_id": 19,
+        "source_id": 2,
         "target_id": 3,
         "strength": 1
       },
@@ -961,8 +966,23 @@
         "strength": 1
       },
       {
-        "source_id": 2,
-        "target_id": 3,
+        "source_id": 3,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 12,
         "strength": 1
       },
       {
@@ -991,11 +1011,6 @@
         "strength": 1
       },
       {
-        "source_id": 7,
-        "target_id": 3,
-        "strength": 1
-      },
-      {
         "source_id": 5,
         "target_id": 4,
         "strength": 1
@@ -1026,11 +1041,6 @@
         "strength": 1
       },
       {
-        "source_id": 4,
-        "target_id": 3,
-        "strength": 1
-      },
-      {
         "source_id": 20,
         "target_id": 6,
         "strength": 1
@@ -1042,17 +1052,7 @@
       },
       {
         "source_id": 6,
-        "target_id": 3,
-        "strength": 1
-      },
-      {
-        "source_id": 6,
         "target_id": 21,
-        "strength": 1
-      },
-      {
-        "source_id": 12,
-        "target_id": 3,
         "strength": 1
       }
     ],
@@ -1069,6 +1069,6 @@
   },
   "info": {
     "title": "Co-authorship network of Hedvig Sundelin",
-    "description": "Based on 4 works retrieved from OpenAlex for Hedvig Sundelin (A5118386600; 2025–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-14T23:32:30Z."
+    "description": "Based on 4 works retrieved from OpenAlex for Hedvig Sundelin (A5118386600; 2025–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-21T13:38:26Z."
   }
 }
