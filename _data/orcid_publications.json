@@ -1,5 +1,86 @@
 [
   {
+    "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study",
+    "year": 2026,
+    "month": 12,
+    "day": 20,
+    "type": "journal-article",
+    "journal": "The Journal of Maternal-Fetal & Neonatal Medicine",
+    "doi": "10.1080/14767058.2026.2775491",
+    "url": "https://doi.org/10.1080/14767058.2026.2775491",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7253465752",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9696999788284302
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9696999788284302
+      },
+      {
+        "id": "https://openalex.org/T10428",
+        "display_name": "Reproductive tract infections research",
+        "score": 0.022600000724196434
+      },
+      {
+        "id": "https://openalex.org/T11961",
+        "display_name": "Neonatal and Maternal Infections",
+        "score": 0.0012000000569969416
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/cervical-microbiota",
+        "display_name": "cervical microbiota",
+        "score": 0.9179999828338623
+      },
+      {
+        "id": "https://openalex.org/keywords/penicillin-g",
+        "display_name": "penicillin G",
+        "score": 0.8309999704360962
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
+        "display_name": "preterm premature rupture of membranes",
+        "score": 0.5630000233650208
+      },
+      {
+        "id": "https://openalex.org/keywords/intravenous-antibiotics",
+        "display_name": "intravenous antibiotics",
+        "score": 0.5709999799728394
+      },
+      {
+        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
+        "display_name": "microbial invasion of the amniotic cavity",
+        "score": 0.7639999985694885
+      },
+      {
+        "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
+        "display_name": "intra-amniotic inflammation",
+        "score": 0.9409999847412109
+      },
+      {
+        "id": "https://openalex.org/keywords/vaginal-microbiota",
+        "display_name": "vaginal microbiota",
+        "score": 0.46799999475479126
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "pregnancy-complications",
+      "infection-inflammation"
+    ]
+  },
+  {
     "title": "Geographical and sociodemographic differences in the prevalence of cardiovascular disease in pregnancy: A Swedish registry-based study covering 2012–2019",
     "year": 2026,
     "month": 12,
