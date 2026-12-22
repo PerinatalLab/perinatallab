@@ -3,6 +3,107 @@
     "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study",
     "year": 2026,
     "month": 12,
+    "day": 21,
+    "type": "dataset",
+    "journal": "Figshare",
+    "doi": "10.6084/m9.figshare.35445503",
+    "url": "https://doi.org/10.6084/m9.figshare.35445503",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7253887903",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9223999977111816
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9223999977111816
+      },
+      {
+        "id": "https://openalex.org/T10428",
+        "display_name": "Reproductive tract infections research",
+        "score": 0.06960000097751617
+      },
+      {
+        "id": "https://openalex.org/T10066",
+        "display_name": "Gut microbiota and health",
+        "score": 0.001500000013038516
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
+        "display_name": "preterm premature rupture of membranes",
+        "score": 0.8820000290870667
+      },
+      {
+        "id": "https://openalex.org/keywords/cervical-microbiota",
+        "display_name": "cervical microbiota",
+        "score": 0.7929999828338623
+      },
+      {
+        "id": "https://openalex.org/keywords/penicillin-g",
+        "display_name": "penicillin G",
+        "score": 0.9779999852180481
+      },
+      {
+        "id": "https://openalex.org/keywords/intrapartum-antibiotic-prophylaxis",
+        "display_name": "intrapartum antibiotic prophylaxis",
+        "score": 0.8330000042915344
+      },
+      {
+        "id": "https://openalex.org/keywords/lactobacillus-iners",
+        "display_name": "Lactobacillus iners",
+        "score": 0.7979999780654907
+      },
+      {
+        "id": "https://openalex.org/keywords/fetal-inflammatory-response-syndrome",
+        "display_name": "fetal inflammatory response",
+        "score": 0.8379999995231628
+      },
+      {
+        "id": "https://openalex.org/keywords/interleukin-6",
+        "display_name": "interleukin-6",
+        "score": 0.8339999914169312
+      },
+      {
+        "id": "https://openalex.org/keywords/community-state-types",
+        "display_name": "community state types",
+        "score": 0.5429999828338623
+      },
+      {
+        "id": "https://openalex.org/keywords/species-richness",
+        "display_name": "species richness",
+        "score": 0.5640000104904175
+      },
+      {
+        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
+        "display_name": "microbial invasion of the amniotic cavity",
+        "score": 0.8220000267028809
+      },
+      {
+        "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
+        "display_name": "intra-amniotic inflammation",
+        "score": 0.8659999966621399
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "pregnancy-complications",
+      "infection-inflammation"
+    ]
+  },
+  {
+    "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study",
+    "year": 2026,
+    "month": 12,
     "day": 20,
     "type": "journal-article",
     "journal": "The Journal of Maternal-Fetal & Neonatal Medicine",
@@ -18,22 +119,22 @@
     "primary_topic": {
       "id": "https://openalex.org/T11290",
       "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.9696999788284302
+      "score": 0.9394999742507935
     },
     "topics": [
       {
         "id": "https://openalex.org/T11290",
         "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.9696999788284302
+        "score": 0.9394999742507935
       },
       {
         "id": "https://openalex.org/T10428",
         "display_name": "Reproductive tract infections research",
-        "score": 0.022600000724196434
+        "score": 0.054499998688697815
       },
       {
-        "id": "https://openalex.org/T11961",
-        "display_name": "Neonatal and Maternal Infections",
+        "id": "https://openalex.org/T10066",
+        "display_name": "Gut microbiota and health",
         "score": 0.0012000000569969416
       }
     ],
@@ -49103,88 +49204,6 @@
     "research_topics": []
   },
   {
-    "title": "A bFGF Antagonist Peptide with Anti-angiogenesis Properties in Non-small Cell Lung Cancer Cells",
-    "year": 2013,
-    "month": 6,
-    "day": 8,
-    "type": "journal-article",
-    "journal": "International Journal of Peptide Research and Therapeutics",
-    "doi": "10.1007/s10989-013-9352-1",
-    "url": "https://doi.org/10.1007/s10989-013-9352-1",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2078281772",
-    "primary_topic": {
-      "id": "https://openalex.org/T10422",
-      "display_name": "Angiogenesis and VEGF in Cancer",
-      "score": 0.6753000020980835
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10422",
-        "display_name": "Angiogenesis and VEGF in Cancer",
-        "score": 0.6753000020980835
-      },
-      {
-        "id": "https://openalex.org/T12287",
-        "display_name": "Fibroblast Growth Factor Research",
-        "score": 0.3237000107765198
-      },
-      {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "score": 9.999999747378752e-05
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/basic-fibroblast-growth-factor",
-        "display_name": "basic fibroblast growth factor",
-        "score": 0.9229999780654907
-      },
-      {
-        "id": "https://openalex.org/keywords/antiangiogenic-activity",
-        "display_name": "antiangiogenic activity",
-        "score": 0.7310000061988831
-      },
-      {
-        "id": "https://openalex.org/keywords/non-small-cell-lung-cancer",
-        "display_name": "non-small cell lung cancer",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/vascular-endothelial-growth-factor",
-        "display_name": "vascular endothelial growth factor",
-        "score": 0.7760000228881836
-      },
-      {
-        "id": "https://openalex.org/keywords/mmp-2",
-        "display_name": "MMP-2",
-        "score": 0.984000027179718
-      },
-      {
-        "id": "https://openalex.org/keywords/mmp-9",
-        "display_name": "MMP-9",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/tumor-growth",
-        "display_name": "tumor growth",
-        "score": 0.765999972820282
-      },
-      {
-        "id": "https://openalex.org/keywords/therapeutic-peptides",
-        "display_name": "peptide therapeutics",
-        "score": 0.4779999852180481
-      }
-    ],
-    "research_topics": []
-  },
-  {
     "title": "Cerebral Palsy and Perinatal Infection in Children Born at Term",
     "year": 2013,
     "month": 6,
@@ -52330,93 +52349,6 @@
     ]
   },
   {
-    "title": "Anti-Proliferation Effect of a Short Peptide on bFGF-Induced Human Gastric Cancer Cells",
-    "year": 2012,
-    "month": 5,
-    "day": 22,
-    "type": "journal-article",
-    "journal": "International Journal of Peptide Research and Therapeutics",
-    "doi": "10.1007/s10989-012-9301-4",
-    "url": "https://doi.org/10.1007/s10989-012-9301-4",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W1974828983",
-    "primary_topic": {
-      "id": "https://openalex.org/T12287",
-      "display_name": "Fibroblast Growth Factor Research",
-      "score": 0.9994999766349792
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T12287",
-        "display_name": "Fibroblast Growth Factor Research",
-        "score": 0.9994999766349792
-      },
-      {
-        "id": "https://openalex.org/T10911",
-        "display_name": "Chemical Synthesis and Analysis",
-        "score": 9.999999747378752e-05
-      },
-      {
-        "id": "https://openalex.org/T10422",
-        "display_name": "Angiogenesis and VEGF in Cancer",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/gastric-cancer",
-        "display_name": "gastric cancer",
-        "score": 0.9039999842643738
-      },
-      {
-        "id": "https://openalex.org/keywords/basic-fibroblast-growth-factor",
-        "display_name": "basic fibroblast growth factor",
-        "score": 0.984000027179718
-      },
-      {
-        "id": "https://openalex.org/keywords/cell-proliferation-inhibition",
-        "display_name": "cell proliferation inhibition",
-        "score": 0.7850000262260437
-      },
-      {
-        "id": "https://openalex.org/keywords/cell-cycle-arrest",
-        "display_name": "cell cycle arrest",
-        "score": 0.8180000185966492
-      },
-      {
-        "id": "https://openalex.org/keywords/g0-g1-phase",
-        "display_name": "G0/G1 phase",
-        "score": 0.8939999938011169
-      },
-      {
-        "id": "https://openalex.org/keywords/erk-signaling",
-        "display_name": "ERK signaling",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/p38-mapk",
-        "display_name": "p38 MAPK",
-        "score": 0.9139999747276306
-      },
-      {
-        "id": "https://openalex.org/keywords/sgc-7901-cells",
-        "display_name": "SGC-7901 cells",
-        "score": 0.8659999966621399
-      },
-      {
-        "id": "https://openalex.org/keywords/growth-factor-antagonists",
-        "display_name": "growth factor antagonists",
-        "score": 0.4230000078678131
-      }
-    ],
-    "research_topics": []
-  },
-  {
     "title": "Umbilical cord blood levels of cortisol and dehydroepiandrosterone sulfate in preterm prelabor rupture of membrane pregnancies complicated by the presence of histological chorioamnionitis",
     "year": 2012,
     "month": 4,
@@ -54556,80 +54488,6 @@
     ]
   },
   {
-    "title": "Lactose Induction Increases Production of Recombinant Keratinocyte Growth Factor-2 in Escherichia coli",
-    "year": 2011,
-    "month": 5,
-    "day": 12,
-    "type": "journal-article",
-    "journal": "International Journal of Peptide Research and Therapeutics",
-    "doi": "10.1007/s10989-011-9249-9",
-    "url": "https://doi.org/10.1007/s10989-011-9249-9",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W1968089709",
-    "primary_topic": {
-      "id": "https://openalex.org/T11124",
-      "display_name": "Protein purification and stability",
-      "score": 0.9336000084877014
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11124",
-        "display_name": "Protein purification and stability",
-        "score": 0.9336000084877014
-      },
-      {
-        "id": "https://openalex.org/T10120",
-        "display_name": "Bacterial Genetics and Biotechnology",
-        "score": 0.025499999523162842
-      },
-      {
-        "id": "https://openalex.org/T10497",
-        "display_name": "Fungal and yeast genetics research",
-        "score": 0.014000000432133675
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/keratinocyte-growth-factor-2",
-        "display_name": "keratinocyte growth factor-2",
-        "score": 0.9829999804496765
-      },
-      {
-        "id": "https://openalex.org/keywords/lactose-induction",
-        "display_name": "lactose induction",
-        "score": 0.8650000095367432
-      },
-      {
-        "id": "https://openalex.org/keywords/recombinant-protein-expression",
-        "display_name": "recombinant protein expression",
-        "score": 0.9340000152587891
-      },
-      {
-        "id": "https://openalex.org/keywords/escherichia-coli-fermentation",
-        "display_name": "Escherichia coli fermentation",
-        "score": 0.9679999947547913
-      },
-      {
-        "id": "https://openalex.org/keywords/protein-solubility",
-        "display_name": "protein solubility",
-        "score": 0.8560000061988831
-      },
-      {
-        "id": "https://openalex.org/keywords/protein-purification",
-        "display_name": "protein purification",
-        "score": 0.6579999923706055
-      }
-    ],
-    "research_topics": [
-      "genetics"
-    ]
-  },
-  {
     "title": "The microbial load with genital mycoplasmas correlates with the degree of histologic chorioamnionitis in preterm PROM",
     "year": 2011,
     "month": 4,
@@ -54708,85 +54566,6 @@
       "preterm-birth",
       "pregnancy-complications",
       "infection-inflammation"
-    ]
-  },
-  {
-    "title": "Effects of a Synthetic bFGF Antagonist Peptide on the Proteome of 3T3 Cells Stimulated with bFGF",
-    "year": 2011,
-    "month": 2,
-    "day": 2,
-    "type": "journal-article",
-    "journal": "International Journal of Peptide Research and Therapeutics",
-    "doi": "10.1007/s10989-011-9240-5",
-    "url": "https://doi.org/10.1007/s10989-011-9240-5",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2057026410",
-    "primary_topic": {
-      "id": "https://openalex.org/T12287",
-      "display_name": "Fibroblast Growth Factor Research",
-      "score": 0.9994999766349792
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T12287",
-        "display_name": "Fibroblast Growth Factor Research",
-        "score": 0.9994999766349792
-      },
-      {
-        "id": "https://openalex.org/T10911",
-        "display_name": "Chemical Synthesis and Analysis",
-        "score": 0.00019999999494757503
-      },
-      {
-        "id": "https://openalex.org/T10422",
-        "display_name": "Angiogenesis and VEGF in Cancer",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/basic-fibroblast-growth-factor",
-        "display_name": "basic fibroblast growth factor",
-        "score": 0.9890000224113464
-      },
-      {
-        "id": "https://openalex.org/keywords/3t3-cells",
-        "display_name": "3T3 fibroblasts",
-        "score": 0.9129999876022339
-      },
-      {
-        "id": "https://openalex.org/keywords/cell-proliferation-inhibition",
-        "display_name": "cell proliferation inhibition",
-        "score": 0.8960000276565552
-      },
-      {
-        "id": "https://openalex.org/keywords/proteomics",
-        "display_name": "proteomics",
-        "score": 0.5070000290870667
-      },
-      {
-        "id": "https://openalex.org/keywords/differentially-expressed-proteins",
-        "display_name": "differentially expressed proteins",
-        "score": 0.8560000061988831
-      },
-      {
-        "id": "https://openalex.org/keywords/epidermal-fatty-acid-binding-protein",
-        "display_name": "epidermal fatty acid binding protein",
-        "score": 0.9860000014305115
-      },
-      {
-        "id": "https://openalex.org/keywords/tumor-progression",
-        "display_name": "tumor progression",
-        "score": 0.5419999957084656
-      }
-    ],
-    "research_topics": [
-      "biomarkers"
     ]
   },
   {
