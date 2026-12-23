@@ -140,39 +140,54 @@
     ],
     "keywords": [
       {
+        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
+        "display_name": "preterm premature rupture of membranes",
+        "score": 0.8550000190734863
+      },
+      {
         "id": "https://openalex.org/keywords/cervical-microbiota",
         "display_name": "cervical microbiota",
-        "score": 0.9179999828338623
+        "score": 0.9700000286102295
       },
       {
         "id": "https://openalex.org/keywords/penicillin-g",
         "display_name": "penicillin G",
+        "score": 0.9760000109672546
+      },
+      {
+        "id": "https://openalex.org/keywords/intrapartum-antibiotic-prophylaxis",
+        "display_name": "intrapartum antibiotic prophylaxis",
         "score": 0.8309999704360962
       },
       {
-        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
-        "display_name": "preterm premature rupture of membranes",
-        "score": 0.5630000233650208
+        "id": "https://openalex.org/keywords/lactobacillus-iners",
+        "display_name": "Lactobacillus iners",
+        "score": 0.8230000138282776
       },
       {
-        "id": "https://openalex.org/keywords/intravenous-antibiotics",
-        "display_name": "intravenous antibiotics",
-        "score": 0.5709999799728394
+        "id": "https://openalex.org/keywords/community-state-types",
+        "display_name": "community state types",
+        "score": 0.6729999780654907
       },
       {
-        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
-        "display_name": "microbial invasion of the amniotic cavity",
-        "score": 0.7639999985694885
+        "id": "https://openalex.org/keywords/fetal-inflammatory-response-syndrome",
+        "display_name": "fetal inflammatory response",
+        "score": 0.8109999895095825
+      },
+      {
+        "id": "https://openalex.org/keywords/interleukin-6",
+        "display_name": "interleukin-6",
+        "score": 0.8679999709129333
       },
       {
         "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
         "display_name": "intra-amniotic inflammation",
-        "score": 0.9409999847412109
+        "score": 0.7179999947547913
       },
       {
-        "id": "https://openalex.org/keywords/vaginal-microbiota",
-        "display_name": "vaginal microbiota",
-        "score": 0.46799999475479126
+        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
+        "display_name": "microbial invasion of the amniotic cavity",
+        "score": 0.9760000109672546
       }
     ],
     "research_topics": [
@@ -1519,6 +1534,99 @@
     ]
   },
   {
+    "title": "Intra-amniotic categories of preterm prelabor rupture of membranes: gestational age-specific distribution, amniotic fluid microbial profiles, and neonatal outcomes",
+    "year": 2026,
+    "month": 9,
+    "day": 1,
+    "type": "journal-article",
+    "journal": "American Journal of Obstetrics and Gynecology",
+    "doi": "10.1016/j.ajog.2026.08.038",
+    "url": "https://doi.org/10.1016/j.ajog.2026.08.038",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7204042304",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 1.0
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/T11961",
+        "display_name": "Neonatal and Maternal Infections",
+        "score": 0.00019999999494757503
+      },
+      {
+        "id": "https://openalex.org/T11060",
+        "display_name": "Infant Development and Preterm Care",
+        "score": 0.0
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
+        "display_name": "preterm premature rupture of membranes",
+        "score": 0.9909999966621399
+      },
+      {
+        "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
+        "display_name": "intra-amniotic inflammation",
+        "score": 0.8270000219345093
+      },
+      {
+        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
+        "display_name": "microbial invasion of the amniotic cavity",
+        "score": 0.9359999895095825
+      },
+      {
+        "id": "https://openalex.org/keywords/interleukin-6",
+        "display_name": "interleukin-6",
+        "score": 0.9110000133514404
+      },
+      {
+        "id": "https://openalex.org/keywords/ureaplasma",
+        "display_name": "Ureaplasma",
+        "score": 0.9290000200271606
+      },
+      {
+        "id": "https://openalex.org/keywords/neonatal-sepsis",
+        "display_name": "neonatal sepsis",
+        "score": 0.9070000052452087
+      },
+      {
+        "id": "https://openalex.org/keywords/neonatal-outcomes",
+        "display_name": "neonatal outcomes",
+        "score": 0.6819999814033508
+      },
+      {
+        "id": "https://openalex.org/keywords/perinatal-outcomes",
+        "display_name": "perinatal outcomes",
+        "score": 0.7689999938011169
+      },
+      {
+        "id": "https://openalex.org/keywords/transabdominal-amniocentesis",
+        "display_name": "transabdominal amniocentesis",
+        "score": 0.8730000257492065
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "gestational-duration",
+      "neonatal-outcomes",
+      "pregnancy-complications",
+      "infection-inflammation"
+    ]
+  },
+  {
     "title": "Fetal sex and inflammatory responses in preterm prelabor rupture of membranes",
     "year": 2026,
     "month": 9,
@@ -1974,99 +2082,6 @@
     ],
     "research_topics": [
       "bioinformatics"
-    ]
-  },
-  {
-    "title": "Intra-amniotic categories of preterm prelabor rupture of membranes: gestational age-specific distribution, amniotic fluid microbial profiles, and neonatal outcomes",
-    "year": 2026,
-    "month": 8,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "American Journal of Obstetrics and Gynecology",
-    "doi": "10.1016/j.ajog.2026.08.038",
-    "url": "https://doi.org/10.1016/j.ajog.2026.08.038",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W7204042304",
-    "primary_topic": {
-      "id": "https://openalex.org/T11290",
-      "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 1.0
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11290",
-        "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/T11961",
-        "display_name": "Neonatal and Maternal Infections",
-        "score": 0.00019999999494757503
-      },
-      {
-        "id": "https://openalex.org/T11060",
-        "display_name": "Infant Development and Preterm Care",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
-        "display_name": "preterm premature rupture of membranes",
-        "score": 0.9909999966621399
-      },
-      {
-        "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
-        "display_name": "intra-amniotic inflammation",
-        "score": 0.8270000219345093
-      },
-      {
-        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
-        "display_name": "microbial invasion of the amniotic cavity",
-        "score": 0.9359999895095825
-      },
-      {
-        "id": "https://openalex.org/keywords/interleukin-6",
-        "display_name": "interleukin-6",
-        "score": 0.9110000133514404
-      },
-      {
-        "id": "https://openalex.org/keywords/ureaplasma",
-        "display_name": "Ureaplasma",
-        "score": 0.9290000200271606
-      },
-      {
-        "id": "https://openalex.org/keywords/neonatal-sepsis",
-        "display_name": "neonatal sepsis",
-        "score": 0.9070000052452087
-      },
-      {
-        "id": "https://openalex.org/keywords/neonatal-outcomes",
-        "display_name": "neonatal outcomes",
-        "score": 0.6819999814033508
-      },
-      {
-        "id": "https://openalex.org/keywords/perinatal-outcomes",
-        "display_name": "perinatal outcomes",
-        "score": 0.7689999938011169
-      },
-      {
-        "id": "https://openalex.org/keywords/transabdominal-amniocentesis",
-        "display_name": "transabdominal amniocentesis",
-        "score": 0.8730000257492065
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "gestational-duration",
-      "neonatal-outcomes",
-      "pregnancy-complications",
-      "infection-inflammation"
     ]
   },
   {
@@ -41703,9 +41718,9 @@
     "month": 6,
     "day": 28,
     "type": "dissertation-thesis",
-    "journal": "Rovira & Virgili repository",
+    "journal": "Repositori institucional URV (Universitat Rovira i Virgili)",
     "doi": "",
-    "url": "http://hdl.handle.net/10803/401551",
+    "url": "http://hdl.handle.net/20.500.11797/TDX2340",
     "researchers": [
       {
         "name": "Pol Solé Navais",
