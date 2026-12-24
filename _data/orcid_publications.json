@@ -392,6 +392,75 @@
     ]
   },
   {
+    "title": "Influence of pea protein hydrolysis and residual digestive enzyme levels on in vitro colonic fermentation in the presence and absence of pea fibres",
+    "year": 2026,
+    "month": 12,
+    "day": 1,
+    "type": "journal-article",
+    "journal": "Food Chemistry",
+    "doi": "10.1016/j.foodchem.2026.152798",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.152798",
+    "researchers": [
+      {
+        "name": "Karin Ytterberg",
+        "orcid": "0000-0002-4314-1546"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7254153297",
+    "primary_topic": {
+      "id": "https://openalex.org/T10140",
+      "display_name": "Food composition and properties",
+      "score": 0.3495999872684479
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10140",
+        "display_name": "Food composition and properties",
+        "score": 0.3495999872684479
+      },
+      {
+        "id": "https://openalex.org/T11561",
+        "display_name": "Protein Hydrolysis and Bioactive Peptides",
+        "score": 0.3418000042438507
+      },
+      {
+        "id": "https://openalex.org/T12489",
+        "display_name": "Microbial Metabolites in Food Biotechnology",
+        "score": 0.16439999639987946
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/in-vitro-colonic-fermentation",
+        "display_name": "in vitro colonic fermentation",
+        "score": 0.9459999799728394
+      },
+      {
+        "id": "https://openalex.org/keywords/pea-fiber",
+        "display_name": "pea fiber",
+        "score": 0.8479999899864197
+      },
+      {
+        "id": "https://openalex.org/keywords/dietary-fiber",
+        "display_name": "dietary fiber",
+        "score": 0.5329999923706055
+      },
+      {
+        "id": "https://openalex.org/keywords/protein-digestion",
+        "display_name": "protein digestion",
+        "score": 0.3930000066757202
+      },
+      {
+        "id": "https://openalex.org/keywords/colonic-fermentation",
+        "display_name": "colonic fermentation",
+        "score": 0.48399999737739563
+      }
+    ],
+    "research_topics": [
+      "nutrition"
+    ]
+  },
+  {
     "title": "Extensive mQTLs but limited epigenome-wide associations in maternal blood at gestational duration-associated loci",
     "year": 2026,
     "month": 12,
@@ -8158,98 +8227,6 @@
       "maternal-health",
       "pregnancy-complications"
     ]
-  },
-  {
-    "title": "Inhibition of sphingosine‐1‐phosphate receptor‐2 attenuates idiopathic pulmonary fibrosis by preventing its binding to dapper1 in bronchial epithelial cells",
-    "year": 2025,
-    "month": 4,
-    "day": 13,
-    "type": "journal-article",
-    "journal": "British Journal of Pharmacology",
-    "doi": "10.1111/bph.70043",
-    "url": "https://doi.org/10.1111/bph.70043",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4409401175",
-    "primary_topic": {
-      "id": "https://openalex.org/T10870",
-      "display_name": "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
-      "score": 0.9204000234603882
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10870",
-        "display_name": "Interstitial Lung Diseases and Idiopathic Pulmonary Fibrosis",
-        "score": 0.9204000234603882
-      },
-      {
-        "id": "https://openalex.org/T11308",
-        "display_name": "Sphingolipid Metabolism and Signaling",
-        "score": 0.06040000170469284
-      },
-      {
-        "id": "https://openalex.org/T11330",
-        "display_name": "Systemic Sclerosis and Related Diseases",
-        "score": 0.003599999938160181
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/idiopathic-pulmonary-fibrosis",
-        "display_name": "idiopathic pulmonary fibrosis",
-        "score": 0.9629999995231628
-      },
-      {
-        "id": "https://openalex.org/keywords/s1pr2",
-        "display_name": "S1PR2",
-        "score": 0.9869999885559082
-      },
-      {
-        "id": "https://openalex.org/keywords/beta-catenin",
-        "display_name": "β-catenin",
-        "score": 0.8410000205039978
-      },
-      {
-        "id": "https://openalex.org/keywords/wnt-beta-catenin-signaling",
-        "display_name": "Wnt/β-catenin signaling",
-        "score": 0.8420000076293945
-      },
-      {
-        "id": "https://openalex.org/keywords/epithelial-mesenchymal-transition",
-        "display_name": "epithelial-mesenchymal transition",
-        "score": 0.968999981880188
-      },
-      {
-        "id": "https://openalex.org/keywords/creb1",
-        "display_name": "CREB1",
-        "score": 0.9980000257492065
-      },
-      {
-        "id": "https://openalex.org/keywords/nuclear-translocation",
-        "display_name": "nuclear translocation",
-        "score": 0.722000002861023
-      },
-      {
-        "id": "https://openalex.org/keywords/pirfenidone",
-        "display_name": "pirfenidone",
-        "score": 0.9739999771118164
-      },
-      {
-        "id": "https://openalex.org/keywords/bleomycin-induced-pulmonary-fibrosis",
-        "display_name": "bleomycin-induced lung fibrosis",
-        "score": 0.8700000047683716
-      },
-      {
-        "id": "https://openalex.org/keywords/bronchial-epithelial-cells",
-        "display_name": "bronchial epithelial cells",
-        "score": 0.7639999985694885
-      }
-    ],
-    "research_topics": []
   },
   {
     "title": "Precision Omics Initiative Sweden (PROMISE) will integrate research with healthcare",
