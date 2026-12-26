@@ -431,34 +431,78 @@
     ],
     "keywords": [
       {
+        "id": "https://openalex.org/keywords/pea-protein",
+        "display_name": "pea protein",
+        "score": 0.8379999995231628
+      },
+      {
+        "id": "https://openalex.org/keywords/proteolysis",
+        "display_name": "proteolysis",
+        "score": 0.9580000042915344
+      },
+      {
+        "id": "https://openalex.org/keywords/degree-of-hydrolysis",
+        "display_name": "degree of hydrolysis",
+        "score": 0.8709999918937683
+      },
+      {
+        "id": "https://openalex.org/keywords/pepsin",
+        "display_name": "pepsin",
+        "score": 0.8669999837875366
+      },
+      {
+        "id": "https://openalex.org/keywords/pancreatin",
+        "display_name": "pancreatin",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/keywords/digestive-enzymes",
+        "display_name": "digestive enzymes",
+        "score": 0.6359999775886536
+      },
+      {
         "id": "https://openalex.org/keywords/in-vitro-colonic-fermentation",
         "display_name": "in vitro colonic fermentation",
-        "score": 0.9459999799728394
+        "score": 0.8859999775886536
       },
       {
-        "id": "https://openalex.org/keywords/pea-fiber",
-        "display_name": "pea fiber",
-        "score": 0.8479999899864197
+        "id": "https://openalex.org/keywords/gut-microbiota",
+        "display_name": "gut microbiota",
+        "score": 0.8740000128746033
       },
       {
-        "id": "https://openalex.org/keywords/dietary-fiber",
-        "display_name": "dietary fiber",
-        "score": 0.5329999923706055
+        "id": "https://openalex.org/keywords/microbial-community-composition",
+        "display_name": "microbial community composition",
+        "score": 0.8169999718666077
       },
       {
-        "id": "https://openalex.org/keywords/protein-digestion",
-        "display_name": "protein digestion",
-        "score": 0.3930000066757202
+        "id": "https://openalex.org/keywords/propionate-production",
+        "display_name": "propionate production",
+        "score": 0.765999972820282
       },
       {
-        "id": "https://openalex.org/keywords/colonic-fermentation",
-        "display_name": "colonic fermentation",
-        "score": 0.48399999737739563
+        "id": "https://openalex.org/keywords/isobutyrate",
+        "display_name": "isobutyrate",
+        "score": 0.8510000109672546
+      },
+      {
+        "id": "https://openalex.org/keywords/isovalerate",
+        "display_name": "isovalerate",
+        "score": 0.9980000257492065
+      },
+      {
+        "id": "https://openalex.org/keywords/ammonia",
+        "display_name": "ammonia",
+        "score": 0.9610000252723694
+      },
+      {
+        "id": "https://openalex.org/keywords/nitrogen-source",
+        "display_name": "nitrogen source",
+        "score": 0.6909999847412109
       }
     ],
     "research_topics": [
-      "infection-inflammation",
-      "nutrition"
+      "infection-inflammation"
     ]
   },
   {
@@ -3230,6 +3274,78 @@
     ]
   },
   {
+    "title": "When belief drives practice: The case of cervical cerclage",
+    "year": 2026,
+    "month": 3,
+    "day": 11,
+    "type": "editorial",
+    "journal": "Pregnancy",
+    "doi": "10.1002/pmf2.70273",
+    "url": "https://doi.org/10.1002/pmf2.70273",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7135081960",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9589999914169312
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9589999914169312
+      },
+      {
+        "id": "https://openalex.org/T10453",
+        "display_name": "Maternal and Perinatal Health Interventions",
+        "score": 0.024700000882148743
+      },
+      {
+        "id": "https://openalex.org/T12715",
+        "display_name": "Pregnancy-related medical research",
+        "score": 0.002099999925121665
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/cervical-cerclage",
+        "display_name": "cervical cerclage",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/clinical-practice",
+        "display_name": "clinical practice",
+        "score": 0.8240000009536743
+      },
+      {
+        "id": "https://openalex.org/keywords/obstetric-practice",
+        "display_name": "obstetric practice",
+        "score": 0.382999986410141
+      },
+      {
+        "id": "https://openalex.org/keywords/cervical-insufficiency",
+        "display_name": "cervical incompetence",
+        "score": 0.4869999885559082
+      },
+      {
+        "id": "https://openalex.org/keywords/pregnancy-loss-prevention",
+        "display_name": "pregnancy loss prevention",
+        "score": 0.3160000145435333
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "pregnancy-complications",
+      "infection-inflammation",
+      "clinical-interventions"
+    ]
+  },
+  {
     "title": "PerinatalLab/Parity_gd_bw: v1.1.0",
     "year": 2026,
     "month": 3,
@@ -3300,78 +3416,6 @@
     "research_topics": [
       "genetics",
       "fetal-growth"
-    ]
-  },
-  {
-    "title": "When belief drives practice: The case of cervical cerclage",
-    "year": 2026,
-    "month": 3,
-    "day": 1,
-    "type": "editorial",
-    "journal": "Pregnancy",
-    "doi": "10.1002/pmf2.70273",
-    "url": "https://doi.org/10.1002/pmf2.70273",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W7135081960",
-    "primary_topic": {
-      "id": "https://openalex.org/T11290",
-      "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.9589999914169312
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11290",
-        "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.9589999914169312
-      },
-      {
-        "id": "https://openalex.org/T10453",
-        "display_name": "Maternal and Perinatal Health Interventions",
-        "score": 0.024700000882148743
-      },
-      {
-        "id": "https://openalex.org/T12715",
-        "display_name": "Pregnancy-related medical research",
-        "score": 0.002099999925121665
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/cervical-cerclage",
-        "display_name": "cervical cerclage",
-        "score": 0.9990000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/clinical-practice",
-        "display_name": "clinical practice",
-        "score": 0.8240000009536743
-      },
-      {
-        "id": "https://openalex.org/keywords/obstetric-practice",
-        "display_name": "obstetric practice",
-        "score": 0.382999986410141
-      },
-      {
-        "id": "https://openalex.org/keywords/cervical-insufficiency",
-        "display_name": "cervical incompetence",
-        "score": 0.4869999885559082
-      },
-      {
-        "id": "https://openalex.org/keywords/pregnancy-loss-prevention",
-        "display_name": "pregnancy loss prevention",
-        "score": 0.3160000145435333
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "pregnancy-complications",
-      "infection-inflammation",
-      "clinical-interventions"
     ]
   },
   {
@@ -4446,7 +4490,7 @@
     "title": "Oral Lacticaseibacillus rhamnosus GG Exposure During Pregnancy and Effects on Maternal Inflammatory Response—A Blinded, Pilot Randomized, Placebo‐Controlled Study",
     "year": 2025,
     "month": 12,
-    "day": 1,
+    "day": 10,
     "type": "journal-article",
     "journal": "American Journal of Reproductive Immunology",
     "doi": "10.1111/aji.70190",
@@ -5465,6 +5509,93 @@
     ]
   },
   {
+    "title": "Nordic randomised trial on laparoscopic versus vaginal cerclage (NORACT): trial protocol for an international, multicentre, randomised controlled trial",
+    "year": 2025,
+    "month": 9,
+    "day": 23,
+    "type": "journal-article",
+    "journal": "BMJ Open",
+    "doi": "10.1136/bmjopen-2025-107093",
+    "url": "https://doi.org/10.1136/bmjopen-2025-107093",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4414485582",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9937000274658203
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9937000274658203
+      },
+      {
+        "id": "https://openalex.org/T10600",
+        "display_name": "Reproductive Health and Contraception",
+        "score": 0.0026000000070780516
+      },
+      {
+        "id": "https://openalex.org/T10453",
+        "display_name": "Maternal and Perinatal Health Interventions",
+        "score": 0.0013000000035390258
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/cerclage",
+        "display_name": "cerclage",
+        "score": 0.7639999985694885
+      },
+      {
+        "id": "https://openalex.org/keywords/laparoscopic-cerclage",
+        "display_name": "laparoscopic cerclage",
+        "score": 0.875
+      },
+      {
+        "id": "https://openalex.org/keywords/transvaginal-cerclage",
+        "display_name": "transvaginal cerclage",
+        "score": 0.9860000014305115
+      },
+      {
+        "id": "https://openalex.org/keywords/transabdominal-cerclage",
+        "display_name": "transabdominal cerclage",
+        "score": 0.9129999876022339
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-birth-prevention",
+        "display_name": "preterm birth prevention",
+        "score": 0.8659999966621399
+      },
+      {
+        "id": "https://openalex.org/keywords/spontaneous-preterm-birth",
+        "display_name": "spontaneous preterm birth",
+        "score": 0.6690000295639038
+      },
+      {
+        "id": "https://openalex.org/keywords/miscarriage",
+        "display_name": "miscarriage",
+        "score": 0.5870000123977661
+      },
+      {
+        "id": "https://openalex.org/keywords/high-risk-pregnancy",
+        "display_name": "high-risk pregnancy",
+        "score": 0.7009999752044678
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "pregnancy-complications",
+      "infection-inflammation",
+      "clinical-interventions"
+    ]
+  },
+  {
     "title": "Reducing post‐cesarean sepsis: Current best practice in prevention and treatment",
     "year": 2025,
     "month": 9,
@@ -5567,93 +5698,6 @@
     "research_topics": [
       "epidemiology",
       "maternal-health",
-      "infection-inflammation",
-      "clinical-interventions"
-    ]
-  },
-  {
-    "title": "Nordic randomised trial on laparoscopic versus vaginal cerclage (NORACT): trial protocol for an international, multicentre, randomised controlled trial",
-    "year": 2025,
-    "month": 9,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "BMJ Open",
-    "doi": "10.1136/bmjopen-2025-107093",
-    "url": "https://doi.org/10.1136/bmjopen-2025-107093",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4414485582",
-    "primary_topic": {
-      "id": "https://openalex.org/T11290",
-      "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.9937000274658203
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11290",
-        "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.9937000274658203
-      },
-      {
-        "id": "https://openalex.org/T10600",
-        "display_name": "Reproductive Health and Contraception",
-        "score": 0.0026000000070780516
-      },
-      {
-        "id": "https://openalex.org/T10453",
-        "display_name": "Maternal and Perinatal Health Interventions",
-        "score": 0.0013000000035390258
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/cerclage",
-        "display_name": "cerclage",
-        "score": 0.7639999985694885
-      },
-      {
-        "id": "https://openalex.org/keywords/laparoscopic-cerclage",
-        "display_name": "laparoscopic cerclage",
-        "score": 0.875
-      },
-      {
-        "id": "https://openalex.org/keywords/transvaginal-cerclage",
-        "display_name": "transvaginal cerclage",
-        "score": 0.9860000014305115
-      },
-      {
-        "id": "https://openalex.org/keywords/transabdominal-cerclage",
-        "display_name": "transabdominal cerclage",
-        "score": 0.9129999876022339
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-birth-prevention",
-        "display_name": "preterm birth prevention",
-        "score": 0.8659999966621399
-      },
-      {
-        "id": "https://openalex.org/keywords/spontaneous-preterm-birth",
-        "display_name": "spontaneous preterm birth",
-        "score": 0.6690000295639038
-      },
-      {
-        "id": "https://openalex.org/keywords/miscarriage",
-        "display_name": "miscarriage",
-        "score": 0.5870000123977661
-      },
-      {
-        "id": "https://openalex.org/keywords/high-risk-pregnancy",
-        "display_name": "high-risk pregnancy",
-        "score": 0.7009999752044678
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "pregnancy-complications",
       "infection-inflammation",
       "clinical-interventions"
     ]
@@ -9832,63 +9876,6 @@
     ]
   },
   {
-    "title": "Sequential Gradient Superposition (SGS) FREE",
-    "year": 2024,
-    "month": 8,
-    "day": 14,
-    "type": "conference-paper",
-    "journal": "Proceedings on CD-ROM - International Society for Magnetic Resonance in Medicine. Scientific Meeting and Exhibition/Proceedings of the International Society for Magnetic Resonance in Medicine, Scientific Meeting and Exhibition",
-    "doi": "10.58530/2023/0304",
-    "url": "https://doi.org/10.58530/2023/0304",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4401574359",
-    "primary_topic": {
-      "id": "https://openalex.org/T10378",
-      "display_name": "Advanced MRI Techniques and Applications",
-      "score": 0.9994999766349792
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10378",
-        "display_name": "Advanced MRI Techniques and Applications",
-        "score": 0.9994999766349792
-      },
-      {
-        "id": "https://openalex.org/T11809",
-        "display_name": "Advanced NMR Techniques and Applications",
-        "score": 0.0003000000142492354
-      },
-      {
-        "id": "https://openalex.org/T11993",
-        "display_name": "Atomic and Subatomic Physics Research",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/free",
-        "display_name": "free",
-        "score": 0.6259999871253967
-      },
-      {
-        "id": "https://openalex.org/keywords/linear-encoding",
-        "display_name": "linear encoding",
-        "score": 0.7120000123977661
-      },
-      {
-        "id": "https://openalex.org/keywords/high-resolution-imaging",
-        "display_name": "high-resolution imaging",
-        "score": 0.48100000619888306
-      }
-    ],
-    "research_topics": []
-  },
-  {
     "title": "Assessment of current biomarkers and interventions to identify and treat women at risk of preterm birth",
     "year": 2024,
     "month": 7,
@@ -10995,6 +10982,253 @@
     ]
   },
   {
+    "title": "Low CD4+ T cell count is related to specific anti-nuclear antibodies, IFNα protein positivity and disease activity in systemic lupus erythematosus pregnancy",
+    "year": 2024,
+    "month": 3,
+    "day": 14,
+    "type": "conference-paper",
+    "journal": "Lupus Science & Medicine",
+    "doi": "10.1136/lupus-2024-el.200",
+    "url": "https://doi.org/10.1136/lupus-2024-el.200",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4392853648",
+    "primary_topic": {
+      "id": "https://openalex.org/T10308",
+      "display_name": "Systemic Lupus Erythematosus Research",
+      "score": 1.0
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10308",
+        "display_name": "Systemic Lupus Erythematosus Research",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/T11510",
+        "display_name": "Reproductive System and Pregnancy",
+        "score": 9.999999747378752e-05
+      },
+      {
+        "id": "https://openalex.org/T11964",
+        "display_name": "Pregnancy and Medication Impact",
+        "score": 0.0
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/systemic-lupus-erythematosus",
+        "display_name": "systemic lupus erythematosus",
+        "score": 0.9879999756813049
+      },
+      {
+        "id": "https://openalex.org/keywords/pregnancy",
+        "display_name": "pregnancy",
+        "score": 0.902999997138977
+      },
+      {
+        "id": "https://openalex.org/keywords/cd4-t-cells",
+        "display_name": "CD4+ T cells",
+        "score": 0.8799999952316284
+      },
+      {
+        "id": "https://openalex.org/keywords/lymphocyte-subsets",
+        "display_name": "lymphocyte subsets",
+        "score": 0.7400000095367432
+      },
+      {
+        "id": "https://openalex.org/keywords/antinuclear-antibodies",
+        "display_name": "antinuclear antibodies",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/anti-dsdna-antibodies",
+        "display_name": "anti-dsDNA antibodies",
+        "score": 0.7929999828338623
+      },
+      {
+        "id": "https://openalex.org/keywords/anti-sm-antibodies",
+        "display_name": "anti-Sm antibodies",
+        "score": 0.9259999990463257
+      },
+      {
+        "id": "https://openalex.org/keywords/type-i-interferon",
+        "display_name": "type I interferon",
+        "score": 0.8059999942779541
+      },
+      {
+        "id": "https://openalex.org/keywords/interferon-alpha",
+        "display_name": "interferon-alpha",
+        "score": 0.777999997138977
+      },
+      {
+        "id": "https://openalex.org/keywords/autoantibody-profile",
+        "display_name": "autoantibody profile",
+        "score": 0.8410000205039978
+      },
+      {
+        "id": "https://openalex.org/keywords/disease-activity",
+        "display_name": "disease activity",
+        "score": 0.7960000038146973
+      },
+      {
+        "id": "https://openalex.org/keywords/lymphopenia",
+        "display_name": "lymphopenia",
+        "score": 0.7720000147819519
+      },
+      {
+        "id": "https://openalex.org/keywords/b-cells",
+        "display_name": "B cells",
+        "score": 0.6769999861717224
+      },
+      {
+        "id": "https://openalex.org/keywords/natural-killer-cells",
+        "display_name": "natural killer cells",
+        "score": 0.9779999852180481
+      },
+      {
+        "id": "https://openalex.org/keywords/antiphospholipid-antibodies",
+        "display_name": "antiphospholipid antibodies",
+        "score": 0.847000002861023
+      },
+      {
+        "id": "https://openalex.org/keywords/adverse-pregnancy-outcomes",
+        "display_name": "adverse pregnancy outcomes",
+        "score": 0.7850000262260437
+      },
+      {
+        "id": "https://openalex.org/keywords/postpartum-period",
+        "display_name": "postpartum period",
+        "score": 0.9010000228881836
+      }
+    ],
+    "research_topics": [
+      "maternal-health"
+    ]
+  },
+  {
+    "title": "Circulating interferon-α levels are elevated during pregnancy in women with SLE who deliver infants that are small for gestational age, preterm and/or have low birth weight",
+    "year": 2024,
+    "month": 3,
+    "day": 14,
+    "type": "conference-paper",
+    "journal": "Lupus Science & Medicine",
+    "doi": "10.1136/lupus-2024-el.199",
+    "url": "https://doi.org/10.1136/lupus-2024-el.199",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4392853611",
+    "primary_topic": {
+      "id": "https://openalex.org/T10308",
+      "display_name": "Systemic Lupus Erythematosus Research",
+      "score": 0.9984999895095825
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10308",
+        "display_name": "Systemic Lupus Erythematosus Research",
+        "score": 0.9984999895095825
+      },
+      {
+        "id": "https://openalex.org/T11510",
+        "display_name": "Reproductive System and Pregnancy",
+        "score": 0.0012000000569969416
+      },
+      {
+        "id": "https://openalex.org/T11964",
+        "display_name": "Pregnancy and Medication Impact",
+        "score": 0.00019999999494757503
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/systemic-lupus-erythematosus",
+        "display_name": "systemic lupus erythematosus",
+        "score": 0.9660000205039978
+      },
+      {
+        "id": "https://openalex.org/keywords/interferon-alpha",
+        "display_name": "interferon-alpha",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/adverse-pregnancy-outcomes",
+        "display_name": "adverse pregnancy outcomes",
+        "score": 0.8349999785423279
+      },
+      {
+        "id": "https://openalex.org/keywords/small-for-gestational-age",
+        "display_name": "small for gestational age",
+        "score": 0.9900000095367432
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-birth",
+        "display_name": "preterm birth",
+        "score": 0.875
+      },
+      {
+        "id": "https://openalex.org/keywords/low-birth-weight",
+        "display_name": "low birth weight",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/keywords/type-i-interferon-signature",
+        "display_name": "type I interferon signature",
+        "score": 0.7490000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/antiphospholipid-antibodies",
+        "display_name": "antiphospholipid antibodies",
+        "score": 0.9459999799728394
+      },
+      {
+        "id": "https://openalex.org/keywords/antinuclear-antibodies",
+        "display_name": "antinuclear antibodies",
+        "score": 0.8999999761581421
+      },
+      {
+        "id": "https://openalex.org/keywords/autoantibodies",
+        "display_name": "autoantibodies",
+        "score": 0.8820000290870667
+      },
+      {
+        "id": "https://openalex.org/keywords/preeclampsia",
+        "display_name": "preeclampsia",
+        "score": 0.9750000238418579
+      },
+      {
+        "id": "https://openalex.org/keywords/pregnancy-complications",
+        "display_name": "pregnancy complications",
+        "score": 0.4909999966621399
+      },
+      {
+        "id": "https://openalex.org/keywords/biomarkers",
+        "display_name": "biomarkers",
+        "score": 0.42500001192092896
+      },
+      {
+        "id": "https://openalex.org/keywords/swedish-women",
+        "display_name": "Swedish women",
+        "score": 0.453000009059906
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "gestational-duration",
+      "fetal-growth",
+      "pregnancy-complications",
+      "biomarkers"
+    ]
+  },
+  {
     "title": "Low CD4 + T cell count is related to specific anti-nuclear antibodies, IFNα protein positivity and disease activity in systemic lupus erythematosus pregnancy",
     "year": 2024,
     "month": 3,
@@ -11500,135 +11734,6 @@
     ]
   },
   {
-    "title": "Low CD4+ T cell count is related to specific anti-nuclear antibodies, IFNα protein positivity and disease activity in systemic lupus erythematosus pregnancy",
-    "year": 2024,
-    "month": 3,
-    "day": 1,
-    "type": "conference-paper",
-    "journal": "Lupus Science & Medicine",
-    "doi": "10.1136/lupus-2024-el.200",
-    "url": "https://doi.org/10.1136/lupus-2024-el.200",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4392853648",
-    "primary_topic": {
-      "id": "https://openalex.org/T10308",
-      "display_name": "Systemic Lupus Erythematosus Research",
-      "score": 1.0
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10308",
-        "display_name": "Systemic Lupus Erythematosus Research",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/T11510",
-        "display_name": "Reproductive System and Pregnancy",
-        "score": 9.999999747378752e-05
-      },
-      {
-        "id": "https://openalex.org/T11964",
-        "display_name": "Pregnancy and Medication Impact",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/systemic-lupus-erythematosus",
-        "display_name": "systemic lupus erythematosus",
-        "score": 0.9879999756813049
-      },
-      {
-        "id": "https://openalex.org/keywords/pregnancy",
-        "display_name": "pregnancy",
-        "score": 0.902999997138977
-      },
-      {
-        "id": "https://openalex.org/keywords/cd4-t-cells",
-        "display_name": "CD4+ T cells",
-        "score": 0.8799999952316284
-      },
-      {
-        "id": "https://openalex.org/keywords/lymphocyte-subsets",
-        "display_name": "lymphocyte subsets",
-        "score": 0.7400000095367432
-      },
-      {
-        "id": "https://openalex.org/keywords/antinuclear-antibodies",
-        "display_name": "antinuclear antibodies",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/anti-dsdna-antibodies",
-        "display_name": "anti-dsDNA antibodies",
-        "score": 0.7929999828338623
-      },
-      {
-        "id": "https://openalex.org/keywords/anti-sm-antibodies",
-        "display_name": "anti-Sm antibodies",
-        "score": 0.9259999990463257
-      },
-      {
-        "id": "https://openalex.org/keywords/type-i-interferon",
-        "display_name": "type I interferon",
-        "score": 0.8059999942779541
-      },
-      {
-        "id": "https://openalex.org/keywords/interferon-alpha",
-        "display_name": "interferon-alpha",
-        "score": 0.777999997138977
-      },
-      {
-        "id": "https://openalex.org/keywords/autoantibody-profile",
-        "display_name": "autoantibody profile",
-        "score": 0.8410000205039978
-      },
-      {
-        "id": "https://openalex.org/keywords/disease-activity",
-        "display_name": "disease activity",
-        "score": 0.7960000038146973
-      },
-      {
-        "id": "https://openalex.org/keywords/lymphopenia",
-        "display_name": "lymphopenia",
-        "score": 0.7720000147819519
-      },
-      {
-        "id": "https://openalex.org/keywords/b-cells",
-        "display_name": "B cells",
-        "score": 0.6769999861717224
-      },
-      {
-        "id": "https://openalex.org/keywords/natural-killer-cells",
-        "display_name": "natural killer cells",
-        "score": 0.9779999852180481
-      },
-      {
-        "id": "https://openalex.org/keywords/antiphospholipid-antibodies",
-        "display_name": "antiphospholipid antibodies",
-        "score": 0.847000002861023
-      },
-      {
-        "id": "https://openalex.org/keywords/adverse-pregnancy-outcomes",
-        "display_name": "adverse pregnancy outcomes",
-        "score": 0.7850000262260437
-      },
-      {
-        "id": "https://openalex.org/keywords/postpartum-period",
-        "display_name": "postpartum period",
-        "score": 0.9010000228881836
-      }
-    ],
-    "research_topics": [
-      "maternal-health"
-    ]
-  },
-  {
     "title": "FIGO Preconception Checklist: Preconception care for mother and baby",
     "year": 2024,
     "month": 3,
@@ -11727,124 +11832,6 @@
       "maternal-health",
       "neonatal-outcomes",
       "nutrition"
-    ]
-  },
-  {
-    "title": "Circulating interferon-α levels are elevated during pregnancy in women with SLE who deliver infants that are small for gestational age, preterm and/or have low birth weight",
-    "year": 2024,
-    "month": 3,
-    "day": 1,
-    "type": "conference-paper",
-    "journal": "Lupus Science & Medicine",
-    "doi": "10.1136/lupus-2024-el.199",
-    "url": "https://doi.org/10.1136/lupus-2024-el.199",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4392853611",
-    "primary_topic": {
-      "id": "https://openalex.org/T10308",
-      "display_name": "Systemic Lupus Erythematosus Research",
-      "score": 0.9984999895095825
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10308",
-        "display_name": "Systemic Lupus Erythematosus Research",
-        "score": 0.9984999895095825
-      },
-      {
-        "id": "https://openalex.org/T11510",
-        "display_name": "Reproductive System and Pregnancy",
-        "score": 0.0012000000569969416
-      },
-      {
-        "id": "https://openalex.org/T11964",
-        "display_name": "Pregnancy and Medication Impact",
-        "score": 0.00019999999494757503
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/systemic-lupus-erythematosus",
-        "display_name": "systemic lupus erythematosus",
-        "score": 0.9660000205039978
-      },
-      {
-        "id": "https://openalex.org/keywords/interferon-alpha",
-        "display_name": "interferon-alpha",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/adverse-pregnancy-outcomes",
-        "display_name": "adverse pregnancy outcomes",
-        "score": 0.8349999785423279
-      },
-      {
-        "id": "https://openalex.org/keywords/small-for-gestational-age",
-        "display_name": "small for gestational age",
-        "score": 0.9900000095367432
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-birth",
-        "display_name": "preterm birth",
-        "score": 0.875
-      },
-      {
-        "id": "https://openalex.org/keywords/low-birth-weight",
-        "display_name": "low birth weight",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/type-i-interferon-signature",
-        "display_name": "type I interferon signature",
-        "score": 0.7490000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/antiphospholipid-antibodies",
-        "display_name": "antiphospholipid antibodies",
-        "score": 0.9459999799728394
-      },
-      {
-        "id": "https://openalex.org/keywords/antinuclear-antibodies",
-        "display_name": "antinuclear antibodies",
-        "score": 0.8999999761581421
-      },
-      {
-        "id": "https://openalex.org/keywords/autoantibodies",
-        "display_name": "autoantibodies",
-        "score": 0.8820000290870667
-      },
-      {
-        "id": "https://openalex.org/keywords/preeclampsia",
-        "display_name": "preeclampsia",
-        "score": 0.9750000238418579
-      },
-      {
-        "id": "https://openalex.org/keywords/pregnancy-complications",
-        "display_name": "pregnancy complications",
-        "score": 0.4909999966621399
-      },
-      {
-        "id": "https://openalex.org/keywords/biomarkers",
-        "display_name": "biomarkers",
-        "score": 0.42500001192092896
-      },
-      {
-        "id": "https://openalex.org/keywords/swedish-women",
-        "display_name": "Swedish women",
-        "score": 0.453000009059906
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "gestational-duration",
-      "fetal-growth",
-      "pregnancy-complications",
-      "biomarkers"
     ]
   },
   {
@@ -12018,6 +12005,115 @@
       "genetics",
       "epidemiology",
       "nutrition"
+    ]
+  },
+  {
+    "title": "Genetic Parameters of Semen Traits and Their Correlations with Conformation Traits in Chinese Holstein Bulls",
+    "year": 2024,
+    "month": 1,
+    "day": 29,
+    "type": "journal-article",
+    "journal": "Veterinary Medicine International",
+    "doi": "10.1155/2024/5593703",
+    "url": "https://doi.org/10.1155/2024/5593703",
+    "researchers": [
+      {
+        "name": "Xiaoping Wu",
+        "orcid": "0000-0002-7844-1397"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4391324527",
+    "primary_topic": {
+      "id": "https://openalex.org/T10594",
+      "display_name": "Genetic and phenotypic traits in livestock",
+      "score": 0.9965999722480774
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10594",
+        "display_name": "Genetic and phenotypic traits in livestock",
+        "score": 0.9965999722480774
+      },
+      {
+        "id": "https://openalex.org/T10116",
+        "display_name": "Sperm and Testicular Function",
+        "score": 0.0026000000070780516
+      },
+      {
+        "id": "https://openalex.org/T10584",
+        "display_name": "Reproductive Physiology in Livestock",
+        "score": 0.0003000000142492354
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/semen-parameters",
+        "display_name": "semen parameters",
+        "score": 0.718999981880188
+      },
+      {
+        "id": "https://openalex.org/keywords/conformation-traits",
+        "display_name": "conformation traits",
+        "score": 0.7300000190734863
+      },
+      {
+        "id": "https://openalex.org/keywords/holstein-bulls",
+        "display_name": "Holstein bulls",
+        "score": 0.8159999847412109
+      },
+      {
+        "id": "https://openalex.org/keywords/heritability",
+        "display_name": "heritability",
+        "score": 0.9129999876022339
+      },
+      {
+        "id": "https://openalex.org/keywords/genetic-correlation",
+        "display_name": "genetic correlation",
+        "score": 0.8339999914169312
+      },
+      {
+        "id": "https://openalex.org/keywords/phenotypic-correlation",
+        "display_name": "phenotypic correlation",
+        "score": 0.7960000038146973
+      },
+      {
+        "id": "https://openalex.org/keywords/scrotal-circumference",
+        "display_name": "scrotal circumference",
+        "score": 0.9039999842643738
+      },
+      {
+        "id": "https://openalex.org/keywords/indirect-selection",
+        "display_name": "indirect selection",
+        "score": 0.7260000109672546
+      },
+      {
+        "id": "https://openalex.org/keywords/bull-breeding",
+        "display_name": "bull breeding",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/sperm-quality",
+        "display_name": "semen quality",
+        "score": 0.6539999842643738
+      },
+      {
+        "id": "https://openalex.org/keywords/semen-volume",
+        "display_name": "semen volume",
+        "score": 0.5329999923706055
+      },
+      {
+        "id": "https://openalex.org/keywords/sperm-concentration",
+        "display_name": "sperm concentration",
+        "score": 0.7450000047683716
+      },
+      {
+        "id": "https://openalex.org/keywords/hip-height",
+        "display_name": "hip height",
+        "score": 0.6819999814033508
+      }
+    ],
+    "research_topics": [
+      "genetics"
     ]
   },
   {
@@ -12376,119 +12472,10 @@
     ]
   },
   {
-    "title": "Genetic Parameters of Semen Traits and Their Correlations with Conformation Traits in Chinese Holstein Bulls",
-    "year": 2024,
-    "month": 1,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "Veterinary Medicine International",
-    "doi": "10.1155/2024/5593703",
-    "url": "https://doi.org/10.1155/2024/5593703",
-    "researchers": [
-      {
-        "name": "Xiaoping Wu",
-        "orcid": "0000-0002-7844-1397"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4391324527",
-    "primary_topic": {
-      "id": "https://openalex.org/T10594",
-      "display_name": "Genetic and phenotypic traits in livestock",
-      "score": 0.9965999722480774
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10594",
-        "display_name": "Genetic and phenotypic traits in livestock",
-        "score": 0.9965999722480774
-      },
-      {
-        "id": "https://openalex.org/T10116",
-        "display_name": "Sperm and Testicular Function",
-        "score": 0.0026000000070780516
-      },
-      {
-        "id": "https://openalex.org/T10584",
-        "display_name": "Reproductive Physiology in Livestock",
-        "score": 0.0003000000142492354
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/semen-parameters",
-        "display_name": "semen parameters",
-        "score": 0.718999981880188
-      },
-      {
-        "id": "https://openalex.org/keywords/conformation-traits",
-        "display_name": "conformation traits",
-        "score": 0.7300000190734863
-      },
-      {
-        "id": "https://openalex.org/keywords/holstein-bulls",
-        "display_name": "Holstein bulls",
-        "score": 0.8159999847412109
-      },
-      {
-        "id": "https://openalex.org/keywords/heritability",
-        "display_name": "heritability",
-        "score": 0.9129999876022339
-      },
-      {
-        "id": "https://openalex.org/keywords/genetic-correlation",
-        "display_name": "genetic correlation",
-        "score": 0.8339999914169312
-      },
-      {
-        "id": "https://openalex.org/keywords/phenotypic-correlation",
-        "display_name": "phenotypic correlation",
-        "score": 0.7960000038146973
-      },
-      {
-        "id": "https://openalex.org/keywords/scrotal-circumference",
-        "display_name": "scrotal circumference",
-        "score": 0.9039999842643738
-      },
-      {
-        "id": "https://openalex.org/keywords/indirect-selection",
-        "display_name": "indirect selection",
-        "score": 0.7260000109672546
-      },
-      {
-        "id": "https://openalex.org/keywords/bull-breeding",
-        "display_name": "bull breeding",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/sperm-quality",
-        "display_name": "semen quality",
-        "score": 0.6539999842643738
-      },
-      {
-        "id": "https://openalex.org/keywords/semen-volume",
-        "display_name": "semen volume",
-        "score": 0.5329999923706055
-      },
-      {
-        "id": "https://openalex.org/keywords/sperm-concentration",
-        "display_name": "sperm concentration",
-        "score": 0.7450000047683716
-      },
-      {
-        "id": "https://openalex.org/keywords/hip-height",
-        "display_name": "hip height",
-        "score": 0.6819999814033508
-      }
-    ],
-    "research_topics": [
-      "genetics"
-    ]
-  },
-  {
     "title": "Impact of high‐risk prenatal screening results for 22q11.2 deletion syndrome on obstetric and neonatal management: Secondary analysis from the SMART study",
     "year": 2023,
     "month": 12,
-    "day": 1,
+    "day": 8,
     "type": "journal-article",
     "journal": "Prenatal Diagnosis",
     "doi": "10.1002/pd.6483",
@@ -13083,100 +13070,10 @@
     ]
   },
   {
-    "title": "European and multi-ancestry genome-wide association meta-analysis of atopic dermatitis highlights importance of systemic immune regulation",
-    "year": 2023,
-    "month": 10,
-    "day": 4,
-    "type": "journal-article",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-023-41180-2",
-    "url": "https://doi.org/10.1038/s41467-023-41180-2",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      },
-      {
-        "name": "Pol Solé Navais",
-        "orcid": "0000-0002-3326-266X"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4387335128",
-    "primary_topic": {
-      "id": "https://openalex.org/T10837",
-      "display_name": "Dermatology and Skin Diseases",
-      "score": 0.9692000150680542
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10837",
-        "display_name": "Dermatology and Skin Diseases",
-        "score": 0.9692000150680542
-      },
-      {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.026000000536441803
-      },
-      {
-        "id": "https://openalex.org/T10051",
-        "display_name": "Asthma and respiratory diseases",
-        "score": 0.0006000000284984708
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/atopic-dermatitis",
-        "display_name": "atopic dermatitis",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/novel-genetic-loci",
-        "display_name": "novel genetic loci",
-        "score": 0.8889999985694885
-      },
-      {
-        "id": "https://openalex.org/keywords/dnase-i-hypersensitivity",
-        "display_name": "DNase I hypersensitivity",
-        "score": 0.8989999890327454
-      },
-      {
-        "id": "https://openalex.org/keywords/expression-quantitative-trait-loci",
-        "display_name": "expression quantitative trait loci",
-        "score": 0.7229999899864197
-      },
-      {
-        "id": "https://openalex.org/keywords/blood-gene-expression",
-        "display_name": "blood gene expression",
-        "score": 0.7149999737739563
-      },
-      {
-        "id": "https://openalex.org/keywords/candidate-gene-prioritization",
-        "display_name": "candidate gene prioritization",
-        "score": 0.8180000185966492
-      },
-      {
-        "id": "https://openalex.org/keywords/drug-repurposing",
-        "display_name": "drug repurposing",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/atopic-inflammation",
-        "display_name": "atopic inflammation",
-        "score": 0.6179999709129333
-      }
-    ],
-    "research_topics": [
-      "genetics",
-      "epidemiology",
-      "infection-inflammation"
-    ]
-  },
-  {
     "title": "FIGO opinion paper: Drivers and solutions to the cesarean delivery epidemic with emphasis on the increasing rates in Africa and Southeastern Europe",
     "year": 2023,
     "month": 10,
-    "day": 1,
+    "day": 8,
     "type": "journal-article",
     "journal": "International Journal of Gynecology & Obstetrics",
     "doi": "10.1002/ijgo.15111",
@@ -13265,6 +13162,96 @@
     "research_topics": [
       "global-health",
       "clinical-interventions"
+    ]
+  },
+  {
+    "title": "European and multi-ancestry genome-wide association meta-analysis of atopic dermatitis highlights importance of systemic immune regulation",
+    "year": 2023,
+    "month": 10,
+    "day": 4,
+    "type": "journal-article",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-023-41180-2",
+    "url": "https://doi.org/10.1038/s41467-023-41180-2",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      },
+      {
+        "name": "Pol Solé Navais",
+        "orcid": "0000-0002-3326-266X"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4387335128",
+    "primary_topic": {
+      "id": "https://openalex.org/T10837",
+      "display_name": "Dermatology and Skin Diseases",
+      "score": 0.9692000150680542
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10837",
+        "display_name": "Dermatology and Skin Diseases",
+        "score": 0.9692000150680542
+      },
+      {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "score": 0.026000000536441803
+      },
+      {
+        "id": "https://openalex.org/T10051",
+        "display_name": "Asthma and respiratory diseases",
+        "score": 0.0006000000284984708
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/atopic-dermatitis",
+        "display_name": "atopic dermatitis",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/keywords/novel-genetic-loci",
+        "display_name": "novel genetic loci",
+        "score": 0.8889999985694885
+      },
+      {
+        "id": "https://openalex.org/keywords/dnase-i-hypersensitivity",
+        "display_name": "DNase I hypersensitivity",
+        "score": 0.8989999890327454
+      },
+      {
+        "id": "https://openalex.org/keywords/expression-quantitative-trait-loci",
+        "display_name": "expression quantitative trait loci",
+        "score": 0.7229999899864197
+      },
+      {
+        "id": "https://openalex.org/keywords/blood-gene-expression",
+        "display_name": "blood gene expression",
+        "score": 0.7149999737739563
+      },
+      {
+        "id": "https://openalex.org/keywords/candidate-gene-prioritization",
+        "display_name": "candidate gene prioritization",
+        "score": 0.8180000185966492
+      },
+      {
+        "id": "https://openalex.org/keywords/drug-repurposing",
+        "display_name": "drug repurposing",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/atopic-inflammation",
+        "display_name": "atopic inflammation",
+        "score": 0.6179999709129333
+      }
+    ],
+    "research_topics": [
+      "genetics",
+      "epidemiology",
+      "infection-inflammation"
     ]
   },
   {
@@ -14419,6 +14406,63 @@
     ]
   },
   {
+    "title": "Sequential Gradient Superposition (SGS) FREE",
+    "year": 2023,
+    "month": 6,
+    "day": 3,
+    "type": "conference-paper",
+    "journal": "Proceedings on CD-ROM - International Society for Magnetic Resonance in Medicine. Scientific Meeting and Exhibition/Proceedings of the International Society for Magnetic Resonance in Medicine, Scientific Meeting and Exhibition",
+    "doi": "10.58530/2023/0304",
+    "url": "https://doi.org/10.58530/2023/0304",
+    "researchers": [
+      {
+        "name": "Xiaoping Wu",
+        "orcid": "0000-0002-7844-1397"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4401574359",
+    "primary_topic": {
+      "id": "https://openalex.org/T10378",
+      "display_name": "Advanced MRI Techniques and Applications",
+      "score": 0.9994999766349792
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10378",
+        "display_name": "Advanced MRI Techniques and Applications",
+        "score": 0.9994999766349792
+      },
+      {
+        "id": "https://openalex.org/T11809",
+        "display_name": "Advanced NMR Techniques and Applications",
+        "score": 0.0003000000142492354
+      },
+      {
+        "id": "https://openalex.org/T11993",
+        "display_name": "Atomic and Subatomic Physics Research",
+        "score": 0.0
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/free",
+        "display_name": "free",
+        "score": 0.6259999871253967
+      },
+      {
+        "id": "https://openalex.org/keywords/linear-encoding",
+        "display_name": "linear encoding",
+        "score": 0.7120000123977661
+      },
+      {
+        "id": "https://openalex.org/keywords/high-resolution-imaging",
+        "display_name": "high-resolution imaging",
+        "score": 0.48100000619888306
+      }
+    ],
+    "research_topics": []
+  },
+  {
     "title": "Performance of prenatal cfDNA screening for sex chromosomes",
     "year": 2023,
     "month": 5,
@@ -14906,7 +14950,7 @@
     "title": "Genetic effects on the timing of parturition and links to fetal birth weight",
     "year": 2023,
     "month": 4,
-    "day": 1,
+    "day": 3,
     "type": "journal-article",
     "journal": "Nature Genetics",
     "doi": "10.1038/s41588-023-01343-9",
@@ -15987,7 +16031,7 @@
     "title": "Using FIGO Nutrition Checklist counselling in pregnancy: A review to support healthcare professionals",
     "year": 2023,
     "month": 1,
-    "day": 1,
+    "day": 12,
     "type": "journal-article",
     "journal": "International Journal of Gynecology & Obstetrics",
     "doi": "10.1002/ijgo.14539",
@@ -16081,7 +16125,7 @@
     "title": "Pregnancy as an opportunity to prevent type 2 diabetes mellitus: FIGO Best Practice Advice",
     "year": 2023,
     "month": 1,
-    "day": 1,
+    "day": 12,
     "type": "journal-article",
     "journal": "International Journal of Gynecology & Obstetrics",
     "doi": "10.1002/ijgo.14537",
@@ -16143,91 +16187,10 @@
     ]
   },
   {
-    "title": "Oral probiotic limosilactobacillus reuteri alters maternal and infant microbiomes in a randomized placebo-controlled clinical trial",
-    "year": 2023,
-    "month": 1,
-    "day": 1,
-    "type": "conference-abstract",
-    "journal": "American Journal of Obstetrics and Gynecology",
-    "doi": "10.1016/j.ajog.2022.11.633",
-    "url": "https://doi.org/10.1016/j.ajog.2022.11.633",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4313637690",
-    "primary_topic": {
-      "id": "https://openalex.org/T10141",
-      "display_name": "Probiotics and Fermented Foods",
-      "score": 0.9164999723434448
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10141",
-        "display_name": "Probiotics and Fermented Foods",
-        "score": 0.9164999723434448
-      },
-      {
-        "id": "https://openalex.org/T11294",
-        "display_name": "Infant Nutrition and Health",
-        "score": 0.03959999978542328
-      },
-      {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "score": 0.023800000548362732
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/limosilactobacillus-reuteri",
-        "display_name": "Lactobacillus reuteri",
-        "score": 0.9850000143051147
-      },
-      {
-        "id": "https://openalex.org/keywords/probiotics",
-        "display_name": "probiotics",
-        "score": 0.7799999713897705
-      },
-      {
-        "id": "https://openalex.org/keywords/maternal-microbiome",
-        "display_name": "maternal microbiome",
-        "score": 0.8370000123977661
-      },
-      {
-        "id": "https://openalex.org/keywords/infant-microbiota",
-        "display_name": "infant microbiome",
-        "score": 0.9160000085830688
-      },
-      {
-        "id": "https://openalex.org/keywords/neonatal-microbiota",
-        "display_name": "neonatal microbiome",
-        "score": 0.6190000176429749
-      },
-      {
-        "id": "https://openalex.org/keywords/gut-microbiota-composition",
-        "display_name": "gut microbiota composition",
-        "score": 0.5979999899864197
-      },
-      {
-        "id": "https://openalex.org/keywords/community-ecology",
-        "display_name": "community ecology",
-        "score": 0.44699999690055847
-      }
-    ],
-    "research_topics": [
-      "infection-inflammation",
-      "nutrition",
-      "clinical-interventions"
-    ]
-  },
-  {
     "title": "Management of obesity across women's life course: FIGO Best Practice Advice",
     "year": 2023,
     "month": 1,
-    "day": 1,
+    "day": 12,
     "type": "journal-article",
     "journal": "International Journal of Gynecology & Obstetrics",
     "doi": "10.1002/ijgo.14549",
@@ -16357,7 +16320,7 @@
     "title": "Hypertensive disorders of pregnancy and long‐term cardiovascular health: FIGO Best Practice Advice",
     "year": 2023,
     "month": 1,
-    "day": 1,
+    "day": 12,
     "type": "journal-article",
     "journal": "International Journal of Gynecology & Obstetrics",
     "doi": "10.1002/ijgo.14540",
@@ -16432,6 +16395,87 @@
       "epidemiology",
       "maternal-health",
       "pregnancy-complications",
+      "clinical-interventions"
+    ]
+  },
+  {
+    "title": "Oral probiotic limosilactobacillus reuteri alters maternal and infant microbiomes in a randomized placebo-controlled clinical trial",
+    "year": 2023,
+    "month": 1,
+    "day": 1,
+    "type": "conference-abstract",
+    "journal": "American Journal of Obstetrics and Gynecology",
+    "doi": "10.1016/j.ajog.2022.11.633",
+    "url": "https://doi.org/10.1016/j.ajog.2022.11.633",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4313637690",
+    "primary_topic": {
+      "id": "https://openalex.org/T10141",
+      "display_name": "Probiotics and Fermented Foods",
+      "score": 0.9164999723434448
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "score": 0.9164999723434448
+      },
+      {
+        "id": "https://openalex.org/T11294",
+        "display_name": "Infant Nutrition and Health",
+        "score": 0.03959999978542328
+      },
+      {
+        "id": "https://openalex.org/T10066",
+        "display_name": "Gut microbiota and health",
+        "score": 0.023800000548362732
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/limosilactobacillus-reuteri",
+        "display_name": "Lactobacillus reuteri",
+        "score": 0.9850000143051147
+      },
+      {
+        "id": "https://openalex.org/keywords/probiotics",
+        "display_name": "probiotics",
+        "score": 0.7799999713897705
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-microbiome",
+        "display_name": "maternal microbiome",
+        "score": 0.8370000123977661
+      },
+      {
+        "id": "https://openalex.org/keywords/infant-microbiota",
+        "display_name": "infant microbiome",
+        "score": 0.9160000085830688
+      },
+      {
+        "id": "https://openalex.org/keywords/neonatal-microbiota",
+        "display_name": "neonatal microbiome",
+        "score": 0.6190000176429749
+      },
+      {
+        "id": "https://openalex.org/keywords/gut-microbiota-composition",
+        "display_name": "gut microbiota composition",
+        "score": 0.5979999899864197
+      },
+      {
+        "id": "https://openalex.org/keywords/community-ecology",
+        "display_name": "community ecology",
+        "score": 0.44699999690055847
+      }
+    ],
+    "research_topics": [
+      "infection-inflammation",
+      "nutrition",
       "clinical-interventions"
     ]
   },
@@ -17573,97 +17617,10 @@
     "research_topics": []
   },
   {
-    "title": "Wind‐robust sound event detection and denoising for bioacoustics",
-    "year": 2022,
-    "month": 9,
-    "day": 12,
-    "type": "journal-article",
-    "journal": "Methods in Ecology and Evolution",
-    "doi": "10.1111/2041-210x.13928",
-    "url": "https://doi.org/10.1111/2041-210x.13928",
-    "researchers": [
-      {
-        "name": "Julius Juodakis",
-        "orcid": "0000-0001-5600-974X"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W3207059654",
-    "primary_topic": {
-      "id": "https://openalex.org/T11309",
-      "display_name": "Music and Audio Processing",
-      "score": 0.9413999915122986
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11309",
-        "display_name": "Music and Audio Processing",
-        "score": 0.9413999915122986
-      },
-      {
-        "id": "https://openalex.org/T11665",
-        "display_name": "Animal Vocal Communication and Behavior",
-        "score": 0.04360000044107437
-      },
-      {
-        "id": "https://openalex.org/T10860",
-        "display_name": "Speech and Audio Processing",
-        "score": 0.004100000020116568
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/sound-event-detection",
-        "display_name": "sound event detection",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/wind-noise",
-        "display_name": "wind noise",
-        "score": 0.8130000233650208
-      },
-      {
-        "id": "https://openalex.org/keywords/bioacoustics",
-        "display_name": "bioacoustics",
-        "score": 0.9290000200271606
-      },
-      {
-        "id": "https://openalex.org/keywords/acoustic-monitoring",
-        "display_name": "acoustic monitoring",
-        "score": 0.5360000133514404
-      },
-      {
-        "id": "https://openalex.org/keywords/wavelet-packet-decomposition",
-        "display_name": "wavelet packet decomposition",
-        "score": 0.7929999828338623
-      },
-      {
-        "id": "https://openalex.org/keywords/bird-calls",
-        "display_name": "bird calls",
-        "score": 0.6230000257492065
-      },
-      {
-        "id": "https://openalex.org/keywords/wildlife-monitoring",
-        "display_name": "wildlife monitoring",
-        "score": 0.640999972820282
-      },
-      {
-        "id": "https://openalex.org/keywords/false-alarm-reduction",
-        "display_name": "false alarm reduction",
-        "score": 0.7889999747276306
-      },
-      {
-        "id": "https://openalex.org/keywords/soundscape-analysis",
-        "display_name": "soundscape analysis",
-        "score": 0.8050000071525574
-      }
-    ],
-    "research_topics": []
-  },
-  {
     "title": "Prediction of pre‐eclampsia using machine learning",
     "year": 2022,
     "month": 9,
-    "day": 1,
+    "day": 14,
     "type": "conference-abstract",
     "journal": "Ultrasound in Obstetrics and Gynecology",
     "doi": "10.1002/uog.25196",
@@ -17749,7 +17706,7 @@
     "title": "Performance analysis of cfDNA in predicting sex chromosome count in an unselected population",
     "year": 2022,
     "month": 9,
-    "day": 1,
+    "day": 14,
     "type": "conference-abstract",
     "journal": "Ultrasound in Obstetrics and Gynecology",
     "doi": "10.1002/uog.25364",
@@ -17834,7 +17791,7 @@
     "title": "Microbial and human transcriptome in vaginal fluid at midgestation: Association with spontaneous preterm delivery",
     "year": 2022,
     "month": 9,
-    "day": 1,
+    "day": 14,
     "type": "journal-article",
     "journal": "Clinical and Translational Medicine",
     "doi": "10.1002/ctm2.1023",
@@ -17914,6 +17871,93 @@
       "preterm-birth",
       "infection-inflammation"
     ]
+  },
+  {
+    "title": "Wind‐robust sound event detection and denoising for bioacoustics",
+    "year": 2022,
+    "month": 9,
+    "day": 12,
+    "type": "journal-article",
+    "journal": "Methods in Ecology and Evolution",
+    "doi": "10.1111/2041-210x.13928",
+    "url": "https://doi.org/10.1111/2041-210x.13928",
+    "researchers": [
+      {
+        "name": "Julius Juodakis",
+        "orcid": "0000-0001-5600-974X"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W3207059654",
+    "primary_topic": {
+      "id": "https://openalex.org/T11309",
+      "display_name": "Music and Audio Processing",
+      "score": 0.9413999915122986
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11309",
+        "display_name": "Music and Audio Processing",
+        "score": 0.9413999915122986
+      },
+      {
+        "id": "https://openalex.org/T11665",
+        "display_name": "Animal Vocal Communication and Behavior",
+        "score": 0.04360000044107437
+      },
+      {
+        "id": "https://openalex.org/T10860",
+        "display_name": "Speech and Audio Processing",
+        "score": 0.004100000020116568
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/sound-event-detection",
+        "display_name": "sound event detection",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/wind-noise",
+        "display_name": "wind noise",
+        "score": 0.8130000233650208
+      },
+      {
+        "id": "https://openalex.org/keywords/bioacoustics",
+        "display_name": "bioacoustics",
+        "score": 0.9290000200271606
+      },
+      {
+        "id": "https://openalex.org/keywords/acoustic-monitoring",
+        "display_name": "acoustic monitoring",
+        "score": 0.5360000133514404
+      },
+      {
+        "id": "https://openalex.org/keywords/wavelet-packet-decomposition",
+        "display_name": "wavelet packet decomposition",
+        "score": 0.7929999828338623
+      },
+      {
+        "id": "https://openalex.org/keywords/bird-calls",
+        "display_name": "bird calls",
+        "score": 0.6230000257492065
+      },
+      {
+        "id": "https://openalex.org/keywords/wildlife-monitoring",
+        "display_name": "wildlife monitoring",
+        "score": 0.640999972820282
+      },
+      {
+        "id": "https://openalex.org/keywords/false-alarm-reduction",
+        "display_name": "false alarm reduction",
+        "score": 0.7889999747276306
+      },
+      {
+        "id": "https://openalex.org/keywords/soundscape-analysis",
+        "display_name": "soundscape analysis",
+        "score": 0.8050000071525574
+      }
+    ],
+    "research_topics": []
   },
   {
     "title": "Association of maternal urinary fluoride concentrations during pregnancy with size at birth and the potential mediation effect by maternal thyroid hormones: The Swedish NICE birth cohort",
@@ -21220,100 +21264,10 @@
     ]
   },
   {
-    "title": "Wavelet Screening: a novel approach to analyzing GWAS data",
-    "year": 2021,
-    "month": 10,
-    "day": 7,
-    "type": "journal-article",
-    "journal": "BMC Bioinformatics",
-    "doi": "10.1186/s12859-021-04356-5",
-    "url": "https://doi.org/10.1186/s12859-021-04356-5",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      },
-      {
-        "name": "Julius Juodakis",
-        "orcid": "0000-0001-5600-974X"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W3204262514",
-    "primary_topic": {
-      "id": "https://openalex.org/T10261",
-      "display_name": "Genetic Associations and Epidemiology",
-      "score": 0.9897000193595886
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.9897000193595886
-      },
-      {
-        "id": "https://openalex.org/T11468",
-        "display_name": "Genetic Mapping and Diversity in Plants and Animals",
-        "score": 0.00430000014603138
-      },
-      {
-        "id": "https://openalex.org/T10594",
-        "display_name": "Genetic and phenotypic traits in livestock",
-        "score": 0.0007999999797903001
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/genome-wide-association-study",
-        "display_name": "genome-wide association study",
-        "score": 0.9309999942779541
-      },
-      {
-        "id": "https://openalex.org/keywords/multiple-testing",
-        "display_name": "multiple comparisons",
-        "score": 0.6330000162124634
-      },
-      {
-        "id": "https://openalex.org/keywords/wavelet-transform",
-        "display_name": "wavelet transform",
-        "score": 0.6990000009536743
-      },
-      {
-        "id": "https://openalex.org/keywords/sliding-window",
-        "display_name": "sliding window",
-        "score": 0.7630000114440918
-      },
-      {
-        "id": "https://openalex.org/keywords/single-nucleotide-polymorphisms",
-        "display_name": "single nucleotide polymorphisms",
-        "score": 0.8389999866485596
-      },
-      {
-        "id": "https://openalex.org/keywords/skat",
-        "display_name": "SKAT",
-        "score": 0.8769999742507935
-      },
-      {
-        "id": "https://openalex.org/keywords/power-gain",
-        "display_name": "power gain",
-        "score": 0.492000013589859
-      },
-      {
-        "id": "https://openalex.org/keywords/gestation-length",
-        "display_name": "gestation length",
-        "score": 0.7839999794960022
-      }
-    ],
-    "research_topics": [
-      "genetics",
-      "epidemiology",
-      "clinical-interventions"
-    ]
-  },
-  {
     "title": "Prenatal screening for 22q11.2DS: does it change patient care?",
     "year": 2021,
     "month": 10,
-    "day": 1,
+    "day": 14,
     "type": "conference-abstract",
     "journal": "Ultrasound in Obstetrics and Gynecology",
     "doi": "10.1002/uog.23806",
@@ -21403,7 +21357,7 @@
     "title": "Prenatal screening and testing for 45,X: lessons learned from 18,299 cfDNA results from the SMART study",
     "year": 2021,
     "month": 10,
-    "day": 1,
+    "day": 14,
     "type": "conference-abstract",
     "journal": "Ultrasound in Obstetrics and Gynecology",
     "doi": "10.1002/uog.23810",
@@ -21472,6 +21426,96 @@
         "id": "https://openalex.org/keywords/preimplantation-genetic-testing-for-aneuploidy",
         "display_name": "preimplantation genetic testing for aneuploidy",
         "score": 0.7630000114440918
+      }
+    ],
+    "research_topics": [
+      "genetics",
+      "epidemiology",
+      "clinical-interventions"
+    ]
+  },
+  {
+    "title": "Wavelet Screening: a novel approach to analyzing GWAS data",
+    "year": 2021,
+    "month": 10,
+    "day": 7,
+    "type": "journal-article",
+    "journal": "BMC Bioinformatics",
+    "doi": "10.1186/s12859-021-04356-5",
+    "url": "https://doi.org/10.1186/s12859-021-04356-5",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      },
+      {
+        "name": "Julius Juodakis",
+        "orcid": "0000-0001-5600-974X"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W3204262514",
+    "primary_topic": {
+      "id": "https://openalex.org/T10261",
+      "display_name": "Genetic Associations and Epidemiology",
+      "score": 0.9897000193595886
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "score": 0.9897000193595886
+      },
+      {
+        "id": "https://openalex.org/T11468",
+        "display_name": "Genetic Mapping and Diversity in Plants and Animals",
+        "score": 0.00430000014603138
+      },
+      {
+        "id": "https://openalex.org/T10594",
+        "display_name": "Genetic and phenotypic traits in livestock",
+        "score": 0.0007999999797903001
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/genome-wide-association-study",
+        "display_name": "genome-wide association study",
+        "score": 0.9309999942779541
+      },
+      {
+        "id": "https://openalex.org/keywords/multiple-testing",
+        "display_name": "multiple comparisons",
+        "score": 0.6330000162124634
+      },
+      {
+        "id": "https://openalex.org/keywords/wavelet-transform",
+        "display_name": "wavelet transform",
+        "score": 0.6990000009536743
+      },
+      {
+        "id": "https://openalex.org/keywords/sliding-window",
+        "display_name": "sliding window",
+        "score": 0.7630000114440918
+      },
+      {
+        "id": "https://openalex.org/keywords/single-nucleotide-polymorphisms",
+        "display_name": "single nucleotide polymorphisms",
+        "score": 0.8389999866485596
+      },
+      {
+        "id": "https://openalex.org/keywords/skat",
+        "display_name": "SKAT",
+        "score": 0.8769999742507935
+      },
+      {
+        "id": "https://openalex.org/keywords/power-gain",
+        "display_name": "power gain",
+        "score": 0.492000013589859
+      },
+      {
+        "id": "https://openalex.org/keywords/gestation-length",
+        "display_name": "gestation length",
+        "score": 0.7839999794960022
       }
     ],
     "research_topics": [
@@ -22636,72 +22680,35 @@
     ],
     "keywords": [
       {
-        "id": "https://openalex.org/keywords/term-birth",
-        "display_name": "term birth",
-        "score": 0.8989999890327454
+        "id": "https://openalex.org/keywords/preterm-birth",
+        "display_name": "preterm birth",
+        "score": 0.9520000219345093
       },
       {
         "id": "https://openalex.org/keywords/preterm-birth-prevention",
         "display_name": "preterm birth prevention",
-        "score": 0.9350000023841858
+        "score": 0.8569999933242798
       },
       {
         "id": "https://openalex.org/keywords/child-outcomes",
         "display_name": "child outcomes",
-        "score": 0.621999979019165
+        "score": 0.8619999885559082
       },
       {
-        "id": "https://openalex.org/keywords/health-information-systems",
-        "display_name": "health information systems",
-        "score": 0.8799999952316284
+        "id": "https://openalex.org/keywords/good-practice-recommendations",
+        "display_name": "good practice recommendations",
+        "score": 0.6389999985694885
       },
       {
-        "id": "https://openalex.org/keywords/iatrogenic-preterm-birth",
-        "display_name": "iatrogenic preterm birth",
-        "score": 0.8960000276565552
-      },
-      {
-        "id": "https://openalex.org/keywords/maternal-treatment",
-        "display_name": "maternal treatment",
-        "score": 0.5519999861717224
-      },
-      {
-        "id": "https://openalex.org/keywords/fetal-therapy",
-        "display_name": "fetal therapy",
-        "score": 0.7129999995231628
-      },
-      {
-        "id": "https://openalex.org/keywords/universal-health-coverage",
-        "display_name": "universal health coverage",
-        "score": 0.4790000021457672
-      },
-      {
-        "id": "https://openalex.org/keywords/sustainable-development-goals",
-        "display_name": "Sustainable Development Goals",
-        "score": 0.9309999942779541
-      },
-      {
-        "id": "https://openalex.org/keywords/maternal-morbidity",
-        "display_name": "maternal morbidity",
-        "score": 0.4180000126361847
-      },
-      {
-        "id": "https://openalex.org/keywords/neonatal-outcomes",
-        "display_name": "neonatal outcomes",
-        "score": 0.4259999990463257
-      },
-      {
-        "id": "https://openalex.org/keywords/perinatal-outcomes",
-        "display_name": "perinatal outcomes",
-        "score": 0.5099999904632568
+        "id": "https://openalex.org/keywords/perinatal-care",
+        "display_name": "perinatal care",
+        "score": 0.5
       }
     ],
     "research_topics": [
       "preterm-birth",
-      "maternal-health",
       "neonatal-outcomes",
-      "infection-inflammation",
-      "clinical-interventions"
+      "infection-inflammation"
     ]
   },
   {
@@ -24914,7 +24921,7 @@
     "title": "Activated low-density granulocytes in peripheral and intervillous blood and neutrophil inflammation in placentas from SLE pregnancies",
     "year": 2021,
     "month": 3,
-    "day": 1,
+    "day": 8,
     "type": "journal-article",
     "journal": "Lupus Science & Medicine",
     "doi": "10.1136/lupus-2020-000463",
@@ -26803,31 +26810,10 @@
     ]
   },
   {
-    "title": "Precision as a metric for acoustic survey design using occupancy or spatial capture-recapture",
-    "year": 2020,
-    "month": 10,
-    "day": 2,
-    "type": "preprint",
-    "journal": "",
-    "doi": "10.1101/2020.09.30.321521",
-    "url": "https://doi.org/10.1101/2020.09.30.321521",
-    "researchers": [
-      {
-        "name": "Julius Juodakis",
-        "orcid": "0000-0001-5600-974X"
-      }
-    ],
-    "openalex_id": "",
-    "primary_topic": null,
-    "topics": [],
-    "keywords": [],
-    "research_topics": []
-  },
-  {
     "title": "Cervical excisional treatment, HPV infection and risk of preterm delivery – a Swedish population-based study",
     "year": 2020,
     "month": 10,
-    "day": 1,
+    "day": 7,
     "type": "conference-paper",
     "journal": "Geburtshilfe und Frauenheilkunde",
     "doi": "10.1055/s-0040-1717180",
@@ -26922,10 +26908,31 @@
     ]
   },
   {
+    "title": "Precision as a metric for acoustic survey design using occupancy or spatial capture-recapture",
+    "year": 2020,
+    "month": 10,
+    "day": 2,
+    "type": "preprint",
+    "journal": "",
+    "doi": "10.1101/2020.09.30.321521",
+    "url": "https://doi.org/10.1101/2020.09.30.321521",
+    "researchers": [
+      {
+        "name": "Julius Juodakis",
+        "orcid": "0000-0001-5600-974X"
+      }
+    ],
+    "openalex_id": "",
+    "primary_topic": null,
+    "topics": [],
+    "keywords": [],
+    "research_topics": []
+  },
+  {
     "title": "Study for Improving Maternal Pregnancy And Child ouTcomes (IMPACT): a study protocol for a Swedish prospective multicentre cohort study",
     "year": 2020,
     "month": 9,
-    "day": 1,
+    "day": 23,
     "type": "journal-article",
     "journal": "BMJ Open",
     "doi": "10.1136/bmjopen-2019-033851",
@@ -28437,59 +28444,39 @@
     ],
     "keywords": [
       {
-        "id": "https://openalex.org/keywords/preimplantation-genetic-testing",
-        "display_name": "preimplantation genetic testing",
-        "score": 0.9819999933242798
-      },
-      {
-        "id": "https://openalex.org/keywords/non-invasive-prenatal-testing",
-        "display_name": "non-invasive prenatal testing",
-        "score": 0.9549999833106995
-      },
-      {
-        "id": "https://openalex.org/keywords/preimplantation-genetic-testing-for-aneuploidy",
-        "display_name": "preimplantation genetic testing for aneuploidy",
-        "score": 0.875
-      },
-      {
         "id": "https://openalex.org/keywords/personalized-medicine",
         "display_name": "personalized medicine",
-        "score": 0.4779999852180481
+        "score": 0.9919999837875366
       },
       {
-        "id": "https://openalex.org/keywords/embryo-selection",
-        "display_name": "embryo selection",
-        "score": 0.6539999842643738
+        "id": "https://openalex.org/keywords/embryo",
+        "display_name": "embryo",
+        "score": 0.8460000157356262
       },
       {
-        "id": "https://openalex.org/keywords/prenatal-diagnosis",
-        "display_name": "prenatal diagnosis",
-        "score": 0.46000000834465027
+        "id": "https://openalex.org/keywords/fetus",
+        "display_name": "fetus",
+        "score": 0.996999979019165
       },
       {
-        "id": "https://openalex.org/keywords/nordic-countries",
-        "display_name": "Nordic countries",
-        "score": 0.5950000286102295
+        "id": "https://openalex.org/keywords/preconception-genetic-testing",
+        "display_name": "preconception genetic testing",
+        "score": 0.781000018119812
       },
       {
-        "id": "https://openalex.org/keywords/patient-preferences",
-        "display_name": "patient preferences",
-        "score": 0.5299999713897705
+        "id": "https://openalex.org/keywords/prenatal-genetic-testing",
+        "display_name": "prenatal genetic testing",
+        "score": 0.9359999895095825
       },
       {
-        "id": "https://openalex.org/keywords/reproductive-ethics",
-        "display_name": "reproductive ethics",
-        "score": 0.4189999997615814
+        "id": "https://openalex.org/keywords/reproductive-decision-making",
+        "display_name": "reproductive decision-making",
+        "score": 0.7020000219345093
       },
       {
-        "id": "https://openalex.org/keywords/assisted-reproductive-technology",
-        "display_name": "assisted reproduction",
-        "score": 0.46000000834465027
-      },
-      {
-        "id": "https://openalex.org/keywords/patient-satisfaction",
-        "display_name": "patient satisfaction",
-        "score": 0.4869999885559082
+        "id": "https://openalex.org/keywords/genetic-counseling",
+        "display_name": "genetic counseling",
+        "score": 0.4429999887943268
       }
     ],
     "research_topics": [
@@ -30540,6 +30527,81 @@
     ]
   },
   {
+    "title": "Cover Image",
+    "year": 2019,
+    "month": 10,
+    "day": 29,
+    "type": "paratext",
+    "journal": "Prenatal Diagnosis",
+    "doi": "10.1002/pd.5585",
+    "url": "https://doi.org/10.1002/pd.5585",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4233476175",
+    "primary_topic": {
+      "id": "https://openalex.org/T10978",
+      "display_name": "Prenatal Screening and Diagnostics",
+      "score": 0.9994999766349792
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10978",
+        "display_name": "Prenatal Screening and Diagnostics",
+        "score": 0.9994999766349792
+      },
+      {
+        "id": "https://openalex.org/T11287",
+        "display_name": "Cancer Genomics and Diagnostics",
+        "score": 0.0
+      },
+      {
+        "id": "https://openalex.org/T11642",
+        "display_name": "Genomics and Rare Diseases",
+        "score": 0.0
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/non-invasive-prenatal-testing",
+        "display_name": "non-invasive prenatal testing",
+        "score": 0.9200000166893005
+      },
+      {
+        "id": "https://openalex.org/keywords/down-syndrome",
+        "display_name": "Down syndrome",
+        "score": 0.8999999761581421
+      },
+      {
+        "id": "https://openalex.org/keywords/trisomy-13",
+        "display_name": "trisomy 13",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/trisomy-18",
+        "display_name": "trisomy 18",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-plasma",
+        "display_name": "maternal plasma",
+        "score": 0.777999997138977
+      },
+      {
+        "id": "https://openalex.org/keywords/clinical-validation",
+        "display_name": "clinical validation",
+        "score": 0.6779999732971191
+      }
+    ],
+    "research_topics": [
+      "genetics",
+      "clinical-interventions"
+    ]
+  },
+  {
     "title": "Enhanced catalytic performance of PtSn catalysts for propane dehydrogenation by a Zn-modified Mg(Al)O support",
     "year": 2019,
     "month": 10,
@@ -30961,81 +31023,6 @@
     "research_topics": [
       "genetics",
       "epidemiology"
-    ]
-  },
-  {
-    "title": "Cover Image",
-    "year": 2019,
-    "month": 10,
-    "day": 1,
-    "type": "paratext",
-    "journal": "Prenatal Diagnosis",
-    "doi": "10.1002/pd.5585",
-    "url": "https://doi.org/10.1002/pd.5585",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4233476175",
-    "primary_topic": {
-      "id": "https://openalex.org/T10978",
-      "display_name": "Prenatal Screening and Diagnostics",
-      "score": 0.9994999766349792
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10978",
-        "display_name": "Prenatal Screening and Diagnostics",
-        "score": 0.9994999766349792
-      },
-      {
-        "id": "https://openalex.org/T11287",
-        "display_name": "Cancer Genomics and Diagnostics",
-        "score": 0.0
-      },
-      {
-        "id": "https://openalex.org/T11642",
-        "display_name": "Genomics and Rare Diseases",
-        "score": 0.0
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/non-invasive-prenatal-testing",
-        "display_name": "non-invasive prenatal testing",
-        "score": 0.9200000166893005
-      },
-      {
-        "id": "https://openalex.org/keywords/down-syndrome",
-        "display_name": "Down syndrome",
-        "score": 0.8999999761581421
-      },
-      {
-        "id": "https://openalex.org/keywords/trisomy-13",
-        "display_name": "trisomy 13",
-        "score": 0.9990000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/trisomy-18",
-        "display_name": "trisomy 18",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/maternal-plasma",
-        "display_name": "maternal plasma",
-        "score": 0.777999997138977
-      },
-      {
-        "id": "https://openalex.org/keywords/clinical-validation",
-        "display_name": "clinical validation",
-        "score": 0.6779999732971191
-      }
-    ],
-    "research_topics": [
-      "genetics",
-      "clinical-interventions"
     ]
   },
   {
@@ -33026,7 +33013,7 @@
     "title": "Association between periodontal disease and preterm prelabour rupture of membranes",
     "year": 2019,
     "month": 2,
-    "day": 1,
+    "day": 3,
     "type": "journal-article",
     "journal": "Journal Of Clinical Periodontology",
     "doi": "10.1111/jcpe.13067",
@@ -33781,176 +33768,10 @@
     ]
   },
   {
-    "title": "Amniotic fluid cell‐free DNA in preterm prelabor rupture of membranes",
-    "year": 2018,
-    "month": 10,
-    "day": 28,
-    "type": "journal-article",
-    "journal": "Prenatal Diagnosis",
-    "doi": "10.1002/pd.5366",
-    "url": "https://doi.org/10.1002/pd.5366",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2895282153",
-    "primary_topic": {
-      "id": "https://openalex.org/T11290",
-      "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.9965999722480774
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11290",
-        "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.9965999722480774
-      },
-      {
-        "id": "https://openalex.org/T10978",
-        "display_name": "Prenatal Screening and Diagnostics",
-        "score": 0.002099999925121665
-      },
-      {
-        "id": "https://openalex.org/T11961",
-        "display_name": "Neonatal and Maternal Infections",
-        "score": 0.00019999999494757503
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/cell-free-dna",
-        "display_name": "cell-free DNA",
-        "score": 0.8339999914169312
-      },
-      {
-        "id": "https://openalex.org/keywords/cell-free-mitochondrial-dna",
-        "display_name": "cell-free mitochondrial DNA",
-        "score": 0.9440000057220459
-      },
-      {
-        "id": "https://openalex.org/keywords/amniotic-fluid",
-        "display_name": "amniotic fluid",
-        "score": 0.9480000138282776
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
-        "display_name": "preterm premature rupture of membranes",
-        "score": 0.9950000047683716
-      },
-      {
-        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
-        "display_name": "microbial invasion of the amniotic cavity",
-        "score": 0.9829999804496765
-      },
-      {
-        "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
-        "display_name": "intra-amniotic inflammation",
-        "score": 0.9959999918937683
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-birth",
-        "display_name": "preterm birth",
-        "score": 0.5460000038146973
-      },
-      {
-        "id": "https://openalex.org/keywords/amniocentesis",
-        "display_name": "amniocentesis",
-        "score": 0.6380000114440918
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "pregnancy-complications",
-      "infection-inflammation",
-      "clinical-interventions"
-    ]
-  },
-  {
-    "title": "Wavelet Screaming: a novel approach to analyzing GWAS data",
-    "year": 2018,
-    "month": 10,
-    "day": 17,
-    "type": "preprint",
-    "journal": "arXiv",
-    "doi": "10.48550/arxiv.1812.07455",
-    "url": "https://doi.org/10.48550/arxiv.1812.07455",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      },
-      {
-        "name": "Julius Juodakis",
-        "orcid": "0000-0001-5600-974X"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2905490560",
-    "primary_topic": {
-      "id": "https://openalex.org/T10261",
-      "display_name": "Genetic Associations and Epidemiology",
-      "score": 0.9785000085830688
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.9785000085830688
-      },
-      {
-        "id": "https://openalex.org/T11468",
-        "display_name": "Genetic Mapping and Diversity in Plants and Animals",
-        "score": 0.008999999612569809
-      },
-      {
-        "id": "https://openalex.org/T10594",
-        "display_name": "Genetic and phenotypic traits in livestock",
-        "score": 0.0024999999441206455
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/sliding-window",
-        "display_name": "sliding window",
-        "score": 0.4399999976158142
-      },
-      {
-        "id": "https://openalex.org/keywords/multiple-testing",
-        "display_name": "multiple comparisons",
-        "score": 0.6899999976158142
-      },
-      {
-        "id": "https://openalex.org/keywords/single-nucleotide-polymorphisms",
-        "display_name": "single nucleotide polymorphisms",
-        "score": 0.8759999871253967
-      },
-      {
-        "id": "https://openalex.org/keywords/bayes-factor",
-        "display_name": "Bayes factor",
-        "score": 0.7020000219345093
-      },
-      {
-        "id": "https://openalex.org/keywords/polygenic-effects",
-        "display_name": "polygenic effects",
-        "score": 0.6890000104904175
-      },
-      {
-        "id": "https://openalex.org/keywords/statistical-power",
-        "display_name": "statistical power",
-        "score": 0.6669999957084656
-      }
-    ],
-    "research_topics": [
-      "genetics",
-      "epidemiology"
-    ]
-  },
-  {
     "title": "Uterine distention as a factor in birth timing: retrospective nationwide cohort study in Sweden.",
     "year": 2018,
     "month": 10,
-    "day": 1,
+    "day": 31,
     "type": "journal-article",
     "journal": "BMJ open",
     "doi": "10.1136/bmjopen-2018-022929",
@@ -34055,10 +33876,97 @@
     ]
   },
   {
+    "title": "Amniotic fluid cell‐free DNA in preterm prelabor rupture of membranes",
+    "year": 2018,
+    "month": 10,
+    "day": 28,
+    "type": "journal-article",
+    "journal": "Prenatal Diagnosis",
+    "doi": "10.1002/pd.5366",
+    "url": "https://doi.org/10.1002/pd.5366",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W2895282153",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9965999722480774
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9965999722480774
+      },
+      {
+        "id": "https://openalex.org/T10978",
+        "display_name": "Prenatal Screening and Diagnostics",
+        "score": 0.002099999925121665
+      },
+      {
+        "id": "https://openalex.org/T11961",
+        "display_name": "Neonatal and Maternal Infections",
+        "score": 0.00019999999494757503
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/cell-free-dna",
+        "display_name": "cell-free DNA",
+        "score": 0.8339999914169312
+      },
+      {
+        "id": "https://openalex.org/keywords/cell-free-mitochondrial-dna",
+        "display_name": "cell-free mitochondrial DNA",
+        "score": 0.9440000057220459
+      },
+      {
+        "id": "https://openalex.org/keywords/amniotic-fluid",
+        "display_name": "amniotic fluid",
+        "score": 0.9480000138282776
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-premature-rupture-of-membranes",
+        "display_name": "preterm premature rupture of membranes",
+        "score": 0.9950000047683716
+      },
+      {
+        "id": "https://openalex.org/keywords/microbial-invasion-of-the-amniotic-cavity",
+        "display_name": "microbial invasion of the amniotic cavity",
+        "score": 0.9829999804496765
+      },
+      {
+        "id": "https://openalex.org/keywords/intra-amniotic-inflammation",
+        "display_name": "intra-amniotic inflammation",
+        "score": 0.9959999918937683
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-birth",
+        "display_name": "preterm birth",
+        "score": 0.5460000038146973
+      },
+      {
+        "id": "https://openalex.org/keywords/amniocentesis",
+        "display_name": "amniocentesis",
+        "score": 0.6380000114440918
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "pregnancy-complications",
+      "infection-inflammation",
+      "clinical-interventions"
+    ]
+  },
+  {
     "title": "Nutritional impact on Immunological maturation during Childhood in relation to the Environment (NICE): a prospective birth cohort in northern Sweden",
     "year": 2018,
     "month": 10,
-    "day": 1,
+    "day": 21,
     "type": "journal-article",
     "journal": "BMJ Open",
     "doi": "10.1136/bmjopen-2018-022013",
@@ -34157,6 +34065,85 @@
     "research_topics": [
       "infection-inflammation",
       "nutrition"
+    ]
+  },
+  {
+    "title": "Wavelet Screaming: a novel approach to analyzing GWAS data",
+    "year": 2018,
+    "month": 10,
+    "day": 17,
+    "type": "preprint",
+    "journal": "arXiv",
+    "doi": "10.48550/arxiv.1812.07455",
+    "url": "https://doi.org/10.48550/arxiv.1812.07455",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      },
+      {
+        "name": "Julius Juodakis",
+        "orcid": "0000-0001-5600-974X"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W2905490560",
+    "primary_topic": {
+      "id": "https://openalex.org/T10261",
+      "display_name": "Genetic Associations and Epidemiology",
+      "score": 0.9785000085830688
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "score": 0.9785000085830688
+      },
+      {
+        "id": "https://openalex.org/T11468",
+        "display_name": "Genetic Mapping and Diversity in Plants and Animals",
+        "score": 0.008999999612569809
+      },
+      {
+        "id": "https://openalex.org/T10594",
+        "display_name": "Genetic and phenotypic traits in livestock",
+        "score": 0.0024999999441206455
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/sliding-window",
+        "display_name": "sliding window",
+        "score": 0.4399999976158142
+      },
+      {
+        "id": "https://openalex.org/keywords/multiple-testing",
+        "display_name": "multiple comparisons",
+        "score": 0.6899999976158142
+      },
+      {
+        "id": "https://openalex.org/keywords/single-nucleotide-polymorphisms",
+        "display_name": "single nucleotide polymorphisms",
+        "score": 0.8759999871253967
+      },
+      {
+        "id": "https://openalex.org/keywords/bayes-factor",
+        "display_name": "Bayes factor",
+        "score": 0.7020000219345093
+      },
+      {
+        "id": "https://openalex.org/keywords/polygenic-effects",
+        "display_name": "polygenic effects",
+        "score": 0.6890000104904175
+      },
+      {
+        "id": "https://openalex.org/keywords/statistical-power",
+        "display_name": "statistical power",
+        "score": 0.6669999957084656
+      }
+    ],
+    "research_topics": [
+      "genetics",
+      "epidemiology"
     ]
   },
   {
@@ -35654,6 +35641,88 @@
     ]
   },
   {
+    "title": "Timing of probiotic milk consumption during pregnancy and effects on the incidence of preeclampsia and preterm delivery: a prospective observational cohort study in Norway",
+    "year": 2018,
+    "month": 1,
+    "day": 23,
+    "type": "journal-article",
+    "journal": "BMJ Open",
+    "doi": "10.1136/bmjopen-2017-018021",
+    "url": "https://doi.org/10.1136/bmjopen-2017-018021",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W2788375457",
+    "primary_topic": {
+      "id": "https://openalex.org/T10290",
+      "display_name": "Pregnancy and preeclampsia studies",
+      "score": 0.8755000233650208
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10290",
+        "display_name": "Pregnancy and preeclampsia studies",
+        "score": 0.8755000233650208
+      },
+      {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "score": 0.09440000355243683
+      },
+      {
+        "id": "https://openalex.org/T11294",
+        "display_name": "Infant Nutrition and Health",
+        "score": 0.007799999788403511
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/probiotic-milk",
+        "display_name": "probiotic milk",
+        "score": 0.9259999990463257
+      },
+      {
+        "id": "https://openalex.org/keywords/probiotics",
+        "display_name": "probiotics",
+        "score": 0.5770000219345093
+      },
+      {
+        "id": "https://openalex.org/keywords/preeclampsia",
+        "display_name": "preeclampsia",
+        "score": 0.8650000095367432
+      },
+      {
+        "id": "https://openalex.org/keywords/preterm-birth",
+        "display_name": "preterm birth",
+        "score": 0.9950000047683716
+      },
+      {
+        "id": "https://openalex.org/keywords/pregnancy-outcomes",
+        "display_name": "pregnancy outcomes",
+        "score": 0.6140000224113464
+      },
+      {
+        "id": "https://openalex.org/keywords/nulliparous-women",
+        "display_name": "nulliparous women",
+        "score": 0.9139999747276306
+      },
+      {
+        "id": "https://openalex.org/keywords/dietary-supplementation",
+        "display_name": "dietary supplementation",
+        "score": 0.4390000104904175
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "epidemiology",
+      "pregnancy-complications",
+      "nutrition"
+    ]
+  },
+  {
     "title": "Genome-wide association study of offspring birth weight in 86 577 women identifies five novel loci and highlights maternal genetic effects that are independent of fetal genetics",
     "year": 2018,
     "month": 1,
@@ -35787,88 +35856,6 @@
       "genetics",
       "epidemiology",
       "fetal-growth"
-    ]
-  },
-  {
-    "title": "Timing of probiotic milk consumption during pregnancy and effects on the incidence of preeclampsia and preterm delivery: a prospective observational cohort study in Norway",
-    "year": 2018,
-    "month": 1,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "BMJ Open",
-    "doi": "10.1136/bmjopen-2017-018021",
-    "url": "https://doi.org/10.1136/bmjopen-2017-018021",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2788375457",
-    "primary_topic": {
-      "id": "https://openalex.org/T10290",
-      "display_name": "Pregnancy and preeclampsia studies",
-      "score": 0.8755000233650208
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10290",
-        "display_name": "Pregnancy and preeclampsia studies",
-        "score": 0.8755000233650208
-      },
-      {
-        "id": "https://openalex.org/T10141",
-        "display_name": "Probiotics and Fermented Foods",
-        "score": 0.09440000355243683
-      },
-      {
-        "id": "https://openalex.org/T11294",
-        "display_name": "Infant Nutrition and Health",
-        "score": 0.007799999788403511
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/probiotic-milk",
-        "display_name": "probiotic milk",
-        "score": 0.9259999990463257
-      },
-      {
-        "id": "https://openalex.org/keywords/probiotics",
-        "display_name": "probiotics",
-        "score": 0.5770000219345093
-      },
-      {
-        "id": "https://openalex.org/keywords/preeclampsia",
-        "display_name": "preeclampsia",
-        "score": 0.8650000095367432
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-birth",
-        "display_name": "preterm birth",
-        "score": 0.9950000047683716
-      },
-      {
-        "id": "https://openalex.org/keywords/pregnancy-outcomes",
-        "display_name": "pregnancy outcomes",
-        "score": 0.6140000224113464
-      },
-      {
-        "id": "https://openalex.org/keywords/nulliparous-women",
-        "display_name": "nulliparous women",
-        "score": 0.9139999747276306
-      },
-      {
-        "id": "https://openalex.org/keywords/dietary-supplementation",
-        "display_name": "dietary supplementation",
-        "score": 0.4390000104904175
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "epidemiology",
-      "pregnancy-complications",
-      "nutrition"
     ]
   },
   {
@@ -42260,42 +42247,7 @@
       {
         "id": "https://openalex.org/keywords/preterm-birth",
         "display_name": "preterm birth",
-        "score": 0.9739999771118164
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-labor",
-        "display_name": "preterm labor",
-        "score": 0.6809999942779541
-      },
-      {
-        "id": "https://openalex.org/keywords/fetal-monitoring",
-        "display_name": "fetal monitoring",
-        "score": 0.7009999752044678
-      },
-      {
-        "id": "https://openalex.org/keywords/tocolytics",
-        "display_name": "tocolytic agents",
-        "score": 0.9620000123977661
-      },
-      {
-        "id": "https://openalex.org/keywords/mode-of-delivery",
-        "display_name": "mode of delivery",
-        "score": 0.9190000295639038
-      },
-      {
-        "id": "https://openalex.org/keywords/neonatal-disability",
-        "display_name": "neonatal disability",
-        "score": 0.5370000004768372
-      },
-      {
-        "id": "https://openalex.org/keywords/preterm-birth-prevention",
-        "display_name": "preterm birth prevention",
-        "score": 0.41200000047683716
-      },
-      {
-        "id": "https://openalex.org/keywords/fetal-fibronectin",
-        "display_name": "fetal fibronectin",
-        "score": 0.40400001406669617
+        "score": 0.9679999947547913
       }
     ],
     "research_topics": [
@@ -47741,7 +47693,7 @@
     "title": "Genome wide association studies for body conformation traits in the Chinese Holstein cattle population",
     "year": 2013,
     "month": 12,
-    "day": 1,
+    "day": 17,
     "type": "journal-article",
     "journal": "BMC Genomics",
     "doi": "10.1186/1471-2164-14-897",
@@ -50879,6 +50831,83 @@
     ]
   },
   {
+    "title": "TWO NOVEL GENETIC VARIANTS ASSOCIATE WITH EARLY SPONTANEOUS PRETERM BIRTH IN CAUCASIAN POPULATIONS",
+    "year": 2012,
+    "month": 10,
+    "day": 22,
+    "type": "conference-abstract",
+    "journal": "International Journal of Gynecology & Obstetrics",
+    "doi": "10.1016/s0020-7292(12)60971-0",
+    "url": "https://doi.org/10.1016/s0020-7292(12)60971-0",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W2321432722",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9883000254631042
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9883000254631042
+      },
+      {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "score": 0.0031999999191612005
+      },
+      {
+        "id": "https://openalex.org/T11510",
+        "display_name": "Reproductive System and Pregnancy",
+        "score": 0.0012000000569969416
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/preterm-birth",
+        "display_name": "preterm birth",
+        "score": 0.7670000195503235
+      },
+      {
+        "id": "https://openalex.org/keywords/spontaneous-preterm-labor",
+        "display_name": "spontaneous preterm labor",
+        "score": 0.7820000052452087
+      },
+      {
+        "id": "https://openalex.org/keywords/genetic-variants",
+        "display_name": "genetic variants",
+        "score": 0.9879999756813049
+      },
+      {
+        "id": "https://openalex.org/keywords/genetic-susceptibility",
+        "display_name": "genetic susceptibility",
+        "score": 0.6949999928474426
+      },
+      {
+        "id": "https://openalex.org/keywords/white-population",
+        "display_name": "Caucasian population",
+        "score": 0.7559999823570251
+      },
+      {
+        "id": "https://openalex.org/keywords/novel-genetic-variants",
+        "display_name": "novel genetic variants",
+        "score": 0.32899999618530273
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "genetics",
+      "epidemiology",
+      "infection-inflammation"
+    ]
+  },
+  {
     "title": "Maternal Mortality in Henan Province, China: Changes between 1996 and 2009",
     "year": 2012,
     "month": 10,
@@ -51046,83 +51075,6 @@
       "biomarkers",
       "infection-inflammation",
       "clinical-interventions"
-    ]
-  },
-  {
-    "title": "TWO NOVEL GENETIC VARIANTS ASSOCIATE WITH EARLY SPONTANEOUS PRETERM BIRTH IN CAUCASIAN POPULATIONS",
-    "year": 2012,
-    "month": 10,
-    "day": 1,
-    "type": "conference-abstract",
-    "journal": "International Journal of Gynecology & Obstetrics",
-    "doi": "10.1016/s0020-7292(12)60971-0",
-    "url": "https://doi.org/10.1016/s0020-7292(12)60971-0",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2321432722",
-    "primary_topic": {
-      "id": "https://openalex.org/T11290",
-      "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.9883000254631042
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11290",
-        "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.9883000254631042
-      },
-      {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.0031999999191612005
-      },
-      {
-        "id": "https://openalex.org/T11510",
-        "display_name": "Reproductive System and Pregnancy",
-        "score": 0.0012000000569969416
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/preterm-birth",
-        "display_name": "preterm birth",
-        "score": 0.7670000195503235
-      },
-      {
-        "id": "https://openalex.org/keywords/spontaneous-preterm-labor",
-        "display_name": "spontaneous preterm labor",
-        "score": 0.7820000052452087
-      },
-      {
-        "id": "https://openalex.org/keywords/genetic-variants",
-        "display_name": "genetic variants",
-        "score": 0.9879999756813049
-      },
-      {
-        "id": "https://openalex.org/keywords/genetic-susceptibility",
-        "display_name": "genetic susceptibility",
-        "score": 0.6949999928474426
-      },
-      {
-        "id": "https://openalex.org/keywords/white-population",
-        "display_name": "Caucasian population",
-        "score": 0.7559999823570251
-      },
-      {
-        "id": "https://openalex.org/keywords/novel-genetic-variants",
-        "display_name": "novel genetic variants",
-        "score": 0.32899999618530273
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "genetics",
-      "epidemiology",
-      "infection-inflammation"
     ]
   },
   {
@@ -52957,6 +52909,109 @@
     ]
   },
   {
+    "title": "Candidate gene analysis of spontaneous preterm delivery: New insights from re-analysis of a case-control study using case-parent triads and control-mother dyads",
+    "year": 2011,
+    "month": 12,
+    "day": 30,
+    "type": "journal-article",
+    "journal": "BMC Medical Genetics",
+    "doi": "10.1186/1471-2350-12-174",
+    "url": "https://doi.org/10.1186/1471-2350-12-174",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W2095974711",
+    "primary_topic": {
+      "id": "https://openalex.org/T11290",
+      "display_name": "Preterm Birth and Chorioamnionitis",
+      "score": 0.9053000211715698
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T11290",
+        "display_name": "Preterm Birth and Chorioamnionitis",
+        "score": 0.9053000211715698
+      },
+      {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "score": 0.06210000067949295
+      },
+      {
+        "id": "https://openalex.org/T10290",
+        "display_name": "Pregnancy and preeclampsia studies",
+        "score": 0.0035000001080334187
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/spontaneous-preterm-birth",
+        "display_name": "spontaneous preterm birth",
+        "score": 0.996999979019165
+      },
+      {
+        "id": "https://openalex.org/keywords/candidate-gene-studies",
+        "display_name": "candidate gene association",
+        "score": 0.6869999766349792
+      },
+      {
+        "id": "https://openalex.org/keywords/col5a2",
+        "display_name": "COL5A2",
+        "score": 0.9290000200271606
+      },
+      {
+        "id": "https://openalex.org/keywords/col5a1",
+        "display_name": "COL5A1",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/keywords/paraoxonase-1",
+        "display_name": "paraoxonase 1",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/fetal-genotype",
+        "display_name": "fetal genotype",
+        "score": 0.6069999933242798
+      },
+      {
+        "id": "https://openalex.org/keywords/maternal-effects",
+        "display_name": "maternal effects",
+        "score": 0.7540000081062317
+      },
+      {
+        "id": "https://openalex.org/keywords/extracellular-matrix",
+        "display_name": "extracellular matrix",
+        "score": 0.6869999766349792
+      },
+      {
+        "id": "https://openalex.org/keywords/intercellular-communication",
+        "display_name": "intercellular communication",
+        "score": 0.8600000143051147
+      },
+      {
+        "id": "https://openalex.org/keywords/genetic-pathways",
+        "display_name": "gene pathways",
+        "score": 0.5740000009536743
+      },
+      {
+        "id": "https://openalex.org/keywords/norwegian-mother-father-and-child-cohort-study",
+        "display_name": "Norwegian Mother and Child Cohort Study",
+        "score": 0.8180000185966492
+      }
+    ],
+    "research_topics": [
+      "preterm-birth",
+      "genetics",
+      "epidemiology",
+      "pregnancy-complications",
+      "infection-inflammation"
+    ]
+  },
+  {
     "title": "Protein leveles in amniotic fluid at early midtrimester amniocenteis",
     "year": 2011,
     "month": 12,
@@ -53766,109 +53821,6 @@
     "research_topics": [
       "genetics",
       "epidemiology"
-    ]
-  },
-  {
-    "title": "Candidate gene analysis of spontaneous preterm delivery: New insights from re-analysis of a case-control study using case-parent triads and control-mother dyads",
-    "year": 2011,
-    "month": 12,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "BMC Medical Genetics",
-    "doi": "10.1186/1471-2350-12-174",
-    "url": "https://doi.org/10.1186/1471-2350-12-174",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W2095974711",
-    "primary_topic": {
-      "id": "https://openalex.org/T11290",
-      "display_name": "Preterm Birth and Chorioamnionitis",
-      "score": 0.9053000211715698
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T11290",
-        "display_name": "Preterm Birth and Chorioamnionitis",
-        "score": 0.9053000211715698
-      },
-      {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.06210000067949295
-      },
-      {
-        "id": "https://openalex.org/T10290",
-        "display_name": "Pregnancy and preeclampsia studies",
-        "score": 0.0035000001080334187
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/spontaneous-preterm-birth",
-        "display_name": "spontaneous preterm birth",
-        "score": 0.996999979019165
-      },
-      {
-        "id": "https://openalex.org/keywords/candidate-gene-studies",
-        "display_name": "candidate gene association",
-        "score": 0.6869999766349792
-      },
-      {
-        "id": "https://openalex.org/keywords/col5a2",
-        "display_name": "COL5A2",
-        "score": 0.9290000200271606
-      },
-      {
-        "id": "https://openalex.org/keywords/col5a1",
-        "display_name": "COL5A1",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/paraoxonase-1",
-        "display_name": "paraoxonase 1",
-        "score": 0.9990000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/fetal-genotype",
-        "display_name": "fetal genotype",
-        "score": 0.6069999933242798
-      },
-      {
-        "id": "https://openalex.org/keywords/maternal-effects",
-        "display_name": "maternal effects",
-        "score": 0.7540000081062317
-      },
-      {
-        "id": "https://openalex.org/keywords/extracellular-matrix",
-        "display_name": "extracellular matrix",
-        "score": 0.6869999766349792
-      },
-      {
-        "id": "https://openalex.org/keywords/intercellular-communication",
-        "display_name": "intercellular communication",
-        "score": 0.8600000143051147
-      },
-      {
-        "id": "https://openalex.org/keywords/genetic-pathways",
-        "display_name": "gene pathways",
-        "score": 0.5740000009536743
-      },
-      {
-        "id": "https://openalex.org/keywords/norwegian-mother-father-and-child-cohort-study",
-        "display_name": "Norwegian Mother and Child Cohort Study",
-        "score": 0.8180000185966492
-      }
-    ],
-    "research_topics": [
-      "preterm-birth",
-      "genetics",
-      "epidemiology",
-      "pregnancy-complications",
-      "infection-inflammation"
     ]
   },
   {
