@@ -1907,8 +1907,8 @@
       },
       {
         "id": 113,
-        "label": "Elizabeth C. Corfield",
-        "description": "<b>Elizabeth C. Corfield</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "label": "Elizabeth Claire Corfield",
+        "description": "<b>Elizabeth Claire Corfield</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5088553499",
         "x": 0.363283,
         "y": 0.06232,
@@ -2009,8 +2009,8 @@
       },
       {
         "id": 119,
-        "label": "Eric Jorgenson",
-        "description": "<b>Eric Jorgenson</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 131",
+        "label": "Eric M. Jorgenson",
+        "description": "<b>Eric M. Jorgenson</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 131",
         "url": "https://openalex.org/A5046031453",
         "x": -0.146134,
         "y": -0.119416,
@@ -3930,8 +3930,8 @@
       },
       {
         "id": 232,
-        "label": "Laurent F. Thomas",
-        "description": "<b>Laurent F. Thomas</b><br>Co-authored works in this dataset: 2<br>Collaborators in this network: 189",
+        "label": "Laurent Francois Thomas",
+        "description": "<b>Laurent Francois Thomas</b><br>Co-authored works in this dataset: 2<br>Collaborators in this network: 189",
         "url": "https://openalex.org/A5081901040",
         "x": -0.296335,
         "y": -0.119384,
@@ -5035,8 +5035,8 @@
       },
       {
         "id": 297,
-        "label": "Nagendra Monangi",
-        "description": "<b>Nagendra Monangi</b><br>Co-authored works in this dataset: 2<br>Collaborators in this network: 16",
+        "label": "Nagendra K. Monangi",
+        "description": "<b>Nagendra K. Monangi</b><br>Co-authored works in this dataset: 2<br>Collaborators in this network: 16",
         "url": "https://openalex.org/A5071823973",
         "x": 0.396068,
         "y": 0.167104,
@@ -6514,8 +6514,8 @@
       },
       {
         "id": 384,
-        "label": "Tarunveer S. Ahluwalia",
-        "description": "<b>Tarunveer S. Ahluwalia</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 131",
+        "label": "Tarunveer Singh Ahluwalia",
+        "description": "<b>Tarunveer Singh Ahluwalia</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 131",
         "url": "https://openalex.org/A5022907613",
         "x": -0.116745,
         "y": -0.118731,
@@ -103619,6 +103619,6 @@
   },
   "info": {
     "title": "Co-authorship network of Pol Solé Navais",
-    "description": "Based on 45 works retrieved from OpenAlex for Pol Solé Navais (A5017094230; 2015–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-21T13:38:26Z."
+    "description": "Based on 45 works retrieved from OpenAlex for Pol Solé Navais (A5017094230; 2015–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-28T14:55:31Z."
   }
 }

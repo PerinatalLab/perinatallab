@@ -71,8 +71,8 @@
       },
       {
         "id": 5,
-        "label": "Elizabeth C. Corfield",
-        "description": "<b>Elizabeth C. Corfield</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
+        "label": "Elizabeth Claire Corfield",
+        "description": "<b>Elizabeth Claire Corfield</b><br>Co-authored works in this dataset: 1<br>Collaborators in this network: 13",
         "url": "https://openalex.org/A5088553499",
         "x": 0.31249,
         "y": 0.400333,
@@ -1069,6 +1069,6 @@
   },
   "info": {
     "title": "Co-authorship network of Hedvig Sundelin",
-    "description": "Based on 4 works retrieved from OpenAlex for Hedvig Sundelin (A5118386600; 2025–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-21T13:38:26Z."
+    "description": "Based on 4 works retrieved from OpenAlex for Hedvig Sundelin (A5118386600; 2025–2026). Link strength is the number of works co-authored by the connected researchers. Data refreshed 2026-12-28T14:55:32Z."
   }
 }
