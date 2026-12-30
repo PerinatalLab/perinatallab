@@ -1,5 +1,119 @@
 [
   {
+    "title": "Influence of pea protein hydrolysis and residual digestive enzyme levels on in vitro colonic fermentation in the presence and absence of pea fibres",
+    "year": 2026,
+    "month": 12,
+    "day": 24,
+    "type": "journal-article",
+    "journal": "Food Chemistry",
+    "doi": "10.1016/j.foodchem.2026.152798",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.152798",
+    "researchers": [
+      {
+        "name": "Karin Ytterberg",
+        "orcid": "0000-0002-4314-1546"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7254153297",
+    "primary_topic": {
+      "id": "https://openalex.org/T10066",
+      "display_name": "Gut microbiota and health",
+      "score": 0.8295999765396118
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10066",
+        "display_name": "Gut microbiota and health",
+        "score": 0.8295999765396118
+      },
+      {
+        "id": "https://openalex.org/T11561",
+        "display_name": "Protein Hydrolysis and Bioactive Peptides",
+        "score": 0.0828000009059906
+      },
+      {
+        "id": "https://openalex.org/T12489",
+        "display_name": "Microbial Metabolites in Food Biotechnology",
+        "score": 0.025800000876188278
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/pea-protein",
+        "display_name": "pea protein",
+        "score": 0.8379999995231628
+      },
+      {
+        "id": "https://openalex.org/keywords/proteolysis",
+        "display_name": "proteolysis",
+        "score": 0.9580000042915344
+      },
+      {
+        "id": "https://openalex.org/keywords/degree-of-hydrolysis",
+        "display_name": "degree of hydrolysis",
+        "score": 0.8709999918937683
+      },
+      {
+        "id": "https://openalex.org/keywords/pepsin",
+        "display_name": "pepsin",
+        "score": 0.8669999837875366
+      },
+      {
+        "id": "https://openalex.org/keywords/pancreatin",
+        "display_name": "pancreatin",
+        "score": 1.0
+      },
+      {
+        "id": "https://openalex.org/keywords/digestive-enzymes",
+        "display_name": "digestive enzymes",
+        "score": 0.6359999775886536
+      },
+      {
+        "id": "https://openalex.org/keywords/in-vitro-colonic-fermentation",
+        "display_name": "in vitro colonic fermentation",
+        "score": 0.8859999775886536
+      },
+      {
+        "id": "https://openalex.org/keywords/gut-microbiota",
+        "display_name": "gut microbiota",
+        "score": 0.8740000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/microbial-community-composition",
+        "display_name": "microbial community composition",
+        "score": 0.8169999718666077
+      },
+      {
+        "id": "https://openalex.org/keywords/propionate-production",
+        "display_name": "propionate production",
+        "score": 0.765999972820282
+      },
+      {
+        "id": "https://openalex.org/keywords/isobutyrate",
+        "display_name": "isobutyrate",
+        "score": 0.8510000109672546
+      },
+      {
+        "id": "https://openalex.org/keywords/isovalerate",
+        "display_name": "isovalerate",
+        "score": 0.9980000257492065
+      },
+      {
+        "id": "https://openalex.org/keywords/ammonia",
+        "display_name": "ammonia",
+        "score": 0.9610000252723694
+      },
+      {
+        "id": "https://openalex.org/keywords/nitrogen-source",
+        "display_name": "nitrogen source",
+        "score": 0.6909999847412109
+      }
+    ],
+    "research_topics": [
+      "infection-inflammation"
+    ]
+  },
+  {
     "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study",
     "year": 2026,
     "month": 12,
@@ -389,120 +503,6 @@
     "research_topics": [
       "epidemiology",
       "clinical-interventions"
-    ]
-  },
-  {
-    "title": "Influence of pea protein hydrolysis and residual digestive enzyme levels on in vitro colonic fermentation in the presence and absence of pea fibres",
-    "year": 2026,
-    "month": 12,
-    "day": 1,
-    "type": "journal-article",
-    "journal": "Food Chemistry",
-    "doi": "10.1016/j.foodchem.2026.152798",
-    "url": "https://doi.org/10.1016/j.foodchem.2026.152798",
-    "researchers": [
-      {
-        "name": "Karin Ytterberg",
-        "orcid": "0000-0002-4314-1546"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W7254153297",
-    "primary_topic": {
-      "id": "https://openalex.org/T10066",
-      "display_name": "Gut microbiota and health",
-      "score": 0.8295999765396118
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "score": 0.8295999765396118
-      },
-      {
-        "id": "https://openalex.org/T11561",
-        "display_name": "Protein Hydrolysis and Bioactive Peptides",
-        "score": 0.0828000009059906
-      },
-      {
-        "id": "https://openalex.org/T12489",
-        "display_name": "Microbial Metabolites in Food Biotechnology",
-        "score": 0.025800000876188278
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/pea-protein",
-        "display_name": "pea protein",
-        "score": 0.8379999995231628
-      },
-      {
-        "id": "https://openalex.org/keywords/proteolysis",
-        "display_name": "proteolysis",
-        "score": 0.9580000042915344
-      },
-      {
-        "id": "https://openalex.org/keywords/degree-of-hydrolysis",
-        "display_name": "degree of hydrolysis",
-        "score": 0.8709999918937683
-      },
-      {
-        "id": "https://openalex.org/keywords/pepsin",
-        "display_name": "pepsin",
-        "score": 0.8669999837875366
-      },
-      {
-        "id": "https://openalex.org/keywords/pancreatin",
-        "display_name": "pancreatin",
-        "score": 1.0
-      },
-      {
-        "id": "https://openalex.org/keywords/digestive-enzymes",
-        "display_name": "digestive enzymes",
-        "score": 0.6359999775886536
-      },
-      {
-        "id": "https://openalex.org/keywords/in-vitro-colonic-fermentation",
-        "display_name": "in vitro colonic fermentation",
-        "score": 0.8859999775886536
-      },
-      {
-        "id": "https://openalex.org/keywords/gut-microbiota",
-        "display_name": "gut microbiota",
-        "score": 0.8740000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/microbial-community-composition",
-        "display_name": "microbial community composition",
-        "score": 0.8169999718666077
-      },
-      {
-        "id": "https://openalex.org/keywords/propionate-production",
-        "display_name": "propionate production",
-        "score": 0.765999972820282
-      },
-      {
-        "id": "https://openalex.org/keywords/isobutyrate",
-        "display_name": "isobutyrate",
-        "score": 0.8510000109672546
-      },
-      {
-        "id": "https://openalex.org/keywords/isovalerate",
-        "display_name": "isovalerate",
-        "score": 0.9980000257492065
-      },
-      {
-        "id": "https://openalex.org/keywords/ammonia",
-        "display_name": "ammonia",
-        "score": 0.9610000252723694
-      },
-      {
-        "id": "https://openalex.org/keywords/nitrogen-source",
-        "display_name": "nitrogen source",
-        "score": 0.6909999847412109
-      }
-    ],
-    "research_topics": [
-      "infection-inflammation"
     ]
   },
   {
@@ -11884,8 +11884,8 @@
         "score": 0.9279999732971191
       },
       {
-        "id": "https://openalex.org/keywords/labour-care",
-        "display_name": "labour care",
+        "id": "https://openalex.org/keywords/labor-care",
+        "display_name": "labor care",
         "score": 0.4050000011920929
       },
       {
@@ -20690,23 +20690,23 @@
     "primary_topic": {
       "id": "https://openalex.org/T12741",
       "display_name": "Maternal and Neonatal Healthcare",
-      "score": 0.6455000042915344
+      "score": 0.6420999765396118
     },
     "topics": [
       {
         "id": "https://openalex.org/T12741",
         "display_name": "Maternal and Neonatal Healthcare",
-        "score": 0.6455000042915344
+        "score": 0.6420999765396118
       },
       {
         "id": "https://openalex.org/T14374",
         "display_name": "Statistical Methods in Epidemiology",
-        "score": 0.25589999556541443
+        "score": 0.2587999999523163
       },
       {
         "id": "https://openalex.org/T11629",
         "display_name": "Birth, Development, and Health",
-        "score": 0.01889999955892563
+        "score": 0.018699999898672104
       }
     ],
     "keywords": [
@@ -53883,8 +53883,8 @@
         "score": 0.8330000042915344
       },
       {
-        "id": "https://openalex.org/keywords/preterm-labour",
-        "display_name": "preterm labour",
+        "id": "https://openalex.org/keywords/preterm-labor",
+        "display_name": "preterm labor",
         "score": 0.8880000114440918
       },
       {
@@ -54802,8 +54802,8 @@
         "score": 0.9890000224113464
       },
       {
-        "id": "https://openalex.org/keywords/preterm-labour",
-        "display_name": "preterm labour",
+        "id": "https://openalex.org/keywords/preterm-labor",
+        "display_name": "preterm labor",
         "score": 0.9559999704360962
       },
       {
@@ -60588,8 +60588,8 @@
         "score": 1.0
       },
       {
-        "id": "https://openalex.org/keywords/preterm-labour",
-        "display_name": "preterm labour",
+        "id": "https://openalex.org/keywords/preterm-labor",
+        "display_name": "preterm labor",
         "score": 0.8460000157356262
       },
       {
@@ -60864,8 +60864,8 @@
     ],
     "keywords": [
       {
-        "id": "https://openalex.org/keywords/preterm-labour",
-        "display_name": "preterm labour",
+        "id": "https://openalex.org/keywords/preterm-labor",
+        "display_name": "preterm labor",
         "score": 0.8510000109672546
       },
       {
@@ -62656,8 +62656,8 @@
         "score": 0.9819999933242798
       },
       {
-        "id": "https://openalex.org/keywords/preterm-labour",
-        "display_name": "preterm labour",
+        "id": "https://openalex.org/keywords/preterm-labor",
+        "display_name": "preterm labor",
         "score": 0.9909999966621399
       },
       {
