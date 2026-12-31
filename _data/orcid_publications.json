@@ -1,5 +1,115 @@
 [
   {
+    "title": "The genetic and proteomic determinants of pediatric stature development and their link to adult height and type 2 diabetes",
+    "year": 2026,
+    "month": 12,
+    "day": 30,
+    "type": "journal-article",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79465-x",
+    "url": "https://doi.org/10.1038/s41467-026-79465-x",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      },
+      {
+        "name": "Pol Solé Navais",
+        "orcid": "0000-0002-3326-266X"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W4416184514",
+    "primary_topic": {
+      "id": "https://openalex.org/T10261",
+      "display_name": "Genetic Associations and Epidemiology",
+      "score": 0.7973999977111816
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "score": 0.7973999977111816
+      },
+      {
+        "id": "https://openalex.org/T10748",
+        "display_name": "Growth Hormone and Insulin-like Growth Factors",
+        "score": 0.1485999971628189
+      },
+      {
+        "id": "https://openalex.org/T13354",
+        "display_name": "Genetics and Physical Performance",
+        "score": 0.029600000008940697
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/child-growth",
+        "display_name": "child growth",
+        "score": 0.7630000114440918
+      },
+      {
+        "id": "https://openalex.org/keywords/adult-height",
+        "display_name": "adult height",
+        "score": 0.8069999814033508
+      },
+      {
+        "id": "https://openalex.org/keywords/type-2-diabetes",
+        "display_name": "type 2 diabetes",
+        "score": 0.9459999799728394
+      },
+      {
+        "id": "https://openalex.org/keywords/glp-1-receptor",
+        "display_name": "GLP-1 receptor",
+        "score": 0.8450000286102295
+      },
+      {
+        "id": "https://openalex.org/keywords/insulin-like-growth-factor-i",
+        "display_name": "insulin-like growth factor I",
+        "score": 0.9010000228881836
+      },
+      {
+        "id": "https://openalex.org/keywords/igf-ii",
+        "display_name": "insulin-like growth factor II",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/igfbp-3",
+        "display_name": "IGFBP-3",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/circulating-proteins",
+        "display_name": "circulating proteins",
+        "score": 0.7390000224113464
+      },
+      {
+        "id": "https://openalex.org/keywords/fetal-growth",
+        "display_name": "fetal growth",
+        "score": 0.7300000190734863
+      },
+      {
+        "id": "https://openalex.org/keywords/polygenic-risk-score",
+        "display_name": "polygenic risk score",
+        "score": 0.6309999823570251
+      },
+      {
+        "id": "https://openalex.org/keywords/mendelian-randomization",
+        "display_name": "Mendelian randomization",
+        "score": 0.7879999876022339
+      },
+      {
+        "id": "https://openalex.org/keywords/skeletal-biology",
+        "display_name": "skeletal biology",
+        "score": 0.6940000057220459
+      }
+    ],
+    "research_topics": [
+      "genetics",
+      "epidemiology",
+      "fetal-growth"
+    ]
+  },
+  {
     "title": "Influence of pea protein hydrolysis and residual digestive enzyme levels on in vitro colonic fermentation in the presence and absence of pea fibres",
     "year": 2026,
     "month": 12,
@@ -18,23 +128,23 @@
     "primary_topic": {
       "id": "https://openalex.org/T10066",
       "display_name": "Gut microbiota and health",
-      "score": 0.8295999765396118
+      "score": 0.8467000126838684
     },
     "topics": [
       {
         "id": "https://openalex.org/T10066",
         "display_name": "Gut microbiota and health",
-        "score": 0.8295999765396118
+        "score": 0.8467000126838684
       },
       {
         "id": "https://openalex.org/T11561",
         "display_name": "Protein Hydrolysis and Bioactive Peptides",
-        "score": 0.0828000009059906
+        "score": 0.05460000038146973
       },
       {
         "id": "https://openalex.org/T12489",
         "display_name": "Microbial Metabolites in Food Biotechnology",
-        "score": 0.025800000876188278
+        "score": 0.028699999675154686
       }
     ],
     "keywords": [
@@ -608,116 +718,6 @@
       "gestational-duration",
       "genetics",
       "epidemiology"
-    ]
-  },
-  {
-    "title": "The genetic and proteomic determinants of pediatric stature development and their link to adult height and type 2 diabetes",
-    "year": 2026,
-    "month": 11,
-    "day": 22,
-    "type": "journal-article",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-79465-x",
-    "url": "https://doi.org/10.1038/s41467-026-79465-x",
-    "researchers": [
-      {
-        "name": "Bo Jacobsson",
-        "orcid": "0000-0001-5079-2374"
-      },
-      {
-        "name": "Pol Solé Navais",
-        "orcid": "0000-0002-3326-266X"
-      }
-    ],
-    "openalex_id": "https://openalex.org/W4416184514",
-    "primary_topic": {
-      "id": "https://openalex.org/T10261",
-      "display_name": "Genetic Associations and Epidemiology",
-      "score": 0.7973999977111816
-    },
-    "topics": [
-      {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "score": 0.7973999977111816
-      },
-      {
-        "id": "https://openalex.org/T10748",
-        "display_name": "Growth Hormone and Insulin-like Growth Factors",
-        "score": 0.1485999971628189
-      },
-      {
-        "id": "https://openalex.org/T13354",
-        "display_name": "Genetics and Physical Performance",
-        "score": 0.029600000008940697
-      }
-    ],
-    "keywords": [
-      {
-        "id": "https://openalex.org/keywords/child-growth",
-        "display_name": "child growth",
-        "score": 0.7630000114440918
-      },
-      {
-        "id": "https://openalex.org/keywords/adult-height",
-        "display_name": "adult height",
-        "score": 0.8069999814033508
-      },
-      {
-        "id": "https://openalex.org/keywords/type-2-diabetes",
-        "display_name": "type 2 diabetes",
-        "score": 0.9459999799728394
-      },
-      {
-        "id": "https://openalex.org/keywords/glp-1-receptor",
-        "display_name": "GLP-1 receptor",
-        "score": 0.8450000286102295
-      },
-      {
-        "id": "https://openalex.org/keywords/insulin-like-growth-factor-i",
-        "display_name": "insulin-like growth factor I",
-        "score": 0.9010000228881836
-      },
-      {
-        "id": "https://openalex.org/keywords/igf-ii",
-        "display_name": "insulin-like growth factor II",
-        "score": 0.9990000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/igfbp-3",
-        "display_name": "IGFBP-3",
-        "score": 0.9990000128746033
-      },
-      {
-        "id": "https://openalex.org/keywords/circulating-proteins",
-        "display_name": "circulating proteins",
-        "score": 0.7390000224113464
-      },
-      {
-        "id": "https://openalex.org/keywords/fetal-growth",
-        "display_name": "fetal growth",
-        "score": 0.7300000190734863
-      },
-      {
-        "id": "https://openalex.org/keywords/polygenic-risk-score",
-        "display_name": "polygenic risk score",
-        "score": 0.6309999823570251
-      },
-      {
-        "id": "https://openalex.org/keywords/mendelian-randomization",
-        "display_name": "Mendelian randomization",
-        "score": 0.7879999876022339
-      },
-      {
-        "id": "https://openalex.org/keywords/skeletal-biology",
-        "display_name": "skeletal biology",
-        "score": 0.6940000057220459
-      }
-    ],
-    "research_topics": [
-      "genetics",
-      "epidemiology",
-      "fetal-growth"
     ]
   },
   {
@@ -20713,67 +20713,67 @@
       {
         "id": "https://openalex.org/keywords/self-selection-bias",
         "display_name": "self-selection bias",
-        "score": 0.8949999809265137
+        "score": 0.9010000228881836
       },
       {
         "id": "https://openalex.org/keywords/maternal-characteristics",
         "display_name": "maternal characteristics",
-        "score": 0.8360000252723694
+        "score": 0.8029999732971191
       },
       {
         "id": "https://openalex.org/keywords/pregnancy-outcomes",
         "display_name": "pregnancy outcomes",
-        "score": 0.9909999966621399
+        "score": 0.9919999837875366
       },
       {
         "id": "https://openalex.org/keywords/birth-weight",
         "display_name": "birth weight",
-        "score": 0.8040000200271606
+        "score": 0.7940000295639038
       },
       {
         "id": "https://openalex.org/keywords/gestational-age",
         "display_name": "gestational age",
-        "score": 0.9929999709129333
+        "score": 0.9940000176429749
       },
       {
         "id": "https://openalex.org/keywords/maternal-smoking",
         "display_name": "maternal smoking",
-        "score": 0.7919999957084656
+        "score": 0.8009999990463257
       },
       {
         "id": "https://openalex.org/keywords/folic-acid-supplementation",
         "display_name": "folic acid supplementation",
-        "score": 0.9490000009536743
+        "score": 0.9390000104904175
       },
       {
         "id": "https://openalex.org/keywords/maternal-bmi",
         "display_name": "maternal body mass index",
-        "score": 0.8500000238418579
+        "score": 0.8199999928474426
       },
       {
         "id": "https://openalex.org/keywords/parity",
         "display_name": "parity",
-        "score": 0.9860000014305115
+        "score": 0.9810000061988831
       },
       {
         "id": "https://openalex.org/keywords/maternal-education",
         "display_name": "maternal education",
-        "score": 0.925000011920929
+        "score": 0.9229999780654907
       },
       {
         "id": "https://openalex.org/keywords/socioeconomic-factors",
         "display_name": "socioeconomic factors",
-        "score": 0.5049999952316284
+        "score": 0.46299999952316284
       },
       {
         "id": "https://openalex.org/keywords/mode-of-delivery",
         "display_name": "mode of delivery",
-        "score": 0.7160000205039978
+        "score": 0.7310000061988831
       },
       {
         "id": "https://openalex.org/keywords/apgar-score",
         "display_name": "Apgar score",
-        "score": 0.9070000052452087
+        "score": 0.9139999747276306
       }
     ],
     "research_topics": [
