@@ -1,5 +1,75 @@
 [
   {
+    "title": "Beyond diapers: The imperative and challenge of capturing outcomes past the first years of life in obstetric research",
+    "year": 2026,
+    "month": 12,
+    "day": 31,
+    "type": "journal-article",
+    "journal": "Pregnancy",
+    "doi": "10.1002/pmf2.70486",
+    "url": "https://doi.org/10.1002/pmf2.70486",
+    "researchers": [
+      {
+        "name": "Bo Jacobsson",
+        "orcid": "0000-0001-5079-2374"
+      }
+    ],
+    "openalex_id": "https://openalex.org/W7255383413",
+    "primary_topic": {
+      "id": "https://openalex.org/T12741",
+      "display_name": "Maternal and Neonatal Healthcare",
+      "score": 0.4535999894142151
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T12741",
+        "display_name": "Maternal and Neonatal Healthcare",
+        "score": 0.4535999894142151
+      },
+      {
+        "id": "https://openalex.org/T11060",
+        "display_name": "Infant Development and Preterm Care",
+        "score": 0.19760000705718994
+      },
+      {
+        "id": "https://openalex.org/T10453",
+        "display_name": "Maternal and Perinatal Health Interventions",
+        "score": 0.07429999858140945
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/obstetric-research",
+        "display_name": "obstetric research",
+        "score": 0.6510000228881836
+      },
+      {
+        "id": "https://openalex.org/keywords/neonatal-outcomes",
+        "display_name": "neonatal outcomes",
+        "score": 0.6140000224113464
+      },
+      {
+        "id": "https://openalex.org/keywords/long-term-outcomes",
+        "display_name": "long-term outcomes",
+        "score": 0.4749999940395355
+      },
+      {
+        "id": "https://openalex.org/keywords/perinatal-outcomes",
+        "display_name": "perinatal outcomes",
+        "score": 0.5189999938011169
+      },
+      {
+        "id": "https://openalex.org/keywords/research-priorities",
+        "display_name": "research priorities",
+        "score": 0.32499998807907104
+      }
+    ],
+    "research_topics": [
+      "neonatal-outcomes",
+      "clinical-interventions"
+    ]
+  },
+  {
     "title": "The genetic and proteomic determinants of pediatric stature development and their link to adult height and type 2 diabetes",
     "year": 2026,
     "month": 12,
@@ -151,22 +221,22 @@
       {
         "id": "https://openalex.org/keywords/pea-protein",
         "display_name": "pea protein",
-        "score": 0.8379999995231628
+        "score": 0.878000020980835
       },
       {
         "id": "https://openalex.org/keywords/proteolysis",
         "display_name": "proteolysis",
-        "score": 0.9580000042915344
+        "score": 0.9679999947547913
       },
       {
         "id": "https://openalex.org/keywords/degree-of-hydrolysis",
         "display_name": "degree of hydrolysis",
-        "score": 0.8709999918937683
+        "score": 0.8579999804496765
       },
       {
         "id": "https://openalex.org/keywords/pepsin",
         "display_name": "pepsin",
-        "score": 0.8669999837875366
+        "score": 0.878000020980835
       },
       {
         "id": "https://openalex.org/keywords/pancreatin",
@@ -176,32 +246,32 @@
       {
         "id": "https://openalex.org/keywords/digestive-enzymes",
         "display_name": "digestive enzymes",
-        "score": 0.6359999775886536
+        "score": 0.6980000138282776
       },
       {
-        "id": "https://openalex.org/keywords/in-vitro-colonic-fermentation",
-        "display_name": "in vitro colonic fermentation",
-        "score": 0.8859999775886536
+        "id": "https://openalex.org/keywords/colonic-fermentation",
+        "display_name": "colonic fermentation",
+        "score": 0.8330000042915344
       },
       {
         "id": "https://openalex.org/keywords/gut-microbiota",
         "display_name": "gut microbiota",
-        "score": 0.8740000128746033
+        "score": 0.9369999766349792
       },
       {
         "id": "https://openalex.org/keywords/microbial-community-composition",
         "display_name": "microbial community composition",
-        "score": 0.8169999718666077
+        "score": 0.7129999995231628
       },
       {
         "id": "https://openalex.org/keywords/propionate-production",
         "display_name": "propionate production",
-        "score": 0.765999972820282
+        "score": 0.734000027179718
       },
       {
         "id": "https://openalex.org/keywords/isobutyrate",
         "display_name": "isobutyrate",
-        "score": 0.8510000109672546
+        "score": 0.8809999823570251
       },
       {
         "id": "https://openalex.org/keywords/isovalerate",
@@ -211,12 +281,12 @@
       {
         "id": "https://openalex.org/keywords/ammonia",
         "display_name": "ammonia",
-        "score": 0.9610000252723694
+        "score": 0.9620000123977661
       },
       {
         "id": "https://openalex.org/keywords/nitrogen-source",
         "display_name": "nitrogen source",
-        "score": 0.6909999847412109
+        "score": 0.6930000185966492
       }
     ],
     "research_topics": [
